@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Inter,Arial,sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1a2e"/><stop offset="1" stop-color="#0a1120"/></linearGradient>
+<linearGradient id="mud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9772f"/><stop offset="1" stop-color="#7a4a1a"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6b7a90"/><stop offset="0.5" stop-color="#b6c2d4"/><stop offset="1" stop-color="#6b7a90"/></linearGradient>
+<marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#38bdf8"/></marker></defs>
+<rect width="760" height="420" rx="18" fill="url(#bg)"/>
+<text x="32" y="46" fill="#e2e8f0" font-size="24" font-weight="700">Cuttings Generated</text>
+<text x="32" y="70" fill="#7f93b2" font-size="14">Hole volume x (1 - porosity) x density</text>
+<rect x="270" y="110" width="150" height="270" rx="6" fill="#3a2a1d"/><rect x="290" y="110" width="110" height="170" fill="url(#mud)"/><rect x="340" y="95" width="10" height="185" fill="url(#steel)"/><polygon points="320,280 370,280 345,305" fill="#94a3b8"/><line x1="430" y1="200" x2="520" y2="140" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#ar)"/><text x="530" y="135" fill="#cbd5e1" font-size="14" text-anchor="start">Mud + cuttings to shakers</text><circle cx="555" cy="260" r="9" fill="#a8896a"/><circle cx="590" cy="290" r="7" fill="#c4a484"/><circle cx="620" cy="250" r="10" fill="#8f7355"/><circle cx="650" cy="300" r="8" fill="#b79b7c"/><circle cx="580" cy="320" r="6" fill="#d0b494"/><text x="445" y="350" fill="#38bdf8" font-size="18" text-anchor="start">Dh</text><line x1="290" y1="340" x2="400" y2="340" stroke="#38bdf8" stroke-width="2"/><text x="345" y="335" fill="#38bdf8" font-size="14" text-anchor="middle">Dh</text></svg>

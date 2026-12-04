@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Inter,Arial,sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1a2e"/><stop offset="1" stop-color="#0a1120"/></linearGradient>
+<linearGradient id="mud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9772f"/><stop offset="1" stop-color="#7a4a1a"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6b7a90"/><stop offset="0.5" stop-color="#b6c2d4"/><stop offset="1" stop-color="#6b7a90"/></linearGradient>
+<marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#38bdf8"/></marker></defs>
+<rect width="760" height="420" rx="18" fill="url(#bg)"/>
+<text x="32" y="46" fill="#e2e8f0" font-size="24" font-weight="700">Dogleg Severity</text>
+<text x="32" y="70" fill="#7f93b2" font-size="14">Change in direction between two surveys</text>
+<path d="M180,100 C 180,200 230,260 340,300 S 560,350 650,340" fill="none" stroke="#e2e8f0" stroke-width="8"/><circle cx="180" cy="150" r="9" fill="#38bdf8"/><circle cx="470" cy="332" r="9" fill="#38bdf8"/><text x="200" y="150" fill="#7dd3fc" font-size="14" text-anchor="start">Survey 1  (I1, Az1)</text><text x="430" y="372" fill="#7dd3fc" font-size="14" text-anchor="start">Survey 2  (I2, Az2)</text><path d="M250,255 A 70 70 0 0 0 290,300" fill="none" stroke="#f59e0b" stroke-width="3"/><text x="300" y="250" fill="#f59e0b" font-size="14" text-anchor="start">dogleg angle</text><text x="560" y="180" fill="#cbd5e1" font-size="15" text-anchor="start">DLS = angle x 100 / MD</text></svg>
