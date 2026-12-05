@@ -9,11 +9,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Unpack 1-site.zip into repo root
+      - name: Unpack any *site.zip into repo root
         run: |
-          if [ -f 1-site.zip ]; then
-            unzip -o 1-site.zip -d .
-            rm -f 1-site.zip
+          shopt -s nullglob
+          zips=(*site.zip)
+          if [ ${#zips[@]} -gt 0 ]; then
+            for z in "${zips[@]}"; do
+              unzip -o "$z" -d .
+              rm -f "$z"
+            done
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add -A
