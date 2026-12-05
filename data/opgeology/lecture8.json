@@ -1,1 +1,923 @@
-{"id": "lecture8", "title": "Lecture 8 || Hydraulics", "blocks": [{"t": "h1", "text": [{"t": "Lecture Overview:"}]}, {"t": "h3", "text": [{"t": "1. Introduction to Hydraulics", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Definition:", "b": 1}, {"t": " Hydraulics refers to mechanisms activated, controlled, or powered by "}, {"t": "liquid pressure", "b": 1}, {"t": "."}]}, {"text": [{"t": "Operational Context:", "b": 1}, {"t": " In drilling, it involves using fluid to transfer pressure from the surface to the bit, utilizing the "}, {"t": "pressure drop across the bit", "b": 1}, {"t": " to enhance the Rate of Penetration (ROP)."}]}]}, {"t": "h3", "text": [{"t": "2. Flow Regimes", "b": 1}]}, {"t": "p", "text": [{"t": "There are three primary types of flow regimes in a circulating system:"}]}, {"t": "p", "text": [{"t": "Laminar Flow", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Occurs at "}, {"t": "low to medium shear rates", "b": 1}, {"t": "."}]}, {"text": [{"t": "Fluid layers flow over one another with "}, {"t": "virtually no mixing", "b": 1}, {"t": "; particles move in definite streamlines."}]}, {"text": [{"t": "Cuttings are carried fastest in the center of the annulus and may slip down the sides."}]}, {"text": [{"t": "While it represents the normal annular flow, its "}, {"t": "hole cleaning is poor", "b": 1}, {"t": " compared to turbulent flow."}]}, {"text": [{"t": "Advantage:", "b": 1}, {"t": " Causes less erosion of the wellbore and results in lower ECD, leading to fewer associated hole problems."}]}]}, {"t": "p", "text": [{"t": "Turbulent Flow", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Occurs at "}, {"t": "high shear rates", "b": 1}, {"t": "."}]}, {"text": [{"t": "Fluid flows in an \"untidy\" fashion with irregular particle movement."}]}, {"text": [{"t": "Provides "}, {"t": "better hole cleaning ", "b": 1}, {"t": "compared to laminar flow, especially in highly deviated wells."}]}, {"text": [{"t": "Disadvantage:", "b": 1}, {"t": " Creates a much higher pressure drop, increasing ECD and Standpipe Pressure (SPP), and can cause more "}, {"t": "wellbore erosion", "b": 1}, {"t": ", particularly in unconsolidated formations."}]}]}, {"t": "p", "text": [{"t": "Transitional Flow", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Occurs when the flow is shifting between laminar and turbulent states."}]}]}, {"t": "h3", "text": [{"t": "3. Determination of Flow Type (Regime)", "b": 1}]}, {"t": "p", "text": [{"t": "It is critical to identify the flow pattern to calculate pressure losses accurately. Two main methods are used:"}]}, {"t": "bullets", "items": [{"text": [{"t": "Reynolds Number (Re):", "b": 1}, {"t": " A dimensionless value defining the transition, the value of reynolds number defines the transition between laminar and turbulent flow."}], "children": [{"text": [{"t": "Turbulent flow:", "b": 1}, {"t": " Re > 2100."}]}, {"text": [{"t": "Laminar flow:", "b": 1}, {"t": " Re < 500 for most drilling fluids."}]}]}, {"text": [{"t": "Annular Velocity (AV) and Critical Velocity (CV):", "b": 1}], "children": [{"text": [{"t": "Annular Velocity:", "b": 1}, {"t": " The average rate at which mud travels in the annulus, determined by pump rate, pump out and the clearance between the hole and the pipe. Assuming a constant flow rate, annular velocity decrease as the annular clearance increase (i.e., as the hole diameter increases and/or pipe diameter decrease)"}]}, {"text": [{"t": "Critical Velocity:", "b": 1}, {"t": " The specific velocity at which flow becomes turbulent."}]}, {"text": [{"t": "Rule:", "b": 1}, {"t": " If AV < CV, flow is "}, {"t": "Laminar", "b": 1}, {"t": ". If AV > CV, flow is "}, {"t": "Turbulent", "b": 1}, {"t": "."}]}]}]}, {"t": "h3", "text": [{"t": "4. Pressure Dynamics and ECD", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Total Pressure Drop (", "b": 1}, {"t": "PTotal", "i": 1}, {"t": "):", "b": 1}, {"t": " The sum of pressure required to overcome friction in four areas: "}, {"t": "Surface Equipment", "b": 1}, {"t": ", the "}, {"t": "Drill String", "b": 1}, {"t": " (pipe, collars, tools), the "}, {"t": "Bit", "b": 1}, {"t": ", and the "}, {"t": "Annulus", "b": 1}, {"t": "."}]}, {"text": [{"t": "Equivalent Circulating Density (ECD):", "b": 1}, {"t": " The actual pressure exerted on the borehole while the fluid is circulating."}], "children": [{"text": [{"t": "Formula: ", "b": 1}]}, {"eq": "ECD = \\frac{Annular Pressure Loss}{TVD \\times 0.052}"}, {"text": [{"t": "Annular Pressure Drop:", "b": 1}, {"t": " The pressure required to overcome the friction between the drilling fluid and the annulus."}]}, {"text": [{"t": "Factors Affecting ECD:", "b": 1}, {"t": " Fluid density, fluid rheology, annular fluid velocity, and hole geometry."}]}]}]}, {"t": "h3", "text": [{"t": "5. Movement Pressures: Surge and Swab", "b": 1}]}, {"t": "p", "text": [{"t": "Pressure fluctuations caused by the physical movement of the drill string:"}]}, {"t": "bullets", "items": [{"text": [{"t": "Surge Pressure:", "b": 1}, {"t": " Caused by the friction of "}, {"t": "running the pipe into the hole", "b": 1}, {"t": ", increasing bottom-hole pressure. Excessive surge can lead to formation breakdown and "}, {"t": "lost circulation", "b": 1}, {"t": "."}], "children": [{"text": [{"t": "It is a "}, {"t": "positive value", "b": 1}, {"t": " (Static MW + Pressure Loss “EMW”)"}]}]}, {"text": [{"t": "Swab Pressure:", "b": 1}, {"t": " Caused by "}, {"t": "pulling the pipe out of the hole", "b": 1}, {"t": ", decreasing bottom-hole pressure. Excessive swabbing can cause a "}, {"t": "wellbore influx (kick)", "b": 1}, {"t": "."}], "children": [{"text": [{"t": "It is a "}, {"t": "negative value", "b": 1}, {"t": " (Static MW - Pressure Loss “EMW”)"}]}]}]}, {"t": "h3", "text": [{"t": "6. Cuttings Transport and Slip Velocity", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Slip Velocity:", "b": 1}, {"t": " The rate at which a cutting falls due to gravity while traveling up the annulus."}]}, {"text": [{"t": "Influencing Factors:", "b": 1}, {"t": " Cutting density/diameter, mud weight (MW), fluid rheology, hole size, and flow regime."}]}, {"text": [{"t": "Requirement:", "b": 1}, {"t": " Upward annular velocity must always be "}, {"t": "greater than the slip velocity", "b": 1}, {"t": " to ensure cuttings reach the surface."}]}]}, {"t": "h3", "text": [{"t": "7. Bit Hydraulics and Optimization", "b": 1}]}, {"t": "p", "text": [{"t": "Key Parameters", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Jet Velocity:", "b": 1}, {"t": " The speed at which fluid exits the bit nozzles. Higher jet velocity improves hole cleaning and ROP. Smaller nozzle size is required in deeper depthes. Recommended ranges are "}, {"t": "250 to 450 ft/sec for most bits", "b": 1}, {"t": "."}]}, {"text": [{"t": "Bit Hydraulic Horsepower (HHP):", "b": 1}, {"t": " The ability of the fluid to clean bit cutting surfaces. To optimize HHP, one should maintain roughly "}, {"t": "65% of the total system pressure loss", "b": 1}, {"t": " at the bit."}]}, {"text": [{"t": "Jet Impact Force (IF):", "b": 1}, {"t": " The force with which fluid hits the bottom of the hole after exiting the nozzle. To optimize IF, one should maintain roughly "}, {"t": "48% of the total system pressure loss", "b": 1}, {"t": " at the bit."}]}]}, {"t": "p", "text": [{"t": "Optimization Goalsl", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Determining the "}, {"t": "Total Flow Area (TFA)", "b": 1}, {"t": " and "}, {"t": "Flow Rate", "b": 1}, {"t": " that achieve the best bit cleaning for a specific geometry."}]}, {"text": [{"t": "Major goals include efficient hole cleaning, balanced well control, and managing the pressure drop across the bit."}]}]}, {"t": "p", "text": [{"t": "Operational Constraints", "b": 1}]}, {"t": "p", "text": [{"t": "Optimization must be performed within established system limits:"}]}, {"t": "bullets", "items": [{"text": [{"t": "Minimum and Maximum Flow Rates", "b": 1}, {"t": "."}]}, {"text": [{"t": "Maximum Pump Pressure", "b": 1}, {"t": "."}]}]}]}
+{
+ "id": "lecture8",
+ "title": "Lecture 8 || Hydraulics",
+ "blocks": [
+  {
+   "t": "h1",
+   "text": [
+    {
+     "t": "Lecture Overview:"
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "1. Introduction to Hydraulics",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Definition:",
+       "b": 1
+      },
+      {
+       "t": " Hydraulics refers to mechanisms activated, controlled, or powered by "
+      },
+      {
+       "t": "liquid pressure",
+       "b": 1
+      },
+      {
+       "t": "."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Operational Context:",
+       "b": 1
+      },
+      {
+       "t": " In drilling, it involves using fluid to transfer pressure from the surface to the bit, utilizing the "
+      },
+      {
+       "t": "pressure drop across the bit",
+       "b": 1
+      },
+      {
+       "t": " to enhance the Rate of Penetration (ROP)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "2. Flow Regimes",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "There are three primary types of flow regimes in a circulating system:"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Laminar Flow",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Occurs at "
+      },
+      {
+       "t": "low to medium shear rates",
+       "b": 1
+      },
+      {
+       "t": "."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Fluid layers flow over one another with "
+      },
+      {
+       "t": "virtually no mixing",
+       "b": 1
+      },
+      {
+       "t": "; particles move in definite streamlines."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Cuttings are carried fastest in the center of the annulus and may slip down the sides."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "While it represents the normal annular flow, its "
+      },
+      {
+       "t": "hole cleaning is poor",
+       "b": 1
+      },
+      {
+       "t": " compared to turbulent flow."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Advantage:",
+       "b": 1
+      },
+      {
+       "t": " Causes less erosion of the wellbore and results in lower ECD, leading to fewer associated hole problems."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Turbulent Flow",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Occurs at "
+      },
+      {
+       "t": "high shear rates",
+       "b": 1
+      },
+      {
+       "t": "."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Fluid flows in an \"untidy\" fashion with irregular particle movement."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Provides "
+      },
+      {
+       "t": "better hole cleaning ",
+       "b": 1
+      },
+      {
+       "t": "compared to laminar flow, especially in highly deviated wells."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Disadvantage:",
+       "b": 1
+      },
+      {
+       "t": " Creates a much higher pressure drop, increasing ECD and Standpipe Pressure (SPP), and can cause more "
+      },
+      {
+       "t": "wellbore erosion",
+       "b": 1
+      },
+      {
+       "t": ", particularly in unconsolidated formations."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Transitional Flow",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Occurs when the flow is shifting between laminar and turbulent states."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "3. Determination of Flow Type (Regime)",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "It is critical to identify the flow pattern to calculate pressure losses accurately. Two main methods are used:"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Reynolds Number (Re):",
+       "b": 1
+      },
+      {
+       "t": " A dimensionless value defining the transition, the value of reynolds number defines the transition between laminar and turbulent flow."
+      }
+     ],
+     "children": [
+      {
+       "text": [
+        {
+         "t": "Turbulent flow:",
+         "b": 1
+        },
+        {
+         "t": " Re > 2100."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Laminar flow:",
+         "b": 1
+        },
+        {
+         "t": " Re < 500 for most drilling fluids."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Annular Velocity (AV) and Critical Velocity (CV):",
+       "b": 1
+      }
+     ],
+     "children": [
+      {
+       "text": [
+        {
+         "t": "Annular Velocity:",
+         "b": 1
+        },
+        {
+         "t": " The average rate at which mud travels in the annulus, determined by pump rate, pump out and the clearance between the hole and the pipe. Assuming a constant flow rate, annular velocity decrease as the annular clearance increase (i.e., as the hole diameter increases and/or pipe diameter decrease)"
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Critical Velocity:",
+         "b": 1
+        },
+        {
+         "t": " The specific velocity at which flow becomes turbulent."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Rule:",
+         "b": 1
+        },
+        {
+         "t": " If AV < CV, flow is "
+        },
+        {
+         "t": "Laminar",
+         "b": 1
+        },
+        {
+         "t": ". If AV > CV, flow is "
+        },
+        {
+         "t": "Turbulent",
+         "b": 1
+        },
+        {
+         "t": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "4. Pressure Dynamics and ECD",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Total Pressure Drop (",
+       "b": 1
+      },
+      {
+       "t": "PTotal",
+       "i": 1
+      },
+      {
+       "t": "):",
+       "b": 1
+      },
+      {
+       "t": " The sum of pressure required to overcome friction in four areas: "
+      },
+      {
+       "t": "Surface Equipment",
+       "b": 1
+      },
+      {
+       "t": ", the "
+      },
+      {
+       "t": "Drill String",
+       "b": 1
+      },
+      {
+       "t": " (pipe, collars, tools), the "
+      },
+      {
+       "t": "Bit",
+       "b": 1
+      },
+      {
+       "t": ", and the "
+      },
+      {
+       "t": "Annulus",
+       "b": 1
+      },
+      {
+       "t": "."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Equivalent Circulating Density (ECD):",
+       "b": 1
+      },
+      {
+       "t": " The actual pressure exerted on the borehole while the fluid is circulating."
+      }
+     ],
+     "children": [
+      {
+       "text": [
+        {
+         "t": "Formula: ",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "eq": "ECD = \\frac{Annular Pressure Loss}{TVD \\times 0.052}"
+      },
+      {
+       "text": [
+        {
+         "t": "Annular Pressure Drop:",
+         "b": 1
+        },
+        {
+         "t": " The pressure required to overcome the friction between the drilling fluid and the annulus."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Factors Affecting ECD:",
+         "b": 1
+        },
+        {
+         "t": " Fluid density, fluid rheology, annular fluid velocity, and hole geometry."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "5. Movement Pressures: Surge and Swab",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Pressure fluctuations caused by the physical movement of the drill string:"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Surge Pressure:",
+       "b": 1
+      },
+      {
+       "t": " Caused by the friction of "
+      },
+      {
+       "t": "running the pipe into the hole",
+       "b": 1
+      },
+      {
+       "t": ", increasing bottom-hole pressure. Excessive surge can lead to formation breakdown and "
+      },
+      {
+       "t": "lost circulation",
+       "b": 1
+      },
+      {
+       "t": "."
+      }
+     ],
+     "children": [
+      {
+       "text": [
+        {
+         "t": "It is a "
+        },
+        {
+         "t": "positive value",
+         "b": 1
+        },
+        {
+         "t": " (Static MW + Pressure Loss “EMW”)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Swab Pressure:",
+       "b": 1
+      },
+      {
+       "t": " Caused by "
+      },
+      {
+       "t": "pulling the pipe out of the hole",
+       "b": 1
+      },
+      {
+       "t": ", decreasing bottom-hole pressure. Excessive swabbing can cause a "
+      },
+      {
+       "t": "wellbore influx (kick)",
+       "b": 1
+      },
+      {
+       "t": "."
+      }
+     ],
+     "children": [
+      {
+       "text": [
+        {
+         "t": "It is a "
+        },
+        {
+         "t": "negative value",
+         "b": 1
+        },
+        {
+         "t": " (Static MW - Pressure Loss “EMW”)"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "6. Cuttings Transport and Slip Velocity",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Slip Velocity:",
+       "b": 1
+      },
+      {
+       "t": " The rate at which a cutting falls due to gravity while traveling up the annulus."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Influencing Factors:",
+       "b": 1
+      },
+      {
+       "t": " Cutting density/diameter, mud weight (MW), fluid rheology, hole size, and flow regime."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Requirement:",
+       "b": 1
+      },
+      {
+       "t": " Upward annular velocity must always be "
+      },
+      {
+       "t": "greater than the slip velocity",
+       "b": 1
+      },
+      {
+       "t": " to ensure cuttings reach the surface."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "7. Bit Hydraulics and Optimization",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Key Parameters",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Jet Velocity:",
+       "b": 1
+      },
+      {
+       "t": " The speed at which fluid exits the bit nozzles. Higher jet velocity improves hole cleaning and ROP. Smaller nozzle size is required in deeper depthes. Recommended ranges are "
+      },
+      {
+       "t": "250 to 450 ft/sec for most bits",
+       "b": 1
+      },
+      {
+       "t": "."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Bit Hydraulic Horsepower (HHP):",
+       "b": 1
+      },
+      {
+       "t": " The ability of the fluid to clean bit cutting surfaces. To optimize HHP, one should maintain roughly "
+      },
+      {
+       "t": "65% of the total system pressure loss",
+       "b": 1
+      },
+      {
+       "t": " at the bit."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Jet Impact Force (IF):",
+       "b": 1
+      },
+      {
+       "t": " The force with which fluid hits the bottom of the hole after exiting the nozzle. To optimize IF, one should maintain roughly "
+      },
+      {
+       "t": "48% of the total system pressure loss",
+       "b": 1
+      },
+      {
+       "t": " at the bit."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Optimization Goalsl",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Determining the "
+      },
+      {
+       "t": "Total Flow Area (TFA)",
+       "b": 1
+      },
+      {
+       "t": " and "
+      },
+      {
+       "t": "Flow Rate",
+       "b": 1
+      },
+      {
+       "t": " that achieve the best bit cleaning for a specific geometry."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Major goals include efficient hole cleaning, balanced well control, and managing the pressure drop across the bit."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Operational Constraints",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Optimization must be performed within established system limits:"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Minimum and Maximum Flow Rates",
+       "b": 1
+      },
+      {
+       "t": "."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Maximum Pump Pressure",
+       "b": 1
+      },
+      {
+       "t": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "quiz",
+   "title": "Check your Knowledge",
+   "questions": [
+    {
+     "q": "Which flow regime gives better hole cleaning, especially in highly deviated wells?",
+     "o": [
+      "Laminar flow",
+      "Transitional flow",
+      "Static flow",
+      "Turbulent flow"
+     ],
+     "a": 3,
+     "why": "The disadvantage is a higher pressure drop and ECD.",
+     "inferred": false
+    },
+    {
+     "q": "What is an advantage of laminar flow?",
+     "o": [
+      "Higher pressure drop",
+      "Less wellbore erosion and lower ECD",
+      "Faster cuttings transport",
+      "Better hole cleaning than turbulent flow"
+     ],
+     "a": 1,
+     "why": "Its hole cleaning is poor compared to turbulent flow.",
+     "inferred": false
+    },
+    {
+     "q": "According to the lecture, turbulent flow occurs when the Reynolds number is:",
+     "o": [
+      "Exactly 1000",
+      "Equal to zero",
+      "Less than 500",
+      "Greater than 2100"
+     ],
+     "a": 3,
+     "why": "Laminar is Re < 500 for most drilling fluids.",
+     "inferred": false
+    },
+    {
+     "q": "If annular velocity (AV) is greater than critical velocity (CV), the flow is:",
+     "o": [
+      "Laminar",
+      "Static",
+      "Transitional only",
+      "Turbulent"
+     ],
+     "a": 3,
+     "why": "AV < CV is laminar; AV > CV is turbulent.",
+     "inferred": false
+    },
+    {
+     "q": "What happens to annular velocity as the hole diameter increases (constant flow rate)?",
+     "o": [
+      "It stays constant",
+      "It becomes critical velocity",
+      "It increases",
+      "It decreases"
+     ],
+     "a": 3,
+     "why": "The annular clearance increases.",
+     "inferred": false
+    },
+    {
+     "q": "Which formula is given for ECD?",
+     "o": [
+      "ECD = Pump rate / TFA",
+      "ECD = TVD x 0.052",
+      "ECD = SPP x 0.052",
+      "ECD = Annular Pressure Loss / (TVD x 0.052)"
+     ],
+     "a": 3,
+     "why": "ECD is the actual pressure exerted while circulating.",
+     "inferred": false
+    },
+    {
+     "q": "What is surge pressure?",
+     "o": [
+      "The pressure increase from running pipe into the hole; a positive value (static MW + pressure loss)",
+      "A pressure loss in surface lines",
+      "The pressure in the annulus when pumps are off",
+      "The pressure drop from pulling pipe out of the hole"
+     ],
+     "a": 0,
+     "why": "Excess surge can cause formation breakdown and lost circulation.",
+     "inferred": false
+    },
+    {
+     "q": "Excessive swab pressure can cause:",
+     "o": [
+      "A wellbore influx (kick)",
+      "Lost circulation",
+      "Higher ECD",
+      "A washout"
+     ],
+     "a": 0,
+     "why": "Swab is a negative value (static MW minus pressure loss).",
+     "inferred": false
+    },
+    {
+     "q": "For cuttings to reach the surface, annular velocity must be:",
+     "o": [
+      "Less than the slip velocity",
+      "Equal to the jet velocity",
+      "Greater than the slip velocity",
+      "Zero"
+     ],
+     "a": 2,
+     "why": "Slip velocity is the rate a cutting falls due to gravity.",
+     "inferred": false
+    },
+    {
+     "q": "What is the recommended jet velocity range for most bits?",
+     "o": [
+      "250 to 450 ft/sec",
+      "600 to 900 ft/sec",
+      "50 to 100 ft/sec",
+      "1000 to 1500 ft/sec"
+     ],
+     "a": 0,
+     "why": "Higher jet velocity improves hole cleaning and ROP.",
+     "inferred": false
+    },
+    {
+     "q": "To optimize bit hydraulic horsepower (HHP), what percentage of the total system pressure loss should be at the bit?",
+     "o": [
+      "About 48%",
+      "About 65%",
+      "About 20%",
+      "About 90%"
+     ],
+     "a": 1,
+     "why": "For jet impact force (IF) it is about 48%.",
+     "inferred": false
+    }
+   ]
+  }
+ ]
+}

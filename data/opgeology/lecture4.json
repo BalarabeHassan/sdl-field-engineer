@@ -1,1 +1,611 @@
-{"id": "lecture4", "title": "Lecture 4 || Gases", "blocks": [{"t": "h1", "text": [{"t": "Lecture Overview:"}]}, {"t": "h2", "text": [{"t": "Drilling Gases and Analysis", "b": 1}]}, {"t": "p", "text": [{"t": "Hydrocarbon gases", "b": 1}, {"t": " composing of methane ("}, {"t": "CH", "i": 1}, {"t": "4) and its homologues ("}, {"t": "CnH", "i": 1}, {"t": "2"}, {"t": "n", "i": 1}, {"t": "+"}, {"t": "n", "i": 1}, {"t": "), Natural gases also often contain small amounts of "}, {"t": "CO", "i": 1}, {"t": "2, "}, {"t": "H", "i": 1}, {"t": "2"}, {"t": "S", "i": 1}, {"t": ", and "}, {"t": "N", "i": 1}, {"t": "2 at normal temperature and pressure."}]}, {"t": "p", "text": [{"t": "Associated Gas", "b": 1}, {"t": " refers to natural gas present in oil pools in a dissolved state or evolving over oil in a free state."}]}, {"t": "h3", "text": [{"t": "Types of Recorded Gases", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Cuttings Gas (Formation Gas):", "b": 1}, {"t": " Liberated from drilled cuttings, recorded and plotted against depth to represent formation content."}]}, {"text": [{"t": "Background Gas:", "b": 1}, {"t": " Small, continuous amounts of gas that may originate from previously drilled sections bleeding into the mud."}]}, {"text": [{"t": "Trip Gas:", "b": 1}, {"t": " An increase in mud gas readings during the first \"bottoms up\" circulation after a trip, caused by a "}, {"t": "swabbing action", "b": 1}, {"t": " that reduces hydrostatic pressure."}]}, {"text": [{"t": "Recycled Gas:", "b": 1}, {"t": " Gas not properly separated by surface equipment or not completely released at the surface that reappears after one complete cycle; it often contains a larger proportion of heavy gases."}]}, {"text": [{"t": "Connection Gas:", "b": 1}, {"t": " Similar to trip gas, it appears with the first \"bottoms up\" after a connection due to reduced hydrostatic head when pumps are shut off (loss of "}, {"t": "E.C.D.", "b": 1}, {"t": ") and upward pipe movement “swabbing”."}]}, {"text": [{"t": "Pumps Off Gas:", "b": 1}, {"t": " Occurs when pumps are turned off and ECD is lost; if formation pressure is near balance with drilling fluid pressure, gas may enter the wellbore, and appears at or around the first bottoms up strokes after the pump off “similar to the connection gases but not specifically at a connection”."}]}, {"text": [{"t": "Swab Gas:", "b": 1}, {"t": " Gas entering the wellbore due to downward fluid flow created when the drill string is moved upward while pumps are off or on, if happened while pumps are on it indicated that the formation pressure is near balance with drilling fluid pressure."}]}, {"text": [{"t": "Kelly Gas:", "b": 1}, {"t": " Results from air trapped in the drill string during a connection, and is identified by the time of its appearance relative to the time of connection and the pump rate to get this gas down the drillstring up the annulus.."}]}]}, {"t": "h3", "text": [{"t": "Gas Ratio Analysis", "b": 1}]}, {"t": "p", "text": [{"t": "Mud logging uses three primary ratios to manifest reservoir fluid types:"}]}, {"t": "h3", "text": [{"t": "1. Hydrocarbon Wetness (", "b": 1}, {"t": "Wh", "i": 1}, {"t": " or GWR):", "b": 1}]}, {"t": "quote", "text": [{"t": "is a percentage ratio to evaluate the fluid type in a formation by comparing the concentration “density” of heavier hydrocarbon gases to total hydrocarbon gases."}]}, {"t": "eq", "latex": "W_h = \\frac{C_2 + C_3 + C_4 + C_5}{C_1 + C_2 + C_3 + C_4 + C_5} \\times 100"}, {"t": "bullets", "items": [{"text": [{"t": "< 0.5:", "b": 1}, {"t": " Dry gas."}]}, {"text": [{"t": "0.5 – 17.5:", "b": 1}, {"t": " Potential gas (increasing density with increasing value)."}], "children": [{"eq": "B_h = \\frac{C_1 + C_2}{C_3 + C_4 + C_5}"}]}, {"text": [{"t": "17.5 – 40:", "b": 1}, {"t": " Potential oil (increasing density with increasing value)."}]}, {"text": [{"t": "> 40:", "b": 1}, {"t": " Residual oil."}]}]}, {"t": "h3", "text": [{"t": "2. Hydrocarbon Balance (", "b": 1}, {"t": "Bh", "i": 1}, {"t": " or LHR):", "b": 1}]}, {"t": "quote", "text": [{"t": "This parameter has been found to be related to the density of the reservoir fluid, as the value decreases, the fluid density increases."}]}, {"t": "bullets", "items": [{"text": [{"t": "as the values decrease the fluid density increases."}]}, {"text": [{"t": "If "}, {"t": "Bh ", "i": 1}, {"t": "> 100, the zone is excessively dry gas."}]}, {"text": [{"t": "If "}, {"t": "Bh ", "i": 1}, {"t": "> "}, {"t": "Wh", "i": 1}, {"t": " (in the gas phase), the closer the curves, the denser the gas."}]}]}, {"t": "h3", "text": [{"t": "3. Hydrocarbon Character (", "b": 1}, {"t": "Ch", "i": 1}, {"t": "):", "b": 1}]}, {"t": "quote", "text": [{"t": "This parameter is used when excessive dry gas is present, which retards the Wh and Bh, affecting their values. The Ch can also be used as a check, and will aid in determining whether gas/oil or condensate is present."}]}, {"t": "eq", "latex": "C_h = \\frac{C_4 + C_5}{C_3}"}, {"t": "bullets", "items": [{"text": [{"t": "Used as a check when excessive dry gas retards "}, {"t": "Wh", "i": 1}, {"t": " and "}, {"t": "Bh", "i": 1}, {"t": "."}]}, {"text": [{"t": "Ch ", "i": 1}, {"t": "< 0.5"}, {"t": ":", "b": 1}, {"t": " Confirms gas potential. and indicates that the Wh and Bh interpretation is correct."}]}, {"text": [{"t": "Ch ", "i": 1}, {"t": "> 0.5"}, {"t": ":", "b": 1}, {"t": " Indicates gas/light oil or condensate."}]}]}, {"t": "divider"}]}
+{
+ "id": "lecture4",
+ "title": "Lecture 4 || Gases",
+ "blocks": [
+  {
+   "t": "h1",
+   "text": [
+    {
+     "t": "Lecture Overview:"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": [
+    {
+     "t": "Drilling Gases and Analysis",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Hydrocarbon gases",
+     "b": 1
+    },
+    {
+     "t": " composing of methane ("
+    },
+    {
+     "t": "CH",
+     "i": 1
+    },
+    {
+     "t": "4) and its homologues ("
+    },
+    {
+     "t": "CnH",
+     "i": 1
+    },
+    {
+     "t": "2"
+    },
+    {
+     "t": "n",
+     "i": 1
+    },
+    {
+     "t": "+"
+    },
+    {
+     "t": "n",
+     "i": 1
+    },
+    {
+     "t": "), Natural gases also often contain small amounts of "
+    },
+    {
+     "t": "CO",
+     "i": 1
+    },
+    {
+     "t": "2, "
+    },
+    {
+     "t": "H",
+     "i": 1
+    },
+    {
+     "t": "2"
+    },
+    {
+     "t": "S",
+     "i": 1
+    },
+    {
+     "t": ", and "
+    },
+    {
+     "t": "N",
+     "i": 1
+    },
+    {
+     "t": "2 at normal temperature and pressure."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Associated Gas",
+     "b": 1
+    },
+    {
+     "t": " refers to natural gas present in oil pools in a dissolved state or evolving over oil in a free state."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "Types of Recorded Gases",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Cuttings Gas (Formation Gas):",
+       "b": 1
+      },
+      {
+       "t": " Liberated from drilled cuttings, recorded and plotted against depth to represent formation content."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Background Gas:",
+       "b": 1
+      },
+      {
+       "t": " Small, continuous amounts of gas that may originate from previously drilled sections bleeding into the mud."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Trip Gas:",
+       "b": 1
+      },
+      {
+       "t": " An increase in mud gas readings during the first \"bottoms up\" circulation after a trip, caused by a "
+      },
+      {
+       "t": "swabbing action",
+       "b": 1
+      },
+      {
+       "t": " that reduces hydrostatic pressure."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Recycled Gas:",
+       "b": 1
+      },
+      {
+       "t": " Gas not properly separated by surface equipment or not completely released at the surface that reappears after one complete cycle; it often contains a larger proportion of heavy gases."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Connection Gas:",
+       "b": 1
+      },
+      {
+       "t": " Similar to trip gas, it appears with the first \"bottoms up\" after a connection due to reduced hydrostatic head when pumps are shut off (loss of "
+      },
+      {
+       "t": "E.C.D.",
+       "b": 1
+      },
+      {
+       "t": ") and upward pipe movement “swabbing”."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Pumps Off Gas:",
+       "b": 1
+      },
+      {
+       "t": " Occurs when pumps are turned off and ECD is lost; if formation pressure is near balance with drilling fluid pressure, gas may enter the wellbore, and appears at or around the first bottoms up strokes after the pump off “similar to the connection gases but not specifically at a connection”."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Swab Gas:",
+       "b": 1
+      },
+      {
+       "t": " Gas entering the wellbore due to downward fluid flow created when the drill string is moved upward while pumps are off or on, if happened while pumps are on it indicated that the formation pressure is near balance with drilling fluid pressure."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Kelly Gas:",
+       "b": 1
+      },
+      {
+       "t": " Results from air trapped in the drill string during a connection, and is identified by the time of its appearance relative to the time of connection and the pump rate to get this gas down the drillstring up the annulus.."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "Gas Ratio Analysis",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Mud logging uses three primary ratios to manifest reservoir fluid types:"
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "1. Hydrocarbon Wetness (",
+     "b": 1
+    },
+    {
+     "t": "Wh",
+     "i": 1
+    },
+    {
+     "t": " or GWR):",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "text": [
+    {
+     "t": "is a percentage ratio to evaluate the fluid type in a formation by comparing the concentration “density” of heavier hydrocarbon gases to total hydrocarbon gases."
+    }
+   ]
+  },
+  {
+   "t": "eq",
+   "latex": "W_h = \\frac{C_2 + C_3 + C_4 + C_5}{C_1 + C_2 + C_3 + C_4 + C_5} \\times 100"
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "< 0.5:",
+       "b": 1
+      },
+      {
+       "t": " Dry gas."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "0.5 – 17.5:",
+       "b": 1
+      },
+      {
+       "t": " Potential gas (increasing density with increasing value)."
+      }
+     ],
+     "children": [
+      {
+       "eq": "B_h = \\frac{C_1 + C_2}{C_3 + C_4 + C_5}"
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "17.5 – 40:",
+       "b": 1
+      },
+      {
+       "t": " Potential oil (increasing density with increasing value)."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "> 40:",
+       "b": 1
+      },
+      {
+       "t": " Residual oil."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "2. Hydrocarbon Balance (",
+     "b": 1
+    },
+    {
+     "t": "Bh",
+     "i": 1
+    },
+    {
+     "t": " or LHR):",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "text": [
+    {
+     "t": "This parameter has been found to be related to the density of the reservoir fluid, as the value decreases, the fluid density increases."
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "as the values decrease the fluid density increases."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "If "
+      },
+      {
+       "t": "Bh ",
+       "i": 1
+      },
+      {
+       "t": "> 100, the zone is excessively dry gas."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "If "
+      },
+      {
+       "t": "Bh ",
+       "i": 1
+      },
+      {
+       "t": "> "
+      },
+      {
+       "t": "Wh",
+       "i": 1
+      },
+      {
+       "t": " (in the gas phase), the closer the curves, the denser the gas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "3. Hydrocarbon Character (",
+     "b": 1
+    },
+    {
+     "t": "Ch",
+     "i": 1
+    },
+    {
+     "t": "):",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "text": [
+    {
+     "t": "This parameter is used when excessive dry gas is present, which retards the Wh and Bh, affecting their values. The Ch can also be used as a check, and will aid in determining whether gas/oil or condensate is present."
+    }
+   ]
+  },
+  {
+   "t": "eq",
+   "latex": "C_h = \\frac{C_4 + C_5}{C_3}"
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Used as a check when excessive dry gas retards "
+      },
+      {
+       "t": "Wh",
+       "i": 1
+      },
+      {
+       "t": " and "
+      },
+      {
+       "t": "Bh",
+       "i": 1
+      },
+      {
+       "t": "."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Ch ",
+       "i": 1
+      },
+      {
+       "t": "< 0.5"
+      },
+      {
+       "t": ":",
+       "b": 1
+      },
+      {
+       "t": " Confirms gas potential. and indicates that the Wh and Bh interpretation is correct."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Ch ",
+       "i": 1
+      },
+      {
+       "t": "> 0.5"
+      },
+      {
+       "t": ":",
+       "b": 1
+      },
+      {
+       "t": " Indicates gas/light oil or condensate."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "divider"
+  },
+  {
+   "t": "quiz",
+   "title": "Check your Knowledge",
+   "questions": [
+    {
+     "q": "Which gas is the main component of hydrocarbon gases in drilling?",
+     "o": [
+      "Hydrogen sulfide (H2S)",
+      "Carbon dioxide (CO2)",
+      "Nitrogen (N2)",
+      "Methane (CH4)"
+     ],
+     "a": 3,
+     "why": "Hydrocarbon gases are made of methane and its homologues.",
+     "inferred": false
+    },
+    {
+     "q": "A rise in mud gas during the first 'bottoms up' after a trip, caused by swabbing, is called:",
+     "o": [
+      "Kelly gas",
+      "Trip gas",
+      "Background gas",
+      "Recycled gas"
+     ],
+     "a": 1,
+     "why": "Trip gas appears after a trip because swabbing reduces hydrostatic pressure.",
+     "inferred": false
+    },
+    {
+     "q": "Gas that was not separated properly at surface and reappears after one full cycle is:",
+     "o": [
+      "Swab gas",
+      "Connection gas",
+      "Cuttings gas",
+      "Recycled gas"
+     ],
+     "a": 3,
+     "why": "Recycled gas often has a larger proportion of heavy components.",
+     "inferred": false
+    },
+    {
+     "q": "Which gas is caused by air trapped in the drill string during a connection?",
+     "o": [
+      "Background gas",
+      "Trip gas",
+      "Kelly gas",
+      "Pumps off gas"
+     ],
+     "a": 2,
+     "why": "Kelly gas comes from air trapped in the string during a connection.",
+     "inferred": false
+    },
+    {
+     "q": "Connection gas appears because of:",
+     "o": [
+      "Increased mud weight",
+      "A broken shaker screen",
+      "Reduced hydrostatic head when pumps are shut off (loss of ECD) and swabbing from pipe movement",
+      "Drilling through a salt section"
+     ],
+     "a": 2,
+     "why": "It is similar to trip gas but at a connection.",
+     "inferred": false
+    },
+    {
+     "q": "Which formula gives the Hydrocarbon Wetness (Wh)?",
+     "o": [
+      "Wh = (C4+C5) / C3",
+      "Wh = C1 / (C2+C3) x 100",
+      "Wh = (C1+C2) / (C3+C4+C5) x 100",
+      "Wh = (C2+C3+C4+C5) / (C1+C2+C3+C4+C5) x 100"
+     ],
+     "a": 3,
+     "why": "Wetness compares the heavier gases to the total hydrocarbon gases.",
+     "inferred": false
+    },
+    {
+     "q": "A Wh value below 0.5 indicates:",
+     "o": [
+      "Dry gas",
+      "Potential oil",
+      "Residual oil",
+      "Potential gas"
+     ],
+     "a": 0,
+     "why": "Wh < 0.5 is dry gas; 0.5 to 17.5 potential gas.",
+     "inferred": false
+    },
+    {
+     "q": "A Wh value above 40 indicates:",
+     "o": [
+      "Residual oil",
+      "Potential oil",
+      "Dry gas",
+      "Potential gas"
+     ],
+     "a": 0,
+     "why": "Wh > 40 is residual oil; 17.5 to 40 is potential oil.",
+     "inferred": false
+    },
+    {
+     "q": "As the Hydrocarbon Balance (Bh) value decreases, the fluid density:",
+     "o": [
+      "Becomes zero",
+      "Increases",
+      "Decreases",
+      "Stays the same"
+     ],
+     "a": 1,
+     "why": "The lecture states that as Bh decreases, fluid density increases.",
+     "inferred": false
+    },
+    {
+     "q": "What does a Hydrocarbon Character (Ch) value above 0.5 indicate?",
+     "o": [
+      "That the Wh and Bh values are correct for gas",
+      "Gas/light oil or condensate",
+      "Residual oil only",
+      "Dry gas only"
+     ],
+     "a": 1,
+     "why": "Ch = (C4+C5)/C3. Ch < 0.5 confirms gas potential; Ch > 0.5 indicates gas/light oil or condensate.",
+     "inferred": false
+    }
+   ]
+  }
+ ]
+}

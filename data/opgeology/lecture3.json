@@ -1,1 +1,2617 @@
-{"id": "lecture3", "title": "Lecture 3 || Sample Description", "blocks": [{"t": "h1", "text": [{"t": "Lecture Overview:"}]}, {"t": "h3", "text": [{"t": "Standardized Sample Description Guidelines", "b": 1}]}, {"t": "p", "text": [{"t": "A. General Preparation", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Descriptions should follow a standardized order to ensure uniformity and save time."}]}, {"text": [{"t": "Samples should be viewed under "}, {"t": "constant ten-power magnification", "b": 1}, {"t": " (10X Microscope) with a consistent light source."}]}, {"text": [{"t": "Wetting samples helps clean off mud and reveals rock characteristics hidden when dry."}]}]}, {"t": "p", "text": [{"t": "B. Sandstone Description Guidelines", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Color:", "b": 1}, {"t": " Determined by mineral content and staining. It should be described based on wet samples."}]}, {"text": [{"t": "Optics:", "b": 1}, {"t": " Described as clear/transparent, translucent (diffuse light), or opaque."}]}, {"text": [{"t": "Grain Size:", "b": 1}, {"t": " Measured using the "}, {"t": "Wentworth scale", "b": 1}, {"t": "; range must be represented accurately (e.g., \"fine to medium\" vs. \"predominantly medium\")."}]}, {"text": [{"t": "Shape:", "b": 1}, {"t": " Includes "}, {"t": "Sphericity", "b": 1}, {"t": " (volume comparison to a perfect sphere) and "}, {"t": "Roundness", "b": 1}, {"t": " (sharpness of edges, ranging from Angular to Well-rounded)."}]}, {"text": [{"t": "Sorting:", "b": 1}, {"t": " Measures size frequency distribution (Well Sorted = 90% in 1-2 size classes)."}]}, {"text": [{"t": "Cement vs. Matrix:", "b": 1}, {"t": " Cement is a chemical precipitate (calcitic or siliceous); Matrix consists of smaller grains (typically clay) filling intersections."}]}, {"text": [{"t": "Porosity:", "b": 1}, {"t": " Typically intergranular in sandstone; estimation is qualitative and performed on dry samples."}]}]}, {"t": "p", "text": [{"t": "C. Claystone/Shale Description Guidelines", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Color:", "b": 1}, {"t": " Describe the sample color after breaking a cutting to expose a clean surface."}]}, {"text": [{"t": "Hardness:", "b": 1}, {"t": " A measure of lithification tested with a probe: Soft (no resistance), Firm (breaks easily), Hard (pressure needed), and Very Hard (cuttings jump when pressed)."}]}, {"text": [{"t": "Break:", "b": 1}, {"t": " How a sample fails (e.g., Amorphous, Crumbly, Splintry)."}]}, {"text": [{"t": "Calcareousness:", "b": 1}, {"t": " Tested with 10% HCl on a fresh surface, ranging from Non-calcareous to Very Calcareous (effervescent/violent reaction)."}]}]}, {"t": "p", "text": [{"t": "D. Limestone (Carbonate) Description Guidelines", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Texture:", "b": 1}, {"t": " Must follow the "}, {"t": "Dunham Classification", "b": 1}, {"t": " (e.g., Mudstone, Wackestone, Packstone, Grainstone, Boundstone, Crystalline)."}]}, {"text": [{"t": "Crystallinity:", "b": 1}, {"t": " Measure of crystal size ranging from Cryptocrystalline (< 1/256 mm) to Very Coarse Crystalline (1-2 mm)."}]}, {"text": [{"t": "Porosity Types:", "b": 1}, {"t": " Includes Intercrystalline (primary), Intergranular (typical of chalk), Oolitic (packing of fossil spheres), Vuggy (leaching channels), Fracture, and Fossiliferous."}]}]}, {"t": "p", "text": [{"t": "E. Evaporite Description Guidelines", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Optics:", "b": 1}, {"t": " Often combined with color for detail (e.g., \"translucent yellow\")."}]}, {"text": [{"t": "Break:", "b": 1}, {"t": " Reflects crystal habit; "}, {"t": "Halite", "b": 1}, {"t": " exhibits a cubic break, while "}, {"t": "Anhydrite and Gypsum", "b": 1}, {"t": " exhibit an acicular break."}]}]}, {"t": "p", "text": [{"t": "F. Hydrocarbon Show Analysis", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Oil Staining:", "b": 1}, {"t": " Related to oil gravity; heavy oil is dark brown, light oil is paler."}]}, {"text": [{"t": "Direct Fluorescence:", "b": 1}, {"t": " Viewed under long-wave UV light; heavier oils show dull brown/gold, while light oils show blue-white/cream."}]}, {"text": [{"t": "Solvent Cut Fluorescence:", "b": 1}], "children": [{"text": [{"t": "Stream Cut:", "b": 1}, {"t": " Hydrocarbons move off cuttings into the solvent (described by intensity, color, and type like \"streaming\" or \"blooming\")."}]}, {"text": [{"t": "Crush Cut:", "b": 1}, {"t": " Grain is crushed in solvent to evaluate porosity/permeability."}]}]}, {"text": [{"t": "Residue Color:", "b": 1}, {"t": " Observed in natural light after the solvent has precipitated."}]}, {"text": [{"t": "Odor:", "b": 1}, {"t": " Noticed during drying; methane through butane have no odor, while heavier hydrocarbons range from faint to strong."}]}]}, {"t": "divider"}, {"t": "h1", "text": [{"t": "Comprehensive Summary “for deeper knowledge”:"}]}, {"t": "p", "text": [{"t": "1.3 Sample Identification and Description", "b": 1}]}, {"t": "p", "text": [{"t": "Sample Description", "b": 1}, {"t": " requires the use of standard techniques to ensure thoroughness and accuracy. It is essential to examine each sample under a microscope and utilize specific preparatory steps."}]}, {"t": "bullets", "items": [{"text": [{"t": "Wetting Samples:", "b": 1}, {"t": " This process is critical as it cleans off mud and contamination while revealing rock characteristics that are not visible in dry samples."}]}, {"text": [{"t": "Abbreviations:", "b": 1}, {"t": " These are mandatory for recording descriptions on lithological logs. They vary by company, but generally, "}, {"t": "Nouns", "b": 1}, {"t": " are designated with capital initial letters, while other terms are abbreviated in entirely small letters."}]}, {"text": [{"t": "Standardized Order of Description:", "b": 1}, {"t": " This is required to:"}], "children": [{"text": [{"t": "Reduce the chance of missing important properties."}]}, {"text": [{"t": "Increase uniformity across different loggers."}]}, {"text": [{"t": "Save time for those reading the descriptions."}]}]}, {"text": [{"t": "-------------------------------------------------------------------------------"}]}]}, {"t": "p", "text": [{"t": "1.3.1 Sandstone Description Guidelines", "b": 1}]}, {"t": "p", "text": [{"t": "The first stage in describing "}, {"t": "Clastic Rocks", "b": 1}, {"t": " (rocks classified based on mineral content and grain size) is determining the specific rock type."}]}, {"t": "p", "text": [{"t": "A. Color and Optics", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Color:", "b": 1}, {"t": " Can be a mass effect of component grains, a result of the "}, {"t": "Cement", "b": 1}, {"t": " (chemical precipitate around grains) or "}, {"t": "Matrix", "b": 1}, {"t": " (smaller grains filling intersections), or from staining."}], "children": [{"text": [{"t": "Description Standards:", "b": 1}, {"t": " Must be performed on wet samples under 10-power magnification using a constant light source."}]}, {"text": [{"t": "Reference:", "b": 1}, {"t": " All colors should be referenced to the "}, {"t": "Munsell Rock Color Chart", "b": 1}, {"t": "."}]}, {"text": [{"t": "Contamination:", "b": 1}, {"t": " Drilling mud additives, bit fragments, or pipe fragments (rust) can stain samples. A freshly exposed surface should always be examined."}]}]}, {"text": [{"t": "Optics:", "b": 1}, {"t": " A summary of how individual grains interact with light:"}], "children": [{"text": [{"t": "Clear/transparent:", "b": 1}, {"t": " Allows the passage of light regardless of color."}]}, {"text": [{"t": "Translucent:", "b": 1}, {"t": " Allows diffuse passage of light."}]}, {"text": [{"t": "Opaque:", "b": 1}, {"t": " Does not allow light to pass."}]}]}]}, {"t": "p", "text": [{"t": "B. Texture: Grain Size, Shape, and Sorting", "b": 1}]}, {"t": "p", "text": [{"t": "Rock Texture", "b": 1}, {"t": " is the function of the size, shape, and arrangement of constituent elements."}]}, {"t": "p", "text": [{"t": "1. Grain Size", "b": 1}, {"t": " Grains are measured using a grain size chart and the "}, {"t": "Wentworth Scale", "b": 1}, {"t": "."}]}, {"t": "table", "rows": [[[{"t": "Boulders", "b": 1}], [{"t": "> 256 mm"}], [{"t": "-8"}], [{"t": "Gravel / Rudites"}]], [[{"t": "Cobbles", "b": 1}], [{"t": "64 mm"}], [{"t": "-6"}], [{"t": "Gravel / Rudites"}]], [[{"t": "Pebbles", "b": 1}], [{"t": "4 mm"}], [{"t": "-2"}], [{"t": "Gravel / Rudites"}]], [[{"t": "Granules", "b": 1}], [{"t": "2 mm"}], [{"t": "-1"}], [{"t": "Gravel / Rudites"}]], [[{"t": "Very Coarse Sand", "b": 1}], [{"t": "1 mm"}], [{"t": "0"}], [{"t": "Sand / Sandstones"}]], [[{"t": "Coarse Sand", "b": 1}], [{"t": "1/2 mm"}], [{"t": "1"}], [{"t": "Sand / Sandstones"}]], [[{"t": "Medium Sand", "b": 1}], [{"t": "1/4 mm"}], [{"t": "2"}], [{"t": "Sand / Sandstones"}]], [[{"t": "Fine Sand", "b": 1}], [{"t": "1/8 mm"}], [{"t": "3"}], [{"t": "Sand / Sandstones"}]], [[{"t": "Very Fine Sand", "b": 1}], [{"t": "1/16 mm"}], [{"t": "4"}], [{"t": "Sand / Sandstones"}]], [[{"t": "Silt", "b": 1}], [{"t": "1/256 mm"}], [{"t": "8"}], [{"t": "Mud / Lutites"}]], [[{"t": "Clay", "b": 1}], [{"t": "< 1/256 mm"}], [{"t": "8"}], [{"t": "Mud / Lutites"}]]], "header": [[{"t": "Wentworth Size Class", "b": 1}], [{"t": "Size Range (mm)", "b": 1}], [{"t": "Phi Units", "b": 1}], [{"t": "Sediment/Rock Name", "b": 1}]]}, {"t": "p", "text": [{"t": "Source:", "i": 1}]}, {"t": "p", "text": [{"t": "2. Shape", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Sphericity:", "b": 1}, {"t": " A comparison of the surface area of a sphere of the same volume as the grain with the surface area of the grain itself."}]}, {"text": [{"t": "Roundness:", "b": 1}, {"t": " The sharpness of the edges and corners of a fragment."}], "children": [{"text": [{"t": "Angular:", "b": 1}, {"t": " Sharp edges/corners; little evidence of wear."}]}, {"text": [{"t": "Subangular:", "b": 1}, {"t": " Faces untouched; edges/corners rounded."}]}, {"text": [{"t": "Subrounded:", "b": 1}, {"t": " Edges/corners rounded to smooth curves; original faces reduced."}]}, {"text": [{"t": "Rounded:", "b": 1}, {"t": " Original faces mostly destroyed; broad curves."}]}, {"text": [{"t": "Well rounded:", "b": 1}, {"t": " No original faces or corners remain; entire surface consists of broad curves."}]}]}]}, {"t": "p", "text": [{"t": "3. Sorting", "b": 1}, {"t": " A measure of the size frequency distribution based on the Payne (1942) classification:"}]}, {"t": "table", "rows": [[[{"t": "Well Sorted", "b": 1}], [{"t": "90% of grains fall in 1 or 2 size classes."}]], [[{"t": "Moderately Sorted", "b": 1}], [{"t": "90% of grains fall in 3 or 4 size classes."}]], [[{"t": "Poorly Sorted", "b": 1}], [{"t": "90% of grains fall in 5 or more size classes."}]]], "header": [[{"t": "Classification", "b": 1}], [{"t": "Description", "b": 1}]]}, {"t": "p", "text": [{"t": "C. Cementation and Porosity", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Cement:", "b": 1}, {"t": " Chemical precipitate (usually silica or calcite) deposited around grains."}]}, {"text": [{"t": "Matrix:", "b": 1}, {"t": " Small individual grains (commonly "}, {"t": "Clay", "b": 1}, {"t": ") filling intersections between larger grains."}]}, {"text": [{"t": "Testing:", "b": 1}, {"t": " 10% HCl is used to identify cement; "}, {"t": "Calcitic", "b": 1}, {"t": " cement reacts/effervesces, while "}, {"t": "Siliceous", "b": 1}, {"t": " cement does not."}]}]}, {"t": "p", "text": [{"t": "Degree of Cementation Table:", "b": 1}, {"t": " | Degree | Description | | :--- | :--- | | "}, {"t": "Loose", "b": 1}, {"t": " | No cement. | | "}, {"t": "Weak/Poor", "b": 1}, {"t": " | Grains are easily parted. | | "}, {"t": "Moderate", "b": 1}, {"t": " | Pressure on a probe is required to part grains. | | "}, {"t": "Very Well/Strong", "b": 1}, {"t": " | Cuttings fracture through the actual sand grains. |"}]}, {"t": "bullets", "items": [{"text": [{"t": "Visible Porosity:", "b": 1}, {"t": " The fraction of void space; in sandstone, this is typically "}, {"t": "Intergranular Porosity", "b": 1}, {"t": " (voids at grain contacts). It is a qualitative measurement performed on dry samples."}], "children": [{"text": [{"t": "Descriptions:", "b": 1}, {"t": " No visible, poor visible, fair visible, and good visible porosity."}]}]}]}, {"t": "p", "text": [{"t": "D. Accessories and Oil Shows", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Accessories:", "b": 1}, {"t": " Trace minerals such as Glauconite, Pyrite, Mica, Feldspar, Coal, or carbonaceous material."}]}, {"text": [{"t": "Oil Shows:", "b": 1}, {"t": " Every Sandstone sample "}, {"t": "must", "b": 1}, {"t": " be examined for a show."}]}, {"text": [{"t": "-------------------------------------------------------------------------------"}]}]}, {"t": "p", "text": [{"t": "1.3.2 Claystone/Shale Description Guidelines", "b": 1}]}, {"t": "p", "text": [{"t": "Used for clastic rocks with grain sizes smaller than very fine sand."}]}, {"t": "bullets", "items": [{"text": [{"t": "Color:", "b": 1}, {"t": " Determined by breaking and wetting a cutting to observe a clean surface without drilling fluid staining. Use only colors from the "}, {"t": "Munsell Color Chart", "b": 1}, {"t": "."}]}, {"text": [{"t": "Hardness:", "b": 1}, {"t": " A measure of "}, {"t": "Lithification", "b": 1}, {"t": " (the process of turning sediment into stone). It must be tested using a "}, {"t": "Sample Pick/Probe", "b": 1}, {"t": ", never forceps."}]}]}, {"t": "table", "rows": [[[{"t": "Soft", "b": 1}], [{"t": "No resistance to pressure."}]], [[{"t": "Firm", "b": 1}], [{"t": "Some resistance but easily broken."}]], [[{"t": "Hard", "b": 1}], [{"t": "Pressure from probe is needed to break."}]], [[{"t": "Very Hard", "b": 1}], [{"t": "Cuttings jump out of the tray when pressed with the probe."}]]], "header": [[{"t": "Degree of Hardness", "b": 1}], [{"t": "Description", "b": 1}]]}, {"t": "bullets", "items": [{"text": [{"t": "Break:", "b": 1}, {"t": " How a sample fails (e.g., Amorphous, Plastic, Crumbly, Blocky, Angular, or "}, {"t": "Splintry", "b": 1}, {"t": ")."}]}, {"text": [{"t": "Calcareousness:", "b": 1}, {"t": " Tested by placing cuttings in a spot dish with 10% HCl."}]}]}, {"t": "table", "rows": [[[{"t": "Non Calcareous", "b": 1}], [{"t": "No reaction with HCl."}]], [[{"t": "Slightly Calcareous", "b": 1}], [{"t": "Occasional bubbles produced."}]], [[{"t": "Moderately Calcareous", "b": 1}], [{"t": "Common bubbles; may slightly move a grain."}]], [[{"t": "Calcareous", "b": 1}], [{"t": "Effervescent in cold HCl."}]], [[{"t": "Very Calcareous", "b": 1}], [{"t": "Vigorous reaction; cuttings may \"float\" and move violently."}]]], "header": [[{"t": "Term", "b": 1}], [{"t": "Description", "b": 1}]]}, {"t": "bullets", "items": [{"text": [{"t": "Accessories & Fossils:", "b": 1}, {"t": " Note accessory minerals (Glauconite, pyrite, etc.). Write that fossils are \"present\" unless a species is identified with absolute certainty."}]}, {"text": [{"t": "-------------------------------------------------------------------------------"}]}]}, {"t": "p", "text": [{"t": "1.3.3 Limestone (Carbonate) Description Guidelines", "b": 1}]}, {"t": "p", "text": [{"t": "Includes Limestone, Dolomite, and Chalk."}]}, {"t": "bullets", "items": [{"text": [{"t": "Texture:", "b": 1}, {"t": " Must follow the "}, {"t": "Dunham Classification (1962)", "b": 1}, {"t": " based on matrix content:"}], "children": [{"text": [{"t": "Mudstone:", "b": 1}, {"t": " Mud-supported; <10% grains."}]}, {"text": [{"t": "Wackestone:", "b": 1}, {"t": " Mud-supported; >10% grains."}]}, {"text": [{"t": "Packstone:", "b": 1}, {"t": " Grain-supported; contains mud."}]}, {"text": [{"t": "Grainstone:", "b": 1}, {"t": " Grain-supported; lacks mud."}]}, {"text": [{"t": "Boundstone:", "b": 1}, {"t": " Original components were bound together during deposition."}]}, {"text": [{"t": "Crystalline:", "b": 1}, {"t": " Depositional texture is not recognizable."}]}]}, {"text": [{"t": "Crystallinity:", "b": 1}, {"t": " Measure of crystal size:"}], "children": [{"text": [{"t": "Cryptocrystalline:", "b": 1}, {"t": " < 1/256 mm."}]}, {"text": [{"t": "Microcrystalline:", "b": 1}, {"t": " 1/256 to 1/16 mm."}]}, {"text": [{"t": "Very Fine Crystalline:", "b": 1}, {"t": " 1/16 to 1/8 mm."}]}, {"text": [{"t": "Fine Crystalline:", "b": 1}, {"t": " 1/8 to 1/4 mm."}]}, {"text": [{"t": "Medium Crystalline:", "b": 1}, {"t": " 1/4 to 1/2 mm."}]}, {"text": [{"t": "Coarse Crystalline:", "b": 1}, {"t": " 1/2 to 1 mm."}]}, {"text": [{"t": "Very Coarse Crystalline:", "b": 1}, {"t": " 1 to 2 mm."}]}]}, {"text": [{"t": "Cement Identification:", "b": 1}], "children": [{"text": [{"t": "Calcite:", "b": 1}, {"t": " Effervesces in cold HCl."}]}, {"text": [{"t": "Dolomite:", "b": 1}, {"t": " Effervesces in warm HCl."}]}, {"text": [{"t": "Anhydrite:", "b": 1}, {"t": " Forms a white precipitate in "}, {"t": "BaCl2", "b": 1}, {"t": " (Barium Chloride)."}]}, {"text": [{"t": "Quartzite/Cherty:", "b": 1}, {"t": " No reaction with HCl or BaCl2; very hard."}]}]}]}, {"t": "p", "text": [{"t": "Porosity in Carbonates", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "Intercrystalline:", "b": 1}, {"t": " Primary porosity from voids between crystals; seldom leads to economic reservoirs."}]}, {"text": [{"t": "Intergranular:", "b": 1}, {"t": " Typical of chalk; high porosity (up to 30%) but low permeability (~1 md)."}]}, {"text": [{"t": "Oolitic:", "b": 1}, {"t": " Results from the packing of "}, {"t": "Ooliths", "b": 1}, {"t": " (fossil spheres)."}]}, {"text": [{"t": "Vuggy:", "b": 1}, {"t": " Results from leaching by solutions; characterized by channels and large openings ("}, {"t": "Vugs", "b": 1}, {"t": ")."}]}, {"text": [{"t": "Fracture:", "b": 1}, {"t": " Created by earth movements; recognized by straight sides on cuttings and veins of minerals."}]}, {"text": [{"t": "Fossiliferous:", "b": 1}, {"t": " Developed by leaching when fossil remains are dissolved away."}]}]}, {"t": "bullets", "items": [{"text": [{"t": "-------------------------------------------------------------------------------"}]}]}, {"t": "p", "text": [{"t": "1.3.4 Evaporite Description Guidelines", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Optics:", "b": 1}, {"t": " Described as Clear/transparent, Translucent, or Opaque."}]}, {"text": [{"t": "Break:", "b": 1}, {"t": " Reflects the crystal habit:"}], "children": [{"text": [{"t": "Halite:", "b": 1}, {"t": " Exhibits a "}, {"t": "Cubic Break", "b": 1}, {"t": "."}]}, {"text": [{"t": "Anhydrite and Gypsum:", "b": 1}, {"t": " Exhibit an "}, {"t": "Acicular Break", "b": 1}, {"t": " (elongate prismatic crystals)."}]}]}, {"text": [{"t": "-------------------------------------------------------------------------------"}]}]}, {"t": "p", "text": [{"t": "1.3.5 Hydrocarbon Show Analysis", "b": 1}]}, {"t": "p", "text": [{"t": "Evaluation includes visual inspection and analysis using a microscope and "}, {"t": "UV-Box", "b": 1}, {"t": " (ultraviolet light)."}]}, {"t": "p", "text": [{"t": "A. Visual and Natural Fluorescence", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Oil Staining:", "b": 1}, {"t": " Observed in natural light. Color relates to oil gravity: "}, {"t": "Heavy oils", "b": 1}, {"t": " are dark brown; "}, {"t": "Light oils", "b": 1}, {"t": " are pale."}]}, {"text": [{"t": "Direct Natural Fluorescence:", "b": 1}, {"t": " Viewed under long-wave UV light."}]}]}, {"t": "p", "text": [{"t": "API Gravity vs. Fluorescence Table:", "b": 1}, {"t": " | Weight | API Gravity | Fluorescence | | :--- | :--- | :--- | | "}, {"t": "Heaviest", "b": 1}, {"t": " | < 10 | Non Fluorescent — Dull Brown | | | 10 – 15 | Yellow Brown — Gold | | | 15 – 25 | Gold — Orange | | | 25 – 35 | Yellow or Bright Yellow | | | 35 – 45 | White — Pale Yellow | | "}, {"t": "Lightest", "b": 1}, {"t": " | Over 45 | Blue White — Cream |"}]}, {"t": "p", "text": [{"t": "B. Solvent Cut and Residue", "b": 1}]}, {"t": "bullets", "items": [{"text": [{"t": "Solvent Cut Fluorescence:", "b": 1}, {"t": " Adding a solvent (like IPA) to cuttings to liberate oil."}], "children": [{"text": [{"t": "Stream Cut:", "b": 1}, {"t": " Hydrocarbons move off the cutting into the solvent. Described by intensity (fast to slow), color, and type ("}, {"t": "Streaming, Blooming, Clouding, or Diffuse", "b": 1}, {"t": ")."}]}, {"text": [{"t": "Crush Cut:", "b": 1}, {"t": " Grain is crushed in solvent to evaluate porosity/permeability."}]}]}, {"text": [{"t": "Residue Color:", "b": 1}, {"t": " After the solvent precipitates, a residual ring is observed:"}], "children": [{"text": [{"t": "Natural Cut Color:", "b": 1}, {"t": " Color of the cut in natural light."}]}, {"text": [{"t": "UV Residue Color:", "b": 1}, {"t": " Color of the ring under UV light."}]}, {"text": [{"t": "Natural Residue Color:", "b": 1}, {"t": " Color of the ring in natural light."}]}]}, {"text": [{"t": "Odor:", "b": 1}, {"t": " Noticeable during sample drying; described as faint, fair, or strong. Note: "}, {"t": "Methane through Butane", "b": 1}, {"t": " have no odor."}]}, {"text": [{"t": "-------------------------------------------------------------------------------"}]}]}, {"t": "p", "text": [{"t": "Does this comprehensive breakdown help you feel ready for your quiz, or should we look at an example description of a specific rock type next?"}]}, {"t": "h1", "text": [{"t": "Lecture Quiz:"}]}, {"t": "p", "text": [{"t": "Why is it important for a logger to obtain a specific list of abbreviations from a company at the start of a new job?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "Abbreviations differ between exploration companies, and noun/adjective capitalization rules vary.", "b": 1}]}, {"text": [{"t": "To avoid using any numbers in the descriptions of grain size."}]}, {"text": [{"t": "Abbreviations are required by law to be updated every 24 hours on a rig."}]}, {"text": [{"t": "To ensure that all lithological descriptions are written entirely in capital letters."}]}]}, {"t": "p", "text": [{"t": "Which of the following describes the standardized order recommended for written sample descriptions?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "Hardness, break, crystallinity, then rock type."}]}, {"text": [{"t": "Rock type, color, optics, texture, grain size, shape.", "b": 1}]}, {"text": [{"t": "Calcareousness, rock type, grain size, then color."}]}, {"text": [{"t": "Hydrocarbon show, fossils, color, then rock type."}]}]}, {"t": "p", "text": [{"t": "When describing the color of a sandstone, what magnification is recommended to achieve the most accurate description?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "Ten-power magnification", "b": 1}]}, {"text": [{"t": "Naked eye only to see 'mass effect'"}]}, {"text": [{"t": "Variable magnification based on the grain size"}]}, {"text": [{"t": "magnification to see crystal facets"}]}]}, {"t": "p", "text": [{"t": "What does the term 'Opaque' signify when describing the optics of individual grains?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "The grain allows diffuse passage of light."}]}, {"text": [{"t": "The grain is clear regardless of its color."}]}, {"text": [{"t": "The grain reflects light like a polished mirror."}]}, {"text": [{"t": "The grain does not allow the passage of light.", "b": 1}]}]}, {"t": "p", "text": [{"t": "In rock texture analysis, what is the specific relationship between 'Sphericity' and 'Roundness'?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "Higher sphericity always results in a higher degree of rounding."}]}, {"text": [{"t": "Sphericity compares surface area to a sphere of the same volume, while roundness refers to edge sharpness.", "b": 1}]}, {"text": [{"t": "They are synonymous terms used interchangeably to describe grain smoothness."}]}, {"text": [{"t": "Sphericity is used for clastic rocks, while roundness is only used for non-clastic rocks."}]}]}, {"t": "p", "text": [{"t": "How should a logger describe a sample containing mostly medium grains but also some very coarse grains?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "Coarse grained with medium matrix."}]}, {"text": [{"t": "Predominantly medium grained, occasionally very coarse grained.", "b": 1}]}, {"text": [{"t": "Medium to very coarse grained."}]}, {"text": [{"t": "Bi-modal grain size distribution."}]}]}, {"t": "p", "text": [{"t": "When describing the roundness of a grain, what characterizes a 'Subangular' fragment?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "The original faces are almost completely destroyed."}]}, {"text": [{"t": "The entire surface consists of broad curves and flat areas are absent."}]}, {"text": [{"t": "The edges and corners are sharp with little or no evidence of wear."}]}, {"text": [{"t": "The faces are untouched, but the edges and corners are rounded."}]}]}, {"t": "p", "text": [{"t": "Why is it difficult to determine the color of individual grains in Claystone or Shale compared to Sandstone?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "Shale reflects too much light under the microscope."}]}, {"text": [{"t": "The individual grains are too small to distinguish."}]}, {"text": [{"t": "Claystone grains are always translucent, making color invisible."}]}, {"text": [{"t": "Clay minerals chemically react with the light source."}]}]}, {"t": "p", "text": [{"t": "What is the correct procedure for testing the hardness of a claystone sample?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "Immerse the sample in to see if it softens."}]}, {"text": [{"t": "Drop the sample from a height of meter onto a steel tray."}]}, {"text": [{"t": "Grip the sample with forceps and squeeze until it shatters."}]}, {"text": [{"t": "Use a sample pick or probe to apply pressure and observe resistance.", "b": 1}]}]}, {"t": "p", "text": [{"t": "A sample cutting jumps out of the tray when pressed with a probe. How should its hardness be described?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "Elastic"}]}, {"text": [{"t": "Firm"}]}, {"text": [{"t": "Very Hard"}]}, {"text": [{"t": "Hard"}]}]}, {"t": "p", "text": [{"t": "When testing for calcareousness, what reaction indicates a 'Moderately Calcareous' sample?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "Effervescence in cold without moving the grains."}]}, {"text": [{"t": "No reaction whatsoever with the acid."}]}, {"text": [{"t": "A vigorous reaction where cuttings may float and move violently."}]}, {"text": [{"t": "Bubbles are common and may slightly move a grain."}]}]}, {"t": "p", "text": [{"t": "Why is it important to use a spot dish rather than a stainless steel tray when performing the  test?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "Steel trays cause the to neutralize too quickly."}]}, {"text": [{"t": "To prevent chemical contamination of the steel logging equipment."}]}, {"text": [{"t": "Spot dishes are deeper and prevent the acid from spilling on the microscope."}]}, {"text": [{"t": "The bubbles are only visible against white porcelain spot dishes."}]}]}, {"t": "p", "text": [{"t": "What is the defining crystal size for a 'Cryptocrystalline' rock according to the provided table?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "Exactly mm to mm"}]}, {"text": [{"t": "Between and mm"}]}, {"text": [{"t": "Less than mm"}]}, {"text": [{"t": "Between and mm"}]}]}, {"t": "p", "text": [{"t": "When describing hydrocarbon fluorescence in cuttings, in what order should the properties be recorded?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "Percentage of coverage, followed by intensity, then distribution."}]}, {"text": [{"t": "Distribution, followed by color, then percentage of coverage."}]}, {"text": [{"t": "Intensity, followed by distribution, then percentage of coverage."}]}, {"text": [{"t": "Color, followed by percentage of coverage, then distribution."}]}]}, {"t": "p", "text": [{"t": "What distinguishes a 'Stream Cut' from a 'Crush Cut' during solvent fluorescence testing?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "Stream cut uses water as a solvent, while crush cut uses acid."}]}, {"text": [{"t": "Stream cut is the rate of hydrocarbons moving off uncrushed cuttings, whereas crush cut involves breaking grains."}]}, {"text": [{"t": "Stream cut is performed under natural light, while crush cut requires UV light."}]}, {"text": [{"t": "Crush cut is used only for claystones, while stream cut is for sandstones."}]}]}, {"t": "p", "text": [{"t": "What is the recommended procedure for observing the 'Natural Cut Color' of a sample?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "Observe the sample while it is still inside the UV box to maintain the reaction."}]}, {"text": [{"t": "Heat the solvent on a hotplate until it evaporates to reveal the color."}]}, {"text": [{"t": "Remove the sample from under fluorescent light and observe it in natural light."}]}, {"text": [{"t": "Add a drop of to the solvent to clarify the natural hue."}]}]}, {"t": "p", "text": [{"t": "Which term describes the degree of rounding where the original faces are untouched, but edges and corners are rounded?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "Angular"}]}, {"text": [{"t": "Subangular"}]}, {"text": [{"t": "Subrounded"}]}, {"text": [{"t": "Rounded"}]}]}, {"t": "p", "text": [{"t": "What is the specific description for a 'Firm' degree of hardness in claystone?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "Pressure from probe needed to break"}]}, {"text": [{"t": "No resistance to pressure"}]}, {"text": [{"t": "Some resistance but easily broken"}]}, {"text": [{"t": "Cuttings jump out of tray when pressed"}]}]}, {"t": "p", "text": [{"t": "How is a 'Moderately Calcareous' sample distinguished from a 'Slightly Calcareous' one?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "Moderately has common bubbles, while slightly has only occasional bubbles."}]}, {"text": [{"t": "Moderately involves a color change in the acid."}]}, {"text": [{"t": "Moderately reacts in cold , while slightly requires heating."}]}, {"text": [{"t": "Moderately involves floating cuttings, while slightly does not."}]}]}, {"t": "p", "text": [{"t": "According to the Wentworth scale provided, what is the size range for 'Fine Sand'?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "mm"}]}, {"text": [{"t": "mm"}]}, {"text": [{"t": "mm"}]}, {"text": [{"t": "mm"}]}]}, {"t": "p", "text": [{"t": "Which crystallinity description corresponds to a crystal size between  to  mm?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "Medium Crystalline"}]}, {"text": [{"t": "Coarse Crystalline"}]}, {"text": [{"t": "Very Coarse Crystalline"}]}, {"text": [{"t": "Fine Crystalline"}]}]}, {"t": "p", "text": [{"t": "What is the maximum allowed duration to wait for an reaction before determining calcareousness?", "b": 1}]}, {"t": "numbers", "items": [{"text": [{"t": "Until the acid completely evaporates"}]}, {"text": [{"t": "minutes"}]}, {"text": [{"t": "seconds"}]}, {"text": [{"t": "A few minutes"}]}]}]}
+{
+ "id": "lecture3",
+ "title": "Lecture 3 || Sample Description",
+ "blocks": [
+  {
+   "t": "h1",
+   "text": [
+    {
+     "t": "Lecture Overview:"
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "Standardized Sample Description Guidelines",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "A. General Preparation",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Descriptions should follow a standardized order to ensure uniformity and save time."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Samples should be viewed under "
+      },
+      {
+       "t": "constant ten-power magnification",
+       "b": 1
+      },
+      {
+       "t": " (10X Microscope) with a consistent light source."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Wetting samples helps clean off mud and reveals rock characteristics hidden when dry."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "B. Sandstone Description Guidelines",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Color:",
+       "b": 1
+      },
+      {
+       "t": " Determined by mineral content and staining. It should be described based on wet samples."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Optics:",
+       "b": 1
+      },
+      {
+       "t": " Described as clear/transparent, translucent (diffuse light), or opaque."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Grain Size:",
+       "b": 1
+      },
+      {
+       "t": " Measured using the "
+      },
+      {
+       "t": "Wentworth scale",
+       "b": 1
+      },
+      {
+       "t": "; range must be represented accurately (e.g., \"fine to medium\" vs. \"predominantly medium\")."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Shape:",
+       "b": 1
+      },
+      {
+       "t": " Includes "
+      },
+      {
+       "t": "Sphericity",
+       "b": 1
+      },
+      {
+       "t": " (volume comparison to a perfect sphere) and "
+      },
+      {
+       "t": "Roundness",
+       "b": 1
+      },
+      {
+       "t": " (sharpness of edges, ranging from Angular to Well-rounded)."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Sorting:",
+       "b": 1
+      },
+      {
+       "t": " Measures size frequency distribution (Well Sorted = 90% in 1-2 size classes)."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Cement vs. Matrix:",
+       "b": 1
+      },
+      {
+       "t": " Cement is a chemical precipitate (calcitic or siliceous); Matrix consists of smaller grains (typically clay) filling intersections."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Porosity:",
+       "b": 1
+      },
+      {
+       "t": " Typically intergranular in sandstone; estimation is qualitative and performed on dry samples."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "C. Claystone/Shale Description Guidelines",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Color:",
+       "b": 1
+      },
+      {
+       "t": " Describe the sample color after breaking a cutting to expose a clean surface."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Hardness:",
+       "b": 1
+      },
+      {
+       "t": " A measure of lithification tested with a probe: Soft (no resistance), Firm (breaks easily), Hard (pressure needed), and Very Hard (cuttings jump when pressed)."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Break:",
+       "b": 1
+      },
+      {
+       "t": " How a sample fails (e.g., Amorphous, Crumbly, Splintry)."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Calcareousness:",
+       "b": 1
+      },
+      {
+       "t": " Tested with 10% HCl on a fresh surface, ranging from Non-calcareous to Very Calcareous (effervescent/violent reaction)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "D. Limestone (Carbonate) Description Guidelines",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Texture:",
+       "b": 1
+      },
+      {
+       "t": " Must follow the "
+      },
+      {
+       "t": "Dunham Classification",
+       "b": 1
+      },
+      {
+       "t": " (e.g., Mudstone, Wackestone, Packstone, Grainstone, Boundstone, Crystalline)."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Crystallinity:",
+       "b": 1
+      },
+      {
+       "t": " Measure of crystal size ranging from Cryptocrystalline (< 1/256 mm) to Very Coarse Crystalline (1-2 mm)."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Porosity Types:",
+       "b": 1
+      },
+      {
+       "t": " Includes Intercrystalline (primary), Intergranular (typical of chalk), Oolitic (packing of fossil spheres), Vuggy (leaching channels), Fracture, and Fossiliferous."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "E. Evaporite Description Guidelines",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Optics:",
+       "b": 1
+      },
+      {
+       "t": " Often combined with color for detail (e.g., \"translucent yellow\")."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Break:",
+       "b": 1
+      },
+      {
+       "t": " Reflects crystal habit; "
+      },
+      {
+       "t": "Halite",
+       "b": 1
+      },
+      {
+       "t": " exhibits a cubic break, while "
+      },
+      {
+       "t": "Anhydrite and Gypsum",
+       "b": 1
+      },
+      {
+       "t": " exhibit an acicular break."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "F. Hydrocarbon Show Analysis",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Oil Staining:",
+       "b": 1
+      },
+      {
+       "t": " Related to oil gravity; heavy oil is dark brown, light oil is paler."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Direct Fluorescence:",
+       "b": 1
+      },
+      {
+       "t": " Viewed under long-wave UV light; heavier oils show dull brown/gold, while light oils show blue-white/cream."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Solvent Cut Fluorescence:",
+       "b": 1
+      }
+     ],
+     "children": [
+      {
+       "text": [
+        {
+         "t": "Stream Cut:",
+         "b": 1
+        },
+        {
+         "t": " Hydrocarbons move off cuttings into the solvent (described by intensity, color, and type like \"streaming\" or \"blooming\")."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Crush Cut:",
+         "b": 1
+        },
+        {
+         "t": " Grain is crushed in solvent to evaluate porosity/permeability."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Residue Color:",
+       "b": 1
+      },
+      {
+       "t": " Observed in natural light after the solvent has precipitated."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Odor:",
+       "b": 1
+      },
+      {
+       "t": " Noticed during drying; methane through butane have no odor, while heavier hydrocarbons range from faint to strong."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "divider"
+  },
+  {
+   "t": "h1",
+   "text": [
+    {
+     "t": "Comprehensive Summary “for deeper knowledge”:"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "1.3 Sample Identification and Description",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Sample Description",
+     "b": 1
+    },
+    {
+     "t": " requires the use of standard techniques to ensure thoroughness and accuracy. It is essential to examine each sample under a microscope and utilize specific preparatory steps."
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Wetting Samples:",
+       "b": 1
+      },
+      {
+       "t": " This process is critical as it cleans off mud and contamination while revealing rock characteristics that are not visible in dry samples."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Abbreviations:",
+       "b": 1
+      },
+      {
+       "t": " These are mandatory for recording descriptions on lithological logs. They vary by company, but generally, "
+      },
+      {
+       "t": "Nouns",
+       "b": 1
+      },
+      {
+       "t": " are designated with capital initial letters, while other terms are abbreviated in entirely small letters."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Standardized Order of Description:",
+       "b": 1
+      },
+      {
+       "t": " This is required to:"
+      }
+     ],
+     "children": [
+      {
+       "text": [
+        {
+         "t": "Reduce the chance of missing important properties."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Increase uniformity across different loggers."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Save time for those reading the descriptions."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "-------------------------------------------------------------------------------"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "1.3.1 Sandstone Description Guidelines",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "The first stage in describing "
+    },
+    {
+     "t": "Clastic Rocks",
+     "b": 1
+    },
+    {
+     "t": " (rocks classified based on mineral content and grain size) is determining the specific rock type."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "A. Color and Optics",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Color:",
+       "b": 1
+      },
+      {
+       "t": " Can be a mass effect of component grains, a result of the "
+      },
+      {
+       "t": "Cement",
+       "b": 1
+      },
+      {
+       "t": " (chemical precipitate around grains) or "
+      },
+      {
+       "t": "Matrix",
+       "b": 1
+      },
+      {
+       "t": " (smaller grains filling intersections), or from staining."
+      }
+     ],
+     "children": [
+      {
+       "text": [
+        {
+         "t": "Description Standards:",
+         "b": 1
+        },
+        {
+         "t": " Must be performed on wet samples under 10-power magnification using a constant light source."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Reference:",
+         "b": 1
+        },
+        {
+         "t": " All colors should be referenced to the "
+        },
+        {
+         "t": "Munsell Rock Color Chart",
+         "b": 1
+        },
+        {
+         "t": "."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Contamination:",
+         "b": 1
+        },
+        {
+         "t": " Drilling mud additives, bit fragments, or pipe fragments (rust) can stain samples. A freshly exposed surface should always be examined."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Optics:",
+       "b": 1
+      },
+      {
+       "t": " A summary of how individual grains interact with light:"
+      }
+     ],
+     "children": [
+      {
+       "text": [
+        {
+         "t": "Clear/transparent:",
+         "b": 1
+        },
+        {
+         "t": " Allows the passage of light regardless of color."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Translucent:",
+         "b": 1
+        },
+        {
+         "t": " Allows diffuse passage of light."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Opaque:",
+         "b": 1
+        },
+        {
+         "t": " Does not allow light to pass."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "B. Texture: Grain Size, Shape, and Sorting",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Rock Texture",
+     "b": 1
+    },
+    {
+     "t": " is the function of the size, shape, and arrangement of constituent elements."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "1. Grain Size",
+     "b": 1
+    },
+    {
+     "t": " Grains are measured using a grain size chart and the "
+    },
+    {
+     "t": "Wentworth Scale",
+     "b": 1
+    },
+    {
+     "t": "."
+    }
+   ]
+  },
+  {
+   "t": "table",
+   "rows": [
+    [
+     [
+      {
+       "t": "Boulders",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "> 256 mm"
+      }
+     ],
+     [
+      {
+       "t": "-8"
+      }
+     ],
+     [
+      {
+       "t": "Gravel / Rudites"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Cobbles",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "64 mm"
+      }
+     ],
+     [
+      {
+       "t": "-6"
+      }
+     ],
+     [
+      {
+       "t": "Gravel / Rudites"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Pebbles",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "4 mm"
+      }
+     ],
+     [
+      {
+       "t": "-2"
+      }
+     ],
+     [
+      {
+       "t": "Gravel / Rudites"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Granules",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "2 mm"
+      }
+     ],
+     [
+      {
+       "t": "-1"
+      }
+     ],
+     [
+      {
+       "t": "Gravel / Rudites"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Very Coarse Sand",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "1 mm"
+      }
+     ],
+     [
+      {
+       "t": "0"
+      }
+     ],
+     [
+      {
+       "t": "Sand / Sandstones"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Coarse Sand",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "1/2 mm"
+      }
+     ],
+     [
+      {
+       "t": "1"
+      }
+     ],
+     [
+      {
+       "t": "Sand / Sandstones"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Medium Sand",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "1/4 mm"
+      }
+     ],
+     [
+      {
+       "t": "2"
+      }
+     ],
+     [
+      {
+       "t": "Sand / Sandstones"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Fine Sand",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "1/8 mm"
+      }
+     ],
+     [
+      {
+       "t": "3"
+      }
+     ],
+     [
+      {
+       "t": "Sand / Sandstones"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Very Fine Sand",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "1/16 mm"
+      }
+     ],
+     [
+      {
+       "t": "4"
+      }
+     ],
+     [
+      {
+       "t": "Sand / Sandstones"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Silt",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "1/256 mm"
+      }
+     ],
+     [
+      {
+       "t": "8"
+      }
+     ],
+     [
+      {
+       "t": "Mud / Lutites"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Clay",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "< 1/256 mm"
+      }
+     ],
+     [
+      {
+       "t": "8"
+      }
+     ],
+     [
+      {
+       "t": "Mud / Lutites"
+      }
+     ]
+    ]
+   ],
+   "header": [
+    [
+     {
+      "t": "Wentworth Size Class",
+      "b": 1
+     }
+    ],
+    [
+     {
+      "t": "Size Range (mm)",
+      "b": 1
+     }
+    ],
+    [
+     {
+      "t": "Phi Units",
+      "b": 1
+     }
+    ],
+    [
+     {
+      "t": "Sediment/Rock Name",
+      "b": 1
+     }
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Source:",
+     "i": 1
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "2. Shape",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Sphericity:",
+       "b": 1
+      },
+      {
+       "t": " A comparison of the surface area of a sphere of the same volume as the grain with the surface area of the grain itself."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Roundness:",
+       "b": 1
+      },
+      {
+       "t": " The sharpness of the edges and corners of a fragment."
+      }
+     ],
+     "children": [
+      {
+       "text": [
+        {
+         "t": "Angular:",
+         "b": 1
+        },
+        {
+         "t": " Sharp edges/corners; little evidence of wear."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Subangular:",
+         "b": 1
+        },
+        {
+         "t": " Faces untouched; edges/corners rounded."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Subrounded:",
+         "b": 1
+        },
+        {
+         "t": " Edges/corners rounded to smooth curves; original faces reduced."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Rounded:",
+         "b": 1
+        },
+        {
+         "t": " Original faces mostly destroyed; broad curves."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Well rounded:",
+         "b": 1
+        },
+        {
+         "t": " No original faces or corners remain; entire surface consists of broad curves."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "3. Sorting",
+     "b": 1
+    },
+    {
+     "t": " A measure of the size frequency distribution based on the Payne (1942) classification:"
+    }
+   ]
+  },
+  {
+   "t": "table",
+   "rows": [
+    [
+     [
+      {
+       "t": "Well Sorted",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "90% of grains fall in 1 or 2 size classes."
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Moderately Sorted",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "90% of grains fall in 3 or 4 size classes."
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Poorly Sorted",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "90% of grains fall in 5 or more size classes."
+      }
+     ]
+    ]
+   ],
+   "header": [
+    [
+     {
+      "t": "Classification",
+      "b": 1
+     }
+    ],
+    [
+     {
+      "t": "Description",
+      "b": 1
+     }
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "C. Cementation and Porosity",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Cement:",
+       "b": 1
+      },
+      {
+       "t": " Chemical precipitate (usually silica or calcite) deposited around grains."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Matrix:",
+       "b": 1
+      },
+      {
+       "t": " Small individual grains (commonly "
+      },
+      {
+       "t": "Clay",
+       "b": 1
+      },
+      {
+       "t": ") filling intersections between larger grains."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Testing:",
+       "b": 1
+      },
+      {
+       "t": " 10% HCl is used to identify cement; "
+      },
+      {
+       "t": "Calcitic",
+       "b": 1
+      },
+      {
+       "t": " cement reacts/effervesces, while "
+      },
+      {
+       "t": "Siliceous",
+       "b": 1
+      },
+      {
+       "t": " cement does not."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Degree of Cementation Table:",
+     "b": 1
+    },
+    {
+     "t": " | Degree | Description | | :--- | :--- | | "
+    },
+    {
+     "t": "Loose",
+     "b": 1
+    },
+    {
+     "t": " | No cement. | | "
+    },
+    {
+     "t": "Weak/Poor",
+     "b": 1
+    },
+    {
+     "t": " | Grains are easily parted. | | "
+    },
+    {
+     "t": "Moderate",
+     "b": 1
+    },
+    {
+     "t": " | Pressure on a probe is required to part grains. | | "
+    },
+    {
+     "t": "Very Well/Strong",
+     "b": 1
+    },
+    {
+     "t": " | Cuttings fracture through the actual sand grains. |"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Visible Porosity:",
+       "b": 1
+      },
+      {
+       "t": " The fraction of void space; in sandstone, this is typically "
+      },
+      {
+       "t": "Intergranular Porosity",
+       "b": 1
+      },
+      {
+       "t": " (voids at grain contacts). It is a qualitative measurement performed on dry samples."
+      }
+     ],
+     "children": [
+      {
+       "text": [
+        {
+         "t": "Descriptions:",
+         "b": 1
+        },
+        {
+         "t": " No visible, poor visible, fair visible, and good visible porosity."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "D. Accessories and Oil Shows",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Accessories:",
+       "b": 1
+      },
+      {
+       "t": " Trace minerals such as Glauconite, Pyrite, Mica, Feldspar, Coal, or carbonaceous material."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Oil Shows:",
+       "b": 1
+      },
+      {
+       "t": " Every Sandstone sample "
+      },
+      {
+       "t": "must",
+       "b": 1
+      },
+      {
+       "t": " be examined for a show."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "-------------------------------------------------------------------------------"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "1.3.2 Claystone/Shale Description Guidelines",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Used for clastic rocks with grain sizes smaller than very fine sand."
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Color:",
+       "b": 1
+      },
+      {
+       "t": " Determined by breaking and wetting a cutting to observe a clean surface without drilling fluid staining. Use only colors from the "
+      },
+      {
+       "t": "Munsell Color Chart",
+       "b": 1
+      },
+      {
+       "t": "."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Hardness:",
+       "b": 1
+      },
+      {
+       "t": " A measure of "
+      },
+      {
+       "t": "Lithification",
+       "b": 1
+      },
+      {
+       "t": " (the process of turning sediment into stone). It must be tested using a "
+      },
+      {
+       "t": "Sample Pick/Probe",
+       "b": 1
+      },
+      {
+       "t": ", never forceps."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "table",
+   "rows": [
+    [
+     [
+      {
+       "t": "Soft",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "No resistance to pressure."
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Firm",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "Some resistance but easily broken."
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Hard",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "Pressure from probe is needed to break."
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Very Hard",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "Cuttings jump out of the tray when pressed with the probe."
+      }
+     ]
+    ]
+   ],
+   "header": [
+    [
+     {
+      "t": "Degree of Hardness",
+      "b": 1
+     }
+    ],
+    [
+     {
+      "t": "Description",
+      "b": 1
+     }
+    ]
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Break:",
+       "b": 1
+      },
+      {
+       "t": " How a sample fails (e.g., Amorphous, Plastic, Crumbly, Blocky, Angular, or "
+      },
+      {
+       "t": "Splintry",
+       "b": 1
+      },
+      {
+       "t": ")."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Calcareousness:",
+       "b": 1
+      },
+      {
+       "t": " Tested by placing cuttings in a spot dish with 10% HCl."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "table",
+   "rows": [
+    [
+     [
+      {
+       "t": "Non Calcareous",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "No reaction with HCl."
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Slightly Calcareous",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "Occasional bubbles produced."
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Moderately Calcareous",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "Common bubbles; may slightly move a grain."
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Calcareous",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "Effervescent in cold HCl."
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Very Calcareous",
+       "b": 1
+      }
+     ],
+     [
+      {
+       "t": "Vigorous reaction; cuttings may \"float\" and move violently."
+      }
+     ]
+    ]
+   ],
+   "header": [
+    [
+     {
+      "t": "Term",
+      "b": 1
+     }
+    ],
+    [
+     {
+      "t": "Description",
+      "b": 1
+     }
+    ]
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Accessories & Fossils:",
+       "b": 1
+      },
+      {
+       "t": " Note accessory minerals (Glauconite, pyrite, etc.). Write that fossils are \"present\" unless a species is identified with absolute certainty."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "-------------------------------------------------------------------------------"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "1.3.3 Limestone (Carbonate) Description Guidelines",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Includes Limestone, Dolomite, and Chalk."
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Texture:",
+       "b": 1
+      },
+      {
+       "t": " Must follow the "
+      },
+      {
+       "t": "Dunham Classification (1962)",
+       "b": 1
+      },
+      {
+       "t": " based on matrix content:"
+      }
+     ],
+     "children": [
+      {
+       "text": [
+        {
+         "t": "Mudstone:",
+         "b": 1
+        },
+        {
+         "t": " Mud-supported; <10% grains."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Wackestone:",
+         "b": 1
+        },
+        {
+         "t": " Mud-supported; >10% grains."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Packstone:",
+         "b": 1
+        },
+        {
+         "t": " Grain-supported; contains mud."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Grainstone:",
+         "b": 1
+        },
+        {
+         "t": " Grain-supported; lacks mud."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Boundstone:",
+         "b": 1
+        },
+        {
+         "t": " Original components were bound together during deposition."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Crystalline:",
+         "b": 1
+        },
+        {
+         "t": " Depositional texture is not recognizable."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Crystallinity:",
+       "b": 1
+      },
+      {
+       "t": " Measure of crystal size:"
+      }
+     ],
+     "children": [
+      {
+       "text": [
+        {
+         "t": "Cryptocrystalline:",
+         "b": 1
+        },
+        {
+         "t": " < 1/256 mm."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Microcrystalline:",
+         "b": 1
+        },
+        {
+         "t": " 1/256 to 1/16 mm."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Very Fine Crystalline:",
+         "b": 1
+        },
+        {
+         "t": " 1/16 to 1/8 mm."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Fine Crystalline:",
+         "b": 1
+        },
+        {
+         "t": " 1/8 to 1/4 mm."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Medium Crystalline:",
+         "b": 1
+        },
+        {
+         "t": " 1/4 to 1/2 mm."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Coarse Crystalline:",
+         "b": 1
+        },
+        {
+         "t": " 1/2 to 1 mm."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Very Coarse Crystalline:",
+         "b": 1
+        },
+        {
+         "t": " 1 to 2 mm."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Cement Identification:",
+       "b": 1
+      }
+     ],
+     "children": [
+      {
+       "text": [
+        {
+         "t": "Calcite:",
+         "b": 1
+        },
+        {
+         "t": " Effervesces in cold HCl."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Dolomite:",
+         "b": 1
+        },
+        {
+         "t": " Effervesces in warm HCl."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Anhydrite:",
+         "b": 1
+        },
+        {
+         "t": " Forms a white precipitate in "
+        },
+        {
+         "t": "BaCl2",
+         "b": 1
+        },
+        {
+         "t": " (Barium Chloride)."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Quartzite/Cherty:",
+         "b": 1
+        },
+        {
+         "t": " No reaction with HCl or BaCl2; very hard."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Porosity in Carbonates",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "numbers",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Intercrystalline:",
+       "b": 1
+      },
+      {
+       "t": " Primary porosity from voids between crystals; seldom leads to economic reservoirs."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Intergranular:",
+       "b": 1
+      },
+      {
+       "t": " Typical of chalk; high porosity (up to 30%) but low permeability (~1 md)."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Oolitic:",
+       "b": 1
+      },
+      {
+       "t": " Results from the packing of "
+      },
+      {
+       "t": "Ooliths",
+       "b": 1
+      },
+      {
+       "t": " (fossil spheres)."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Vuggy:",
+       "b": 1
+      },
+      {
+       "t": " Results from leaching by solutions; characterized by channels and large openings ("
+      },
+      {
+       "t": "Vugs",
+       "b": 1
+      },
+      {
+       "t": ")."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Fracture:",
+       "b": 1
+      },
+      {
+       "t": " Created by earth movements; recognized by straight sides on cuttings and veins of minerals."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Fossiliferous:",
+       "b": 1
+      },
+      {
+       "t": " Developed by leaching when fossil remains are dissolved away."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "-------------------------------------------------------------------------------"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "1.3.4 Evaporite Description Guidelines",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Optics:",
+       "b": 1
+      },
+      {
+       "t": " Described as Clear/transparent, Translucent, or Opaque."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Break:",
+       "b": 1
+      },
+      {
+       "t": " Reflects the crystal habit:"
+      }
+     ],
+     "children": [
+      {
+       "text": [
+        {
+         "t": "Halite:",
+         "b": 1
+        },
+        {
+         "t": " Exhibits a "
+        },
+        {
+         "t": "Cubic Break",
+         "b": 1
+        },
+        {
+         "t": "."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Anhydrite and Gypsum:",
+         "b": 1
+        },
+        {
+         "t": " Exhibit an "
+        },
+        {
+         "t": "Acicular Break",
+         "b": 1
+        },
+        {
+         "t": " (elongate prismatic crystals)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "-------------------------------------------------------------------------------"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "1.3.5 Hydrocarbon Show Analysis",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Evaluation includes visual inspection and analysis using a microscope and "
+    },
+    {
+     "t": "UV-Box",
+     "b": 1
+    },
+    {
+     "t": " (ultraviolet light)."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "A. Visual and Natural Fluorescence",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Oil Staining:",
+       "b": 1
+      },
+      {
+       "t": " Observed in natural light. Color relates to oil gravity: "
+      },
+      {
+       "t": "Heavy oils",
+       "b": 1
+      },
+      {
+       "t": " are dark brown; "
+      },
+      {
+       "t": "Light oils",
+       "b": 1
+      },
+      {
+       "t": " are pale."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Direct Natural Fluorescence:",
+       "b": 1
+      },
+      {
+       "t": " Viewed under long-wave UV light."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "API Gravity vs. Fluorescence Table:",
+     "b": 1
+    },
+    {
+     "t": " | Weight | API Gravity | Fluorescence | | :--- | :--- | :--- | | "
+    },
+    {
+     "t": "Heaviest",
+     "b": 1
+    },
+    {
+     "t": " | < 10 | Non Fluorescent — Dull Brown | | | 10 – 15 | Yellow Brown — Gold | | | 15 – 25 | Gold — Orange | | | 25 – 35 | Yellow or Bright Yellow | | | 35 – 45 | White — Pale Yellow | | "
+    },
+    {
+     "t": "Lightest",
+     "b": 1
+    },
+    {
+     "t": " | Over 45 | Blue White — Cream |"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "B. Solvent Cut and Residue",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Solvent Cut Fluorescence:",
+       "b": 1
+      },
+      {
+       "t": " Adding a solvent (like IPA) to cuttings to liberate oil."
+      }
+     ],
+     "children": [
+      {
+       "text": [
+        {
+         "t": "Stream Cut:",
+         "b": 1
+        },
+        {
+         "t": " Hydrocarbons move off the cutting into the solvent. Described by intensity (fast to slow), color, and type ("
+        },
+        {
+         "t": "Streaming, Blooming, Clouding, or Diffuse",
+         "b": 1
+        },
+        {
+         "t": ")."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Crush Cut:",
+         "b": 1
+        },
+        {
+         "t": " Grain is crushed in solvent to evaluate porosity/permeability."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Residue Color:",
+       "b": 1
+      },
+      {
+       "t": " After the solvent precipitates, a residual ring is observed:"
+      }
+     ],
+     "children": [
+      {
+       "text": [
+        {
+         "t": "Natural Cut Color:",
+         "b": 1
+        },
+        {
+         "t": " Color of the cut in natural light."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "UV Residue Color:",
+         "b": 1
+        },
+        {
+         "t": " Color of the ring under UV light."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Natural Residue Color:",
+         "b": 1
+        },
+        {
+         "t": " Color of the ring in natural light."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Odor:",
+       "b": 1
+      },
+      {
+       "t": " Noticeable during sample drying; described as faint, fair, or strong. Note: "
+      },
+      {
+       "t": "Methane through Butane",
+       "b": 1
+      },
+      {
+       "t": " have no odor."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "-------------------------------------------------------------------------------"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Does this comprehensive breakdown help you feel ready for your quiz, or should we look at an example description of a specific rock type next?"
+    }
+   ]
+  },
+  {
+   "t": "quiz",
+   "title": "Check your Knowledge",
+   "questions": [
+    {
+     "q": "Why is it important for a logger to obtain a specific list of abbreviations from a company at the start of a new job?",
+     "o": [
+      "Abbreviations differ between exploration companies, and noun/adjective capitalization rules vary.",
+      "To avoid using any numbers in the descriptions of grain size.",
+      "Abbreviations are required by law to be updated every 24 hours on a rig.",
+      "To ensure that all lithological descriptions are written entirely in capital letters."
+     ],
+     "a": 0,
+     "why": "Abbreviations vary by company, so the logger needs the company list at the start of a job.",
+     "inferred": false
+    },
+    {
+     "q": "Which of the following describes the standardized order recommended for written sample descriptions?",
+     "o": [
+      "Hardness, break, crystallinity, then rock type.",
+      "Rock type, color, optics, texture, grain size, shape.",
+      "Calcareousness, rock type, grain size, then color.",
+      "Hydrocarbon show, fossils, color, then rock type."
+     ],
+     "a": 1,
+     "why": "Standard order for sandstone: rock type, color, optics, texture (grain size, shape, sorting), then the rest.",
+     "inferred": true
+    },
+    {
+     "q": "When describing the color of a sandstone, what magnification is recommended to achieve the most accurate description?",
+     "o": [
+      "Ten-power magnification",
+      "Naked eye only to see 'mass effect'",
+      "Variable magnification based on the grain size",
+      "magnification to see crystal facets"
+     ],
+     "a": 0,
+     "why": "Samples are viewed under constant ten-power magnification (10X) with a consistent light source.",
+     "inferred": false
+    },
+    {
+     "q": "What does the term 'Opaque' signify when describing the optics of individual grains?",
+     "o": [
+      "The grain allows diffuse passage of light.",
+      "The grain is clear regardless of its color.",
+      "The grain reflects light like a polished mirror.",
+      "The grain does not allow the passage of light."
+     ],
+     "a": 3,
+     "why": "Opaque means light does not pass through the grain.",
+     "inferred": false
+    },
+    {
+     "q": "In rock texture analysis, what is the specific relationship between 'Sphericity' and 'Roundness'?",
+     "o": [
+      "Higher sphericity always results in a higher degree of rounding.",
+      "Sphericity compares surface area to a sphere of the same volume, while roundness refers to edge sharpness.",
+      "They are synonymous terms used interchangeably to describe grain smoothness.",
+      "Sphericity is used for clastic rocks, while roundness is only used for non-clastic rocks."
+     ],
+     "a": 1,
+     "why": "Sphericity compares a sphere of equal volume with the grain; roundness is the sharpness of edges and corners.",
+     "inferred": false
+    },
+    {
+     "q": "How should a logger describe a sample containing mostly medium grains but also some very coarse grains?",
+     "o": [
+      "Coarse grained with medium matrix.",
+      "Predominantly medium grained, occasionally very coarse grained.",
+      "Medium to very coarse grained.",
+      "Bi-modal grain size distribution."
+     ],
+     "a": 1,
+     "why": "The guideline is to represent the range accurately, for example 'predominantly medium' rather than a wide range, so the rare coarse grains are noted as occasional.",
+     "inferred": true
+    },
+    {
+     "q": "When describing roundness, what characterizes a 'Subangular' fragment?",
+     "o": [
+      "The original faces are almost completely destroyed.",
+      "The entire surface consists of broad curves and flat areas are absent.",
+      "The edges and corners are sharp with little or no evidence of wear.",
+      "The faces are untouched, but the edges and corners are rounded."
+     ],
+     "a": 3,
+     "why": "Subangular: faces untouched, edges and corners rounded.",
+     "inferred": false
+    },
+    {
+     "q": "Why is it difficult to determine the color of individual grains in Claystone or Shale compared to Sandstone?",
+     "o": [
+      "Shale reflects too much light under the microscope.",
+      "The individual grains are too small to distinguish.",
+      "Claystone grains are always translucent, making color invisible.",
+      "Clay minerals chemically react with the light source."
+     ],
+     "a": 1,
+     "why": "Clay and shale grains are too small to distinguish individually, so the color is described on the broken cutting.",
+     "inferred": true
+    },
+    {
+     "q": "What is the correct procedure for testing the hardness of a claystone sample?",
+     "o": [
+      "Immerse the sample in water to see if it softens.",
+      "Drop the sample from a height of 1 meter onto a steel tray.",
+      "Grip the sample with forceps and squeeze until it shatters.",
+      "Use a sample pick or probe to apply pressure and observe resistance."
+     ],
+     "a": 3,
+     "why": "Hardness is tested with a sample pick or probe, never forceps.",
+     "inferred": false
+    },
+    {
+     "q": "A sample cutting jumps out of the tray when pressed with a probe. How should its hardness be described?",
+     "o": [
+      "Elastic",
+      "Firm",
+      "Very Hard",
+      "Hard"
+     ],
+     "a": 2,
+     "why": "Very Hard: cuttings jump out of the tray when pressed with the probe.",
+     "inferred": false
+    },
+    {
+     "q": "When testing with 10% HCl, what reaction indicates a 'Moderately Calcareous' sample?",
+     "o": [
+      "Effervescence in cold without moving the grains.",
+      "No reaction whatsoever with the acid.",
+      "A vigorous reaction where cuttings may float and move violently.",
+      "Bubbles are common and may slightly move a grain."
+     ],
+     "a": 3,
+     "why": "Moderately Calcareous: common bubbles, may slightly move a grain.",
+     "inferred": false
+    },
+    {
+     "q": "Why is it important to use a spot dish rather than a stainless steel tray when performing the HCl test?",
+     "o": [
+      "Steel trays cause the to neutralize too quickly.",
+      "To prevent chemical contamination of the steel logging equipment.",
+      "Spot dishes are deeper and prevent the acid from spilling on the microscope.",
+      "The bubbles are only visible against white porcelain spot dishes."
+     ],
+     "a": 1,
+     "why": "Acid can attack steel, so a non-metal spot dish protects the equipment.",
+     "inferred": true
+    },
+    {
+     "q": "What is the defining crystal size for a 'Cryptocrystalline' rock according to the provided table?",
+     "o": [
+      "Exactly 1 mm to 2 mm.",
+      "Between 1/16 and 1/8 mm.",
+      "Less than 1/256 mm.",
+      "Between 1/2 and 1 mm."
+     ],
+     "a": 2,
+     "why": "Cryptocrystalline is less than 1/256 mm.",
+     "inferred": false
+    },
+    {
+     "q": "Under long-wave UV light, which direct fluorescence color points to a light oil (API gravity over 45)?",
+     "o": [
+      "Non fluorescent, dull brown",
+      "Yellow brown to gold",
+      "Gold to orange",
+      "Blue white to cream"
+     ],
+     "a": 3,
+     "why": "In the API gravity vs fluorescence table, the lightest oils (over 45 API) fluoresce blue white to cream. Replaces an original question whose wording was damaged in the source.",
+     "inferred": false
+    },
+    {
+     "q": "What distinguishes a 'Stream Cut' from a 'Crush Cut' during solvent fluorescence testing?",
+     "o": [
+      "Stream cut uses water as a solvent, while crush cut uses acid.",
+      "Stream cut is the rate of hydrocarbons moving off uncrushed cuttings, whereas crush cut involves breaking grains.",
+      "Stream cut is performed under natural light, while crush cut requires UV light.",
+      "Crush cut is used only for claystones, while stream cut is for sandstones."
+     ],
+     "a": 1,
+     "why": "Stream cut is hydrocarbons moving off uncrushed cuttings into the solvent; crush cut involves breaking the grains.",
+     "inferred": false
+    },
+    {
+     "q": "What is the recommended procedure for observing the 'Natural Cut Color' of a sample?",
+     "o": [
+      "Observe the sample while it is still inside the UV box to maintain the reaction.",
+      "Heat the solvent on a hotplate until it evaporates to reveal the color.",
+      "Remove the sample from under the UV light and observe it in natural light.",
+      "Add a drop of HCl to the solvent to clarify the natural hue."
+     ],
+     "a": 2,
+     "why": "Natural cut color is the color of the cut in natural light, so the sample is viewed outside the UV box.",
+     "inferred": true
+    },
+    {
+     "q": "Which term describes the degree of rounding where the original faces are untouched, but edges and corners are rounded?",
+     "o": [
+      "Angular",
+      "Subangular",
+      "Subrounded",
+      "Rounded"
+     ],
+     "a": 1,
+     "why": "Subangular: original faces untouched, edges and corners rounded.",
+     "inferred": false
+    },
+    {
+     "q": "What is the specific description for a 'Firm' degree of hardness in claystone?",
+     "o": [
+      "Pressure from probe needed to break",
+      "No resistance to pressure",
+      "Some resistance but easily broken",
+      "Cuttings jump out of tray when pressed"
+     ],
+     "a": 2,
+     "why": "Firm: some resistance but easily broken.",
+     "inferred": false
+    },
+    {
+     "q": "How is a 'Moderately Calcareous' sample distinguished from a 'Slightly Calcareous' one?",
+     "o": [
+      "Moderately has common bubbles, while slightly has only occasional bubbles.",
+      "Moderately involves a color change in the acid.",
+      "Moderately reacts in cold , while slightly requires heating.",
+      "Moderately involves floating cuttings, while slightly does not."
+     ],
+     "a": 0,
+     "why": "Moderately: common bubbles; Slightly: occasional bubbles.",
+     "inferred": false
+    },
+    {
+     "q": "According to the Wentworth scale, what is the size range for 'Fine Sand'?",
+     "o": [
+      "1/8 to 1/4 mm",
+      "1/4 to 1/2 mm",
+      "1/16 to 1/8 mm",
+      "1/2 to 1 mm"
+     ],
+     "a": 0,
+     "why": "Fine sand is 1/8 to 1/4 mm (phi 3 to 2). Options were rewritten because numbers were missing in the source.",
+     "inferred": true
+    },
+    {
+     "q": "Which crystallinity description corresponds to a crystal size between 1/2 and 1 mm?",
+     "o": [
+      "Medium Crystalline",
+      "Coarse Crystalline",
+      "Very Coarse Crystalline",
+      "Fine Crystalline"
+     ],
+     "a": 1,
+     "why": "Coarse Crystalline is 1/2 to 1 mm. Medium is 1/4 to 1/2 and Very Coarse is 1 to 2 mm.",
+     "inferred": false
+    },
+    {
+     "q": "Which carbonate effervesces in warm HCl but not in cold HCl?",
+     "o": [
+      "Calcite",
+      "Dolomite",
+      "Anhydrite",
+      "Quartzite / Chert"
+     ],
+     "a": 1,
+     "why": "Calcite effervesces in cold HCl; dolomite needs warm HCl. Replaces an original question whose wording was damaged in the source.",
+     "inferred": false
+    },
+    {
+     "q": "Which mineral gives a white precipitate when tested with barium chloride (BaCl2)?",
+     "o": [
+      "Anhydrite",
+      "Calcite",
+      "Dolomite",
+      "Halite"
+     ],
+     "a": 0,
+     "why": "Anhydrite forms a white precipitate in BaCl2.",
+     "inferred": false
+    }
+   ]
+  }
+ ]
+}

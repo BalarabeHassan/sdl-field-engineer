@@ -1,1 +1,1071 @@
-{"id": "lecture7", "title": "Lecture 7 || Hole Problems", "blocks": [{"t": "h1", "text": [{"t": "Lecture Overview:"}]}, {"t": "h2", "text": [{"t": "Drilling Hole Problems", "b": 1}]}, {"t": "p", "text": [{"t": "Events causing drilling to stop are "}, {"t": "Non-Productive Time (NPT)", "b": 1}, {"t": " events."}]}, {"t": "h2", "text": [{"t": "Common Hole Problems :", "b": 1}]}, {"t": "h3", "text": [{"t": "1. Lost Circulation:", "b": 1}, {"t": " "}]}, {"t": "quote", "text": [{"t": "The uncontrolled flow of drilling fluids into a wellbore formation, which can be partial or complete. Drilling with complete loss is known as "}, {"t": "“Dry” or “Blind” drilling", "b": 1}, {"t": "."}]}, {"t": "bullets", "items": [{"text": [{"t": "Indication:", "b": 1}, {"t": " A decrease in the mud pit level and flow out. Complete loss also causes an increase in hook load due to lost of mud buoyancy."}]}, {"text": [{"t": "Causes:", "b": 1}], "children": [{"text": [{"t": "Natural:", "b": 1}, {"t": " Fractured zones, low pressure-high permeability zones, or caverns."}]}, {"text": [{"t": "Induced:", "b": 1}, {"t": " High mud weight exceeding fracture pressure, high "}, {"t": "E.C.D.", "b": 1}, {"t": " (especially in small holes), or running in the hole too fast."}]}]}, {"text": [{"t": "Cure:", "b": 1}, {"t": " Maintain proper mud weight, ensure good hole cleaning, reduce GPM to lower E.C.D., protect weak formations with casing, use "}, {"t": "Lost Circulation Material (LCM)", "b": 1}, {"t": ", or spot cement plugs."}]}, {"text": [{"t": "Hazard:", "b": 1}, {"t": " The fluid level drop reduces hydrostatic pressure, which can cause a "}, {"t": "Kick", "b": 1}, {"t": "."}]}]}, {"t": "h3", "text": [{"t": "2. Hole Washout:", "b": 1}]}, {"t": "quote", "text": [{"t": "Wellbore diameter becomes larger than the bit size."}]}, {"t": "bullets", "items": [{"text": [{"t": "Indication:", "b": 1}, {"t": " Cuttings samples do not match Rate of Penetration (ROP) changes, and cavings are observed across the shakers."}]}, {"text": [{"t": "Causes:", "b": 1}, {"t": " Weak/soft formations with high jet velocities, reactive shales contacting non-inhibited water-based mud, or salt sections drilled with non-saturated mud."}]}, {"text": [{"t": "Cure:", "b": 1}, {"t": " Maintain good hydraulics and use appropriate mud types (inhibited water-based, oil-based, or salt-saturated mud) depending on the formation."}]}, {"text": [{"t": "Hazard:", "b": 1}, {"t": " Poor hole cleaning, difficulty controlling well direction, and the need for excess cement slurry."}]}]}, {"t": "h3", "text": [{"t": "3. Undergauge Hole:", "b": 1}]}, {"t": "quote", "text": [{"t": "A hole with a diameter smaller than the bit size."}]}, {"t": "bullets", "items": [{"text": [{"t": "Indication:", "b": 1}, {"t": " New full-gauge bits or stabilizers becoming jammed when tripping in."}]}, {"text": [{"t": "Causes:", "b": 1}, {"t": " Drilling abrasive formations (like sandstones) that wear down the bit and stabilizer gauge."}]}, {"text": [{"t": "Cure:", "b": 1}, {"t": " Exercise care when tripping in full-gauge equipment."}]}, {"text": [{"t": "Hazard:", "b": 1}, {"t": " Equipment can become stuck."}]}]}, {"t": "h3", "text": [{"t": "4. Washout of Drillstring:", "b": 1}]}, {"t": "quote", "text": [{"t": "A hole through drill pipe or collars, typically at a tool joint."}]}, {"t": "bullets", "items": [{"text": [{"t": "Indication:", "b": 1}, {"t": " A drop in stand pipe pressure."}]}, {"text": [{"t": "Causes:", "b": 1}, {"t": " Poor equipment handling, severe doglegs, running pipe in compression state, incorrect make-up torque, vibrations, or jarring."}]}, {"text": [{"t": "Cure:", "b": 1}, {"t": " Not explicitly detailed, though prevention involves proper handling and torque."}]}, {"text": [{"t": "Hazard:", "b": 1}, {"t": " The pipe can rapidly "}, {"t": "twist off", "b": 1}, {"t": "."}]}]}, {"t": "h3", "text": [{"t": "5. Caved Shale:", "b": 1}]}, {"t": "quote", "text": [{"t": "Pieces of spalling unstable shale that fall into the wellbore but were not removed by the drill bit (Not Actually Drilled)."}]}, {"t": "bullets", "items": [{"text": [{"t": "Indication:", "b": 1}, {"t": " Cavings that look like \"potato chips\" (known as "}, {"t": "\"pop off\"", "b": 1}, {"t": ") due to near-wellbore tensile spalling."}]}, {"text": [{"t": "Causes:", "b": 1}, {"t": " Water absorption reducing shale stability in reactive shale or "}, {"t": "pressure shale", "b": 1}, {"t": " where pore pressure exceeds hydrostatic pressure."}]}, {"text": [{"t": "Cure:", "b": 1}, {"t": " Stop drilling and increase mud weight; if caving persists, set casing."}]}, {"text": [{"t": "Hazard:", "b": 1}, {"t": " Pipe sticking from packing off and potential fluid influx (kick) when penetrating permeable zones."}]}]}, {"t": "h3", "text": [{"t": "6. Settled Cuttings:", "b": 1}]}, {"t": "quote", "text": [{"t": "Accumulation of cuttings due to inadequate hole cleaning."}]}, {"t": "bullets", "items": [{"text": [{"t": "Causes:", "b": 1}, {"t": " Inadequate hole cleaning, particularly severe in horizontal and high-directional wells +60° Inclination."}]}, {"text": [{"t": "Cure:", "b": 1}, {"t": " Cuttings beds often form where the pipe OD is smaller; ensure cleaning is maintained higher up the hole."}]}, {"text": [{"t": "Hazard:", "b": 1}, {"t": " Cuttings can compact around the Bottom Hole Assembly (BHA) when moving upward, leading to "}, {"t": "packing off", "b": 1}, {"t": " and pipe sticking."}]}]}, {"t": "h3", "text": [{"t": "7. Mobile Formations:", "b": 1}, {"t": " "}]}, {"t": "quote", "text": [{"t": "Salt (Halite) or reactive shale (Claystone) \"flowing\" into the wellbore."}]}, {"t": "bullets", "items": [{"text": [{"t": "Indication:", "b": 1}, {"t": " Overpull when moving up and taking weight “slack-weight” when running in; sticking typically occurs with the BHA."}]}, {"text": [{"t": "Causes:", "b": 1}, {"t": " Overburden stress squeezing salt or shale into the wellbore like toothpaste."}]}, {"text": [{"t": "Cure:", "b": 1}, {"t": " If salt is the cause, spot fresh water and work the pipe to free the string."}]}, {"text": [{"t": "Hazard:", "b": 1}, {"t": " Causes a stuck drill string."}]}]}, {"t": "h3", "text": [{"t": "8. Particles in the Hole:", "b": 1}, {"t": " "}]}, {"t": "quote", "text": [{"t": "Solid debris (bit cones, rock fragments, cement blocks) falling into the annulus."}]}, {"t": "bullets", "items": [{"text": [{"t": "Indication:", "b": 1}, {"t": " Presence of solid debris (bit cones, rock fragments, cement blocks) in ditch cuttings (at shaker)."}]}, {"text": [{"t": "Causes:", "b": 1}, {"t": " Formation caving, surface debris falling in, or failure of downhole equipment."}]}, {"text": [{"t": "Cure:", "b": 1}, {"t": " ———————————————————————————————————————————."}]}, {"text": [{"t": "Hazard:", "b": 1}, {"t": " Stuck pipe."}]}]}, {"t": "h3", "text": [{"t": "9. Key Seat:", "b": 1}]}, {"t": "quote", "text": [{"t": "A small-diameter channel worn into the side of a larger wellbore."}]}, {"t": "bullets", "items": [{"text": [{"t": "Indication:", "b": 1}, {"t": " The hole is "}, {"t": "tight only on tripping out", "b": 1}, {"t": "; tight spots correlate with large BHA members and occur at the same depth each trip; circulation remains free."}]}, {"text": [{"t": "Causes:", "b": 1}, {"t": " Directional holes or doglegs where the drill pipe (under tension) wears into the wall while rotating."}]}, {"text": [{"t": "Cure:", "b": 1}, {"t": " Work and jar "}, {"t": "downward only", "b": 1}, {"t": "; use minimum tension and slow rotation; pump acid if the key seat is in limestone."}]}, {"text": [{"t": "Hazard:", "b": 1}, {"t": " Stuck drill string."}]}]}, {"t": "h4", "text": [{"t": "10. Differential Pressure Sticking:", "b": 1}]}, {"t": "quote", "text": [{"t": "Pipe sticks against a permeable formation because mud pressure significantly exceeds pore fluid pressure."}]}, {"t": "bullets", "items": [{"text": [{"t": "Indication:", "b": 1}, {"t": " The pipe cannot rotate or move up/down, but "}, {"t": "circulation remains free", "b": 1}, {"t": "."}]}, {"text": [{"t": "Causes:", "b": 1}, {"t": " High overbalance, excessive filter cake, or low formation pressure in a permeable zone."}]}, {"text": [{"t": "Cure:", "b": 1}, {"t": " Use penetrating lubricants (allowing them to soak) and turn the pipe to loosen it."}]}, {"text": [{"t": "Hazard:", "b": 1}, {"t": " Increased risk in deviated wells."}]}]}, {"t": "h4", "text": [{"t": "11. ", "b": 1}, {"t": "Well Kick:"}]}, {"t": "quote", "text": [{"t": "An influx of formation fluids into the wellbore. A kick is not a blowout, but if it is improperly handled, it may escalate into a blowout."}]}, {"t": "bullets", "items": [{"text": [{"t": "Indication:", "b": 1}, {"t": " Fast drilling break indicating entering an overpressure zone, increase in flow out and pit volume indicating the influx, decrease in SPP. "}]}, {"text": [{"t": "Causes:", "b": 1}, {"t": " An underbalanced condition where formation pressure exceeds the total pressure exerted by the mud column (including hydrostatic pressure, friction losses, and any imposed pressures). This is influenced by factors such as low mud weight, high formation permeability."}]}, {"text": [{"t": "Cure:", "b": 1}, {"t": " Properly handle the influx and restore hydrostatic control (overbalance) by ensuring the hydrostatic pressure of the mud, plus any pressure losses and imposed pressures, exceeds the formation pressure."}]}, {"text": [{"t": "Hazard:", "b": 1}, {"t": " Risk of escalating into a blowout (an uncontrolled influx of formation fluids), with severity increasing based on the degree of underbalance and formation permeability."}]}]}, {"t": "h2", "text": [{"t": "Well Control Definitions", "b": 1}]}, {"t": "h4", "text": [{"t": "Overbalance:", "b": 1}, {"t": " "}]}, {"t": "quote", "text": [{"t": "Hydrostatic pressure is greater than formation pressure."}]}, {"t": "h4", "text": [{"t": "Underbalance:", "b": 1}]}, {"t": "quote", "text": [{"t": "Formation pressure exceeds hydrostatic and other imposed pressures."}]}, {"t": "divider"}]}
+{
+ "id": "lecture7",
+ "title": "Lecture 7 || Hole Problems",
+ "blocks": [
+  {
+   "t": "h1",
+   "text": [
+    {
+     "t": "Lecture Overview:"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": [
+    {
+     "t": "Drilling Hole Problems",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Events causing drilling to stop are "
+    },
+    {
+     "t": "Non-Productive Time (NPT)",
+     "b": 1
+    },
+    {
+     "t": " events."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": [
+    {
+     "t": "Common Hole Problems :",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "1. Lost Circulation:",
+     "b": 1
+    },
+    {
+     "t": " "
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "text": [
+    {
+     "t": "The uncontrolled flow of drilling fluids into a wellbore formation, which can be partial or complete. Drilling with complete loss is known as "
+    },
+    {
+     "t": "“Dry” or “Blind” drilling",
+     "b": 1
+    },
+    {
+     "t": "."
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Indication:",
+       "b": 1
+      },
+      {
+       "t": " A decrease in the mud pit level and flow out. Complete loss also causes an increase in hook load due to lost of mud buoyancy."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Causes:",
+       "b": 1
+      }
+     ],
+     "children": [
+      {
+       "text": [
+        {
+         "t": "Natural:",
+         "b": 1
+        },
+        {
+         "t": " Fractured zones, low pressure-high permeability zones, or caverns."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Induced:",
+         "b": 1
+        },
+        {
+         "t": " High mud weight exceeding fracture pressure, high "
+        },
+        {
+         "t": "E.C.D.",
+         "b": 1
+        },
+        {
+         "t": " (especially in small holes), or running in the hole too fast."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Cure:",
+       "b": 1
+      },
+      {
+       "t": " Maintain proper mud weight, ensure good hole cleaning, reduce GPM to lower E.C.D., protect weak formations with casing, use "
+      },
+      {
+       "t": "Lost Circulation Material (LCM)",
+       "b": 1
+      },
+      {
+       "t": ", or spot cement plugs."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Hazard:",
+       "b": 1
+      },
+      {
+       "t": " The fluid level drop reduces hydrostatic pressure, which can cause a "
+      },
+      {
+       "t": "Kick",
+       "b": 1
+      },
+      {
+       "t": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "2. Hole Washout:",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "text": [
+    {
+     "t": "Wellbore diameter becomes larger than the bit size."
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Indication:",
+       "b": 1
+      },
+      {
+       "t": " Cuttings samples do not match Rate of Penetration (ROP) changes, and cavings are observed across the shakers."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Causes:",
+       "b": 1
+      },
+      {
+       "t": " Weak/soft formations with high jet velocities, reactive shales contacting non-inhibited water-based mud, or salt sections drilled with non-saturated mud."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Cure:",
+       "b": 1
+      },
+      {
+       "t": " Maintain good hydraulics and use appropriate mud types (inhibited water-based, oil-based, or salt-saturated mud) depending on the formation."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Hazard:",
+       "b": 1
+      },
+      {
+       "t": " Poor hole cleaning, difficulty controlling well direction, and the need for excess cement slurry."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "3. Undergauge Hole:",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "text": [
+    {
+     "t": "A hole with a diameter smaller than the bit size."
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Indication:",
+       "b": 1
+      },
+      {
+       "t": " New full-gauge bits or stabilizers becoming jammed when tripping in."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Causes:",
+       "b": 1
+      },
+      {
+       "t": " Drilling abrasive formations (like sandstones) that wear down the bit and stabilizer gauge."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Cure:",
+       "b": 1
+      },
+      {
+       "t": " Exercise care when tripping in full-gauge equipment."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Hazard:",
+       "b": 1
+      },
+      {
+       "t": " Equipment can become stuck."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "4. Washout of Drillstring:",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "text": [
+    {
+     "t": "A hole through drill pipe or collars, typically at a tool joint."
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Indication:",
+       "b": 1
+      },
+      {
+       "t": " A drop in stand pipe pressure."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Causes:",
+       "b": 1
+      },
+      {
+       "t": " Poor equipment handling, severe doglegs, running pipe in compression state, incorrect make-up torque, vibrations, or jarring."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Cure:",
+       "b": 1
+      },
+      {
+       "t": " Not explicitly detailed, though prevention involves proper handling and torque."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Hazard:",
+       "b": 1
+      },
+      {
+       "t": " The pipe can rapidly "
+      },
+      {
+       "t": "twist off",
+       "b": 1
+      },
+      {
+       "t": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "5. Caved Shale:",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "text": [
+    {
+     "t": "Pieces of spalling unstable shale that fall into the wellbore but were not removed by the drill bit (Not Actually Drilled)."
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Indication:",
+       "b": 1
+      },
+      {
+       "t": " Cavings that look like \"potato chips\" (known as "
+      },
+      {
+       "t": "\"pop off\"",
+       "b": 1
+      },
+      {
+       "t": ") due to near-wellbore tensile spalling."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Causes:",
+       "b": 1
+      },
+      {
+       "t": " Water absorption reducing shale stability in reactive shale or "
+      },
+      {
+       "t": "pressure shale",
+       "b": 1
+      },
+      {
+       "t": " where pore pressure exceeds hydrostatic pressure."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Cure:",
+       "b": 1
+      },
+      {
+       "t": " Stop drilling and increase mud weight; if caving persists, set casing."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Hazard:",
+       "b": 1
+      },
+      {
+       "t": " Pipe sticking from packing off and potential fluid influx (kick) when penetrating permeable zones."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "6. Settled Cuttings:",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "text": [
+    {
+     "t": "Accumulation of cuttings due to inadequate hole cleaning."
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Causes:",
+       "b": 1
+      },
+      {
+       "t": " Inadequate hole cleaning, particularly severe in horizontal and high-directional wells +60° Inclination."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Cure:",
+       "b": 1
+      },
+      {
+       "t": " Cuttings beds often form where the pipe OD is smaller; ensure cleaning is maintained higher up the hole."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Hazard:",
+       "b": 1
+      },
+      {
+       "t": " Cuttings can compact around the Bottom Hole Assembly (BHA) when moving upward, leading to "
+      },
+      {
+       "t": "packing off",
+       "b": 1
+      },
+      {
+       "t": " and pipe sticking."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "7. Mobile Formations:",
+     "b": 1
+    },
+    {
+     "t": " "
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "text": [
+    {
+     "t": "Salt (Halite) or reactive shale (Claystone) \"flowing\" into the wellbore."
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Indication:",
+       "b": 1
+      },
+      {
+       "t": " Overpull when moving up and taking weight “slack-weight” when running in; sticking typically occurs with the BHA."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Causes:",
+       "b": 1
+      },
+      {
+       "t": " Overburden stress squeezing salt or shale into the wellbore like toothpaste."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Cure:",
+       "b": 1
+      },
+      {
+       "t": " If salt is the cause, spot fresh water and work the pipe to free the string."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Hazard:",
+       "b": 1
+      },
+      {
+       "t": " Causes a stuck drill string."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "8. Particles in the Hole:",
+     "b": 1
+    },
+    {
+     "t": " "
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "text": [
+    {
+     "t": "Solid debris (bit cones, rock fragments, cement blocks) falling into the annulus."
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Indication:",
+       "b": 1
+      },
+      {
+       "t": " Presence of solid debris (bit cones, rock fragments, cement blocks) in ditch cuttings (at shaker)."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Causes:",
+       "b": 1
+      },
+      {
+       "t": " Formation caving, surface debris falling in, or failure of downhole equipment."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Cure:",
+       "b": 1
+      },
+      {
+       "t": " ———————————————————————————————————————————."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Hazard:",
+       "b": 1
+      },
+      {
+       "t": " Stuck pipe."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "9. Key Seat:",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "text": [
+    {
+     "t": "A small-diameter channel worn into the side of a larger wellbore."
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Indication:",
+       "b": 1
+      },
+      {
+       "t": " The hole is "
+      },
+      {
+       "t": "tight only on tripping out",
+       "b": 1
+      },
+      {
+       "t": "; tight spots correlate with large BHA members and occur at the same depth each trip; circulation remains free."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Causes:",
+       "b": 1
+      },
+      {
+       "t": " Directional holes or doglegs where the drill pipe (under tension) wears into the wall while rotating."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Cure:",
+       "b": 1
+      },
+      {
+       "t": " Work and jar "
+      },
+      {
+       "t": "downward only",
+       "b": 1
+      },
+      {
+       "t": "; use minimum tension and slow rotation; pump acid if the key seat is in limestone."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Hazard:",
+       "b": 1
+      },
+      {
+       "t": " Stuck drill string."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h4",
+   "text": [
+    {
+     "t": "10. Differential Pressure Sticking:",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "text": [
+    {
+     "t": "Pipe sticks against a permeable formation because mud pressure significantly exceeds pore fluid pressure."
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Indication:",
+       "b": 1
+      },
+      {
+       "t": " The pipe cannot rotate or move up/down, but "
+      },
+      {
+       "t": "circulation remains free",
+       "b": 1
+      },
+      {
+       "t": "."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Causes:",
+       "b": 1
+      },
+      {
+       "t": " High overbalance, excessive filter cake, or low formation pressure in a permeable zone."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Cure:",
+       "b": 1
+      },
+      {
+       "t": " Use penetrating lubricants (allowing them to soak) and turn the pipe to loosen it."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Hazard:",
+       "b": 1
+      },
+      {
+       "t": " Increased risk in deviated wells."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h4",
+   "text": [
+    {
+     "t": "11. ",
+     "b": 1
+    },
+    {
+     "t": "Well Kick:"
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "text": [
+    {
+     "t": "An influx of formation fluids into the wellbore. A kick is not a blowout, but if it is improperly handled, it may escalate into a blowout."
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Indication:",
+       "b": 1
+      },
+      {
+       "t": " Fast drilling break indicating entering an overpressure zone, increase in flow out and pit volume indicating the influx, decrease in SPP. "
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Causes:",
+       "b": 1
+      },
+      {
+       "t": " An underbalanced condition where formation pressure exceeds the total pressure exerted by the mud column (including hydrostatic pressure, friction losses, and any imposed pressures). This is influenced by factors such as low mud weight, high formation permeability."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Cure:",
+       "b": 1
+      },
+      {
+       "t": " Properly handle the influx and restore hydrostatic control (overbalance) by ensuring the hydrostatic pressure of the mud, plus any pressure losses and imposed pressures, exceeds the formation pressure."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Hazard:",
+       "b": 1
+      },
+      {
+       "t": " Risk of escalating into a blowout (an uncontrolled influx of formation fluids), with severity increasing based on the degree of underbalance and formation permeability."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": [
+    {
+     "t": "Well Control Definitions",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "h4",
+   "text": [
+    {
+     "t": "Overbalance:",
+     "b": 1
+    },
+    {
+     "t": " "
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "text": [
+    {
+     "t": "Hydrostatic pressure is greater than formation pressure."
+    }
+   ]
+  },
+  {
+   "t": "h4",
+   "text": [
+    {
+     "t": "Underbalance:",
+     "b": 1
+    }
+   ]
+  },
+  {
+   "t": "quote",
+   "text": [
+    {
+     "t": "Formation pressure exceeds hydrostatic and other imposed pressures."
+    }
+   ]
+  },
+  {
+   "t": "divider"
+  },
+  {
+   "t": "quiz",
+   "title": "Check your Knowledge",
+   "questions": [
+    {
+     "q": "What is a Non-Productive Time (NPT) event?",
+     "o": [
+      "An event that causes drilling to stop",
+      "The time spent logging cuttings",
+      "The time between two wells",
+      "A planned rig move only"
+     ],
+     "a": 0,
+     "why": "The lecture defines events causing drilling to stop as NPT events.",
+     "inferred": false
+    },
+    {
+     "q": "What is the typical indication of lost circulation?",
+     "o": [
+      "A decrease in mud pit level and flow out",
+      "A sudden increase in standpipe pressure only",
+      "An increase in flow out",
+      "Cavings at the shaker"
+     ],
+     "a": 0,
+     "why": "Complete loss also increases hook load because of lost mud buoyancy.",
+     "inferred": false
+    },
+    {
+     "q": "Which is an induced cause of lost circulation?",
+     "o": [
+      "Low pressure, high permeability zones",
+      "Caverns",
+      "High mud weight exceeding fracture pressure or high ECD",
+      "Natural fractures"
+     ],
+     "a": 2,
+     "why": "Natural causes: fractured zones, caverns, low pressure-high permeability.",
+     "inferred": false
+    },
+    {
+     "q": "What is the main indication of a drillstring washout?",
+     "o": [
+      "Overpull while tripping out",
+      "Cavings at the shaker",
+      "A drop in standpipe pressure",
+      "An increase in hook load"
+     ],
+     "a": 2,
+     "why": "A hole through the pipe, typically at a tool joint, reduces SPP.",
+     "inferred": false
+    },
+    {
+     "q": "What does caved shale look like at the shakers?",
+     "o": [
+      "Rounded sand grains",
+      "White precipitate",
+      "Pieces like 'potato chips' (pop off)",
+      "Metal fragments"
+     ],
+     "a": 2,
+     "why": "It comes from near-wellbore tensile spalling.",
+     "inferred": false
+    },
+    {
+     "q": "What is the recommended cure for caved shale?",
+     "o": [
+      "Stop drilling and increase mud weight; if caving persists, set casing",
+      "Increase the pump rate to the maximum",
+      "Pull out of the hole immediately",
+      "Reduce the mud weight"
+     ],
+     "a": 0,
+     "why": "Increase mud weight to stabilize the shale.",
+     "inferred": false
+    },
+    {
+     "q": "Mobile formations such as salt or reactive shale cause:",
+     "o": [
+      "An increase in ROP",
+      "Lost circulation only",
+      "A drop in standpipe pressure",
+      "A stuck drill string, with overpull when moving up and slack weight running in"
+     ],
+     "a": 3,
+     "why": "Overburden stress squeezes them into the wellbore like toothpaste.",
+     "inferred": false
+    },
+    {
+     "q": "If salt is causing sticking, what is the cure?",
+     "o": [
+      "Spot fresh water and work the pipe",
+      "Spot cement",
+      "Stop circulating",
+      "Increase the mud weight"
+     ],
+     "a": 0,
+     "why": "Fresh water dissolves the salt.",
+     "inferred": false
+    },
+    {
+     "q": "Which hole problem shows tight spots only on tripping out, at the same depth each trip, while circulation stays free?",
+     "o": [
+      "Settled cuttings",
+      "Key seat",
+      "Hole washout",
+      "Undergauge hole"
+     ],
+     "a": 1,
+     "why": "A key seat is a small channel worn into the side of the wellbore by pipe under tension.",
+     "inferred": false
+    },
+    {
+     "q": "Differential pressure sticking happens when:",
+     "o": [
+      "Mud pressure is significantly higher than pore pressure against a permeable formation",
+      "The pipe rotates too fast",
+      "The mud weight is below the pore pressure",
+      "The hole is washed out"
+     ],
+     "a": 0,
+     "why": "Pipe cannot move but circulation remains free.",
+     "inferred": false
+    },
+    {
+     "q": "What is a well kick?",
+     "o": [
+      "An influx of formation fluids into the wellbore",
+      "A sudden increase in mud weight",
+      "A loss of mud to the formation",
+      "A washout in the drill pipe"
+     ],
+     "a": 0,
+     "why": "A kick is not a blowout, but may escalate into one.",
+     "inferred": false
+    },
+    {
+     "q": "What does 'Underbalance' mean?",
+     "o": [
+      "There is no circulation",
+      "The mud weight equals the bit size",
+      "Hydrostatic pressure is greater than formation pressure",
+      "Formation pressure exceeds the hydrostatic and other imposed pressures"
+     ],
+     "a": 3,
+     "why": "Overbalance is the opposite.",
+     "inferred": false
+    }
+   ]
+  }
+ ]
+}
