@@ -1,0 +1,467 @@
+{
+ "id": "lecture2",
+ "title": "Lecture 2 || Drilling Fluids (Mud)",
+ "blocks": [
+  {
+   "t": "h1",
+   "text": [
+    {
+     "t": "Lecture Overview:"
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "Why mud is not just water"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "The drilling fluid is called the \"blood\" of the well. It does many jobs at once and its properties are checked at the rig every shift."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "A. Functions of drilling fluid"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Carry cuttings to surface and "
+      },
+      {
+       "t": "suspend",
+       "b": 1
+      },
+      {
+       "t": " them when the pumps stop (gel strength)."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Control formation pressure with "
+      },
+      {
+       "t": "hydrostatic pressure",
+       "b": 1
+      },
+      {
+       "t": "."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Cool and lubricate the bit and the string."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Seal permeable zones with a thin "
+      },
+      {
+       "t": "filter cake",
+       "b": 1
+      },
+      {
+       "t": " and keep the wall stable."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Transmit hydraulic power to the bit and to downhole motors."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Support part of the string weight by buoyancy."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "B. Types of drilling fluid"
+    }
+   ]
+  },
+  {
+   "t": "table",
+   "header": [
+    [
+     {
+      "t": "Type"
+     }
+    ],
+    [
+     {
+      "t": "Base"
+     }
+    ],
+    [
+     {
+      "t": "Typical use"
+     }
+    ]
+   ],
+   "rows": [
+    [
+     [
+      {
+       "t": "Water-based mud (WBM)"
+      }
+     ],
+     [
+      {
+       "t": "Water with bentonite, polymers, salts"
+      }
+     ],
+     [
+      {
+       "t": "Most wells, lowest cost and environmental impact"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Oil-based mud (OBM)"
+      }
+     ],
+     [
+      {
+       "t": "Diesel or mineral oil"
+      }
+     ],
+     [
+      {
+       "t": "Reactive shale, high temperature, long horizontal sections"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Synthetic-based mud (SBM)"
+      }
+     ],
+     [
+      {
+       "t": "Synthetic oil"
+      }
+     ],
+     [
+      {
+       "t": "Offshore, performance of OBM with lower toxicity"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Air, mist, foam"
+      }
+     ],
+     [
+      {
+       "t": "Gas"
+      }
+     ],
+     [
+      {
+       "t": "Low-pressure or hard, dry formations"
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "C. Properties checked at the rig"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Density (mud weight):",
+       "b": 1
+      },
+      {
+       "t": " controls hydrostatic pressure."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Funnel viscosity:",
+       "b": 1
+      },
+      {
+       "t": " a quick Marsh funnel time (fresh water is about 26 seconds per quart)."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Plastic viscosity (PV), yield point (YP), gels:",
+       "b": 1
+      },
+      {
+       "t": " rheology from the viscometer."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Filtrate and cake (API fluid loss):",
+       "b": 1
+      },
+      {
+       "t": " how much liquid goes into the formation."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "pH, chlorides, sand and solids content, MBT",
+       "b": 1
+      },
+      {
+       "t": " (clay content)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "D. Rheology from the viscometer (Bingham model)"
+    }
+   ]
+  },
+  {
+   "t": "eq",
+   "latex": "PV = \\theta_{600} - \\theta_{300} \\qquad YP = \\theta_{300} - PV"
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "PV (in cP) mostly reflects solids and the base fluid. YP (in lb/100 ft²) shows the ability of the mud to lift cuttings in the annulus."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "E. Common treatments"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Barite",
+       "b": 1
+      },
+      {
+       "t": " raises density."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Bentonite and polymers",
+       "b": 1
+      },
+      {
+       "t": " raise viscosity and cut filtrate."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Dilution and solids control",
+       "b": 1
+      },
+      {
+       "t": " (shakers, desanders, desilters, centrifuge) manage drilled solids."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Lost circulation material (LCM)",
+       "b": 1
+      },
+      {
+       "t": " seals losses."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "divider"
+  },
+  {
+   "t": "quiz",
+   "title": "Check your Knowledge",
+   "questions": [
+    {
+     "q": "What mainly controls formation pressure in the well?",
+     "o": [
+      "Pump speed",
+      "Mud color",
+      "The hydrostatic pressure of the mud",
+      "Bit size"
+     ],
+     "a": 2,
+     "why": "A heavier mud gives more hydrostatic pressure.",
+     "inferred": false
+    },
+    {
+     "q": "Which mud property helps hold cuttings in suspension when the pumps are off?",
+     "o": [
+      "pH",
+      "Gel strength",
+      "Sand content",
+      "Density only"
+     ],
+     "a": 1,
+     "why": "Gels form when the mud is still.",
+     "inferred": false
+    },
+    {
+     "q": "Which mud type is most common because of its low cost?",
+     "o": [
+      "Foam",
+      "Oil-based mud",
+      "Synthetic mud",
+      "Water-based mud"
+     ],
+     "a": 3,
+     "why": "WBM is used on most wells.",
+     "inferred": false
+    },
+    {
+     "q": "What is the filter cake?",
+     "o": [
+      "A mud pit crust",
+      "Cement on the casing",
+      "A thin layer of mud solids on the wall of a permeable formation",
+      "Rock cuttings"
+     ],
+     "a": 2,
+     "why": "It reduces fluid loss and helps stabilize the hole.",
+     "inferred": false
+    },
+    {
+     "q": "What does barite do?",
+     "o": [
+      "Lowers the density",
+      "Reduces pH",
+      "Raises the mud density",
+      "Removes sand"
+     ],
+     "a": 2,
+     "why": "It is a dense mineral added to weight up mud.",
+     "inferred": false
+    },
+    {
+     "q": "If theta600 = 40 and theta300 = 25, what is PV?",
+     "o": [
+      "15 cP",
+      "10 cP",
+      "65 cP",
+      "25 cP"
+     ],
+     "a": 0,
+     "why": "PV = 40 - 25 = 15 cP, and YP = 25 - 15 = 10.",
+     "inferred": false
+    },
+    {
+     "q": "Which equipment removes drilled solids?",
+     "o": [
+      "Shale shakers, desander, desilter and centrifuge",
+      "Accumulator",
+      "Kelly hose",
+      "Drawworks"
+     ],
+     "a": 0,
+     "why": "Solids removal controls rheology and mud weight.",
+     "inferred": false
+    },
+    {
+     "q": "Which mud is a good choice for very reactive shale?",
+     "o": [
+      "Oil-based or synthetic-based mud",
+      "Fresh-water mud with no inhibitor",
+      "Mud with no salts",
+      "Plain water"
+     ],
+     "a": 0,
+     "why": "The oil phase does not hydrate clay.",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "t": "sources",
+   "items": [
+    {
+     "t": "PetroWiki: PEH Drilling Fluids",
+     "u": "https://petrowiki.spe.org/PEH:Drilling_Fluids"
+    },
+    {
+     "t": "Bourgoyne, Millheim, Chenevert and Young, Applied Drilling Engineering (SPE Textbook Series, Vol. 2), standard textbook, no web link",
+     "u": ""
+    }
+   ]
+  }
+ ]
+}

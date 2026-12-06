@@ -1,0 +1,408 @@
+{
+ "id": "lecture6",
+ "title": "Lecture 6 || Drilling Hydraulics and Hole Cleaning",
+ "blocks": [
+  {
+   "t": "h1",
+   "text": [
+    {
+     "t": "Lecture Overview:"
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "Where the pump pressure goes"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "The mud pump pressure is spent along the circuit. The "
+    },
+    {
+     "t": "standpipe pressure (SPP)",
+     "b": 1
+    },
+    {
+     "t": " is the sum of the losses:"
+    }
+   ]
+  },
+  {
+   "t": "eq",
+   "latex": "P_{pump} = \\Delta P_{surface} + \\Delta P_{string} + \\Delta P_{bit} + \\Delta P_{annulus}"
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Surface equipment and drillstring (inside the pipe)."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Bit nozzles:",
+       "b": 1
+      },
+      {
+       "t": " usually the largest single loss, which is useful because it cleans the bit."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Annulus:",
+       "b": 1
+      },
+      {
+       "t": " small, but it adds to the bottomhole pressure (ECD)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "A. Key formulas (field units)"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Bit pressure drop: P_bit = MW x Q² / (10,858 x A_t²), with MW in ppg, Q in gpm and the total nozzle flow area A_t in in²."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Hydraulic horsepower: HHP = P x Q / 1,714 (P in psi, Q in gpm)."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Annular velocity: AV = 24.5 x Q / (Dh² - Dp²) in ft/min (diameters in inches)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "eq",
+   "latex": "AV \\,(\\mathrm{ft/min}) = \\frac{24.5\\,Q}{D_h^2 - D_p^2}"
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Example: Q = 500 gpm, hole 8.5 in, pipe 5 in. AV = 24.5 x 500 / (72.25 - 25) = 12,250 / 47.25 = "
+    },
+    {
+     "t": "259 ft/min",
+     "b": 1
+    },
+    {
+     "t": "."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "B. Hole cleaning"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "A cutting is lifted if the "
+    },
+    {
+     "t": "annular velocity",
+     "b": 1
+    },
+    {
+     "t": " is higher than its "
+    },
+    {
+     "t": "slip velocity",
+     "b": 1
+    },
+    {
+     "t": " (how fast it sinks in the mud)."
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Flow rate and annular velocity:",
+       "b": 1
+      },
+      {
+       "t": " the strongest factor."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Mud rheology:",
+       "b": 1
+      },
+      {
+       "t": " a higher yield point and low-shear viscosity help lift cuttings."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Pipe rotation:",
+       "b": 1
+      },
+      {
+       "t": " stirs up the cuttings bed in deviated holes."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Hole angle:",
+       "b": 1
+      },
+      {
+       "t": " between about 30 and 60 degrees cuttings beds slide down and are hardest to clean. Above that, beds form on the low side."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "ROP:",
+       "b": 1
+      },
+      {
+       "t": " a faster ROP puts more cuttings into the annulus."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "C. Signs of poor hole cleaning"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Rising torque and drag, rising ECD and erratic SPP."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Fewer cuttings at the shakers than the ROP would suggest."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Pack-off and stuck pipe if it continues."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "D. Remedies"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Raise flow rate within pump and ECD limits."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Rotate the pipe and use viscous sweeps."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Circulate bottoms up before trips and connections."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "divider"
+  },
+  {
+   "t": "quiz",
+   "title": "Check your Knowledge",
+   "questions": [
+    {
+     "q": "Which is usually the biggest single pressure loss in the circuit?",
+     "o": [
+      "The annulus",
+      "The kelly hose",
+      "The bit nozzles",
+      "The standpipe"
+     ],
+     "a": 2,
+     "why": "That pressure drop makes the jet that cleans the bit.",
+     "inferred": false
+    },
+    {
+     "q": "What is the unit of hydraulic horsepower in field formula HHP = P x Q / 1,714?",
+     "o": [
+      "kW with P in bar",
+      "Barrels per minute",
+      "psi per foot",
+      "Horsepower with P in psi and Q in gpm"
+     ],
+     "a": 3,
+     "why": "It is the standard field unit.",
+     "inferred": false
+    },
+    {
+     "q": "Q = 400 gpm, hole 8.5 in, pipe 5 in. What is the annular velocity?",
+     "o": [
+      "24.5 ft/min",
+      "400 ft/min",
+      "100 ft/min",
+      "207 ft/min"
+     ],
+     "a": 3,
+     "why": "24.5 x 400 / 47.25 = 207 ft/min.",
+     "inferred": false
+    },
+    {
+     "q": "When is a cutting lifted out of the hole?",
+     "o": [
+      "When the pipe stops",
+      "When the mud weight is lower",
+      "When the bit is new",
+      "When the annular velocity exceeds its slip velocity"
+     ],
+     "a": 3,
+     "why": "Otherwise it sinks back.",
+     "inferred": false
+    },
+    {
+     "q": "At which hole angles is a cuttings bed hardest to clean?",
+     "o": [
+      "Exactly 90 degrees only",
+      "0 to 5 degrees",
+      "Only above 120 degrees",
+      "About 30 to 60 degrees"
+     ],
+     "a": 3,
+     "why": "At those angles beds slide and avalanche.",
+     "inferred": false
+    },
+    {
+     "q": "What does pipe rotation do in a deviated hole?",
+     "o": [
+      "Lowers ROP only",
+      "Seals the bed",
+      "Stirs the cuttings bed up into the flow",
+      "Slows the mud"
+     ],
+     "a": 2,
+     "why": "It helps lift cuttings.",
+     "inferred": false
+    },
+    {
+     "q": "Which sign suggests poor hole cleaning?",
+     "o": [
+      "Falling ECD",
+      "Rising torque, drag and ECD with fewer cuttings at the shakers",
+      "More cuttings than expected",
+      "Falling torque"
+     ],
+     "a": 1,
+     "why": "Cuttings are staying in the hole.",
+     "inferred": false
+    },
+    {
+     "q": "What does annular friction do to the bottomhole pressure while pumping?",
+     "o": [
+      "Sets it to zero",
+      "Lowers it",
+      "Raises it (ECD)",
+      "Has no effect"
+     ],
+     "a": 2,
+     "why": "This is the equivalent circulating density.",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "t": "sources",
+   "items": [
+    {
+     "t": "PetroWiki: Fluid friction",
+     "u": "https://petrowiki.spe.org/Fluid_friction"
+    },
+    {
+     "t": "PetroWiki: Surface data sensors during drilling",
+     "u": "https://petrowiki.spe.org/Surface_data_sensors_during_drilling"
+    },
+    {
+     "t": "Bourgoyne, Millheim, Chenevert and Young, Applied Drilling Engineering (SPE Textbook Series, Vol. 2), standard textbook, no web link",
+     "u": ""
+    }
+   ]
+  }
+ ]
+}

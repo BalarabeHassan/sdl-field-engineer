@@ -1,0 +1,369 @@
+{
+ "id": "lecture3",
+ "title": "Lecture 3 || Formation Pressures and the Mud Window",
+ "blocks": [
+  {
+   "t": "h1",
+   "text": [
+    {
+     "t": "Lecture Overview:"
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "Pressure is the heart of well design"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Every well design question (mud weight, casing depth, kick tolerance) comes back to three pressures: pore pressure, fracture pressure and the pressure of the mud column."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "A. Hydrostatic pressure"
+    }
+   ]
+  },
+  {
+   "t": "eq",
+   "latex": "P_h \\,(\\mathrm{psi}) = 0.052 \\times MW \\,(\\mathrm{ppg}) \\times TVD \\,(\\mathrm{ft})"
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Example: 10 ppg mud at 10,000 ft TVD gives 0.052 × 10 × 10,000 = "
+    },
+    {
+     "t": "5,200 psi",
+     "b": 1
+    },
+    {
+     "t": ". The pressure gradient of fresh water is about 0.433 psi/ft."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "B. The key pressures"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Overburden pressure:",
+       "b": 1
+      },
+      {
+       "t": " weight of rock and fluids above, about 1 psi/ft on average."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Pore (formation) pressure:",
+       "b": 1
+      },
+      {
+       "t": " pressure of the fluid in the rock pores. "
+      },
+      {
+       "t": "Normal",
+       "b": 1
+      },
+      {
+       "t": " pore pressure follows a column of formation water (about 0.433 to 0.465 psi/ft)."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Fracture pressure:",
+       "b": 1
+      },
+      {
+       "t": " pressure at which the rock splits and the mud is lost."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Abnormal pressure",
+       "b": 1
+      },
+      {
+       "t": " is above normal. It is often found in shale that could not release its water during burial (undercompaction)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "C. The mud weight window"
+    }
+   ]
+  },
+  {
+   "t": "callout",
+   "text": [
+    {
+     "t": "Pore pressure < mud pressure < fracture pressure. Below pore pressure the well can kick. Above fracture pressure the well can lose mud."
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Overbalance:",
+       "b": 1
+      },
+      {
+       "t": " mud pressure above pore pressure (normal while drilling)."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Underbalance:",
+       "b": 1
+      },
+      {
+       "t": " mud pressure below pore pressure (kick risk, used only in special underbalanced drilling)."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "The window is checked with leak-off tests (LOT) and formation integrity tests (FIT) at each casing shoe."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "D. Equivalent circulating density (ECD)"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "While pumping, annular friction adds to the bottomhole pressure:"
+    }
+   ]
+  },
+  {
+   "t": "eq",
+   "latex": "ECD = MW + \\frac{\\Delta P_{ann}}{0.052 \\times TVD}"
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "If ECD goes above the fracture gradient, mud is lost. Swabbing while pulling pipe does the opposite and lowers the pressure at the bottom."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "E. Clues that pore pressure is rising"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "A "
+      },
+      {
+       "t": "drilling break",
+       "b": 1
+      },
+      {
+       "t": " (faster ROP) in a shale that was drilling slowly."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "More gas, bigger cavings and a lower "
+      },
+      {
+       "t": "d-exponent",
+       "b": 1
+      },
+      {
+       "t": " trend."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Higher shale temperature in the flow line and lower shale density."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "divider"
+  },
+  {
+   "t": "quiz",
+   "title": "Check your Knowledge",
+   "questions": [
+    {
+     "q": "What is the hydrostatic pressure of 12 ppg mud at 5,000 ft TVD?",
+     "o": [
+      "6,000 psi",
+      "2,600 psi",
+      "312 psi",
+      "3,120 psi"
+     ],
+     "a": 3,
+     "why": "0.052 x 12 x 5,000 = 3,120 psi.",
+     "inferred": false
+    },
+    {
+     "q": "What does the mud weight window lie between?",
+     "o": [
+      "Pore pressure and fracture pressure",
+      "Overburden and surface pressure",
+      "Fracture pressure and overburden",
+      "Zero and pore pressure"
+     ],
+     "a": 0,
+     "why": "The mud pressure must stay between the two.",
+     "inferred": false
+    },
+    {
+     "q": "What risk comes from mud pressure below pore pressure?",
+     "o": [
+      "Casing wear",
+      "A kick",
+      "Lost circulation",
+      "Bit balling"
+     ],
+     "a": 1,
+     "why": "Formation fluid can enter the well.",
+     "inferred": false
+    },
+    {
+     "q": "What risk comes from pressure above fracture pressure?",
+     "o": [
+      "Gas cut mud",
+      "Twist-off",
+      "A kick",
+      "Lost circulation"
+     ],
+     "a": 3,
+     "why": "The rock fractures and takes mud.",
+     "inferred": false
+    },
+    {
+     "q": "Why does ECD matter?",
+     "o": [
+      "Annular friction raises the bottomhole pressure while pumping",
+      "It only affects the pits",
+      "It changes the pore pressure",
+      "It lowers the pressure while pumping"
+     ],
+     "a": 0,
+     "why": "ECD can exceed the fracture gradient.",
+     "inferred": false
+    },
+    {
+     "q": "What is the usual cause of abnormal pressure in shale?",
+     "o": [
+      "Light mud",
+      "Casing leaks",
+      "Undercompaction: water could not escape during burial",
+      "Fast drilling"
+     ],
+     "a": 2,
+     "why": "Trapped water carries part of the overburden.",
+     "inferred": false
+    },
+    {
+     "q": "Which test is run at a casing shoe to check the fracture limit?",
+     "o": [
+      "Gauge test",
+      "Flow check",
+      "Funnel test",
+      "Leak-off test (LOT)"
+     ],
+     "a": 3,
+     "why": "It shows the pressure the shoe can take.",
+     "inferred": false
+    },
+    {
+     "q": "Which sign can warn of rising pore pressure while drilling shale?",
+     "o": [
+      "A lower flow line temperature",
+      "A drilling break and more gas",
+      "A slower, steady ROP",
+      "Lower torque only"
+     ],
+     "a": 1,
+     "why": "Higher pore pressure makes the shale easier to drill.",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "t": "sources",
+   "items": [
+    {
+     "t": "PetroWiki: Methods to determine pore pressure",
+     "u": "https://petrowiki.spe.org/Methods_to_determine_pore_pressure"
+    },
+    {
+     "t": "PetroWiki: Kicks",
+     "u": "https://petrowiki.spe.org/Kicks"
+    },
+    {
+     "t": "Bourgoyne, Millheim, Chenevert and Young, Applied Drilling Engineering (SPE Textbook Series, Vol. 2), standard textbook, no web link",
+     "u": ""
+    }
+   ]
+  }
+ ]
+}

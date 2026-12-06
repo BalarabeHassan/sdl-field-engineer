@@ -1,0 +1,470 @@
+{
+ "id": "lecture1",
+ "title": "Lecture 1 || The Drilling Rig and Its Systems",
+ "blocks": [
+  {
+   "t": "h1",
+   "text": [
+    {
+     "t": "Lecture Overview:"
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "What a rig does"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "A drilling rig turns a bit, pumps fluid through it, and lifts and lowers the string, all while keeping the well under control. These jobs are split into "
+    },
+    {
+     "t": "five main systems",
+     "b": 1
+    },
+    {
+     "t": "."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "A. The five systems"
+    }
+   ]
+  },
+  {
+   "t": "numbers",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Power system:",
+       "b": 1
+      },
+      {
+       "t": " diesel engines and generators (diesel-electric on most modern rigs). They feed the other four systems."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Hoisting system:",
+       "b": 1
+      },
+      {
+       "t": " derrick or mast, crown block, traveling block, drilling line and the "
+      },
+      {
+       "t": "drawworks",
+       "b": 1
+      },
+      {
+       "t": ". It raises and lowers the drillstring and casing and controls the weight on the bit."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Rotating system:",
+       "b": 1
+      },
+      {
+       "t": " the "
+      },
+      {
+       "t": "top drive",
+       "b": 1
+      },
+      {
+       "t": " (or the rotary table with kelly) and swivel. It turns the string and the bit."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Circulating system:",
+       "b": 1
+      },
+      {
+       "t": " mud pumps, standpipe, kelly hose, drillstring, bit nozzles, annulus, shale shakers and mud pits. It moves the drilling fluid in a loop."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Well control system:",
+       "b": 1
+      },
+      {
+       "t": " the blowout preventer (BOP) stack, choke and kill lines, choke manifold and the accumulator unit that closes the BOP."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "B. The mud loop in one line"
+    }
+   ]
+  },
+  {
+   "t": "callout",
+   "text": [
+    {
+     "t": "Pits >> mud pump >> standpipe >> top drive >> drillstring >> bit nozzles >> annulus >> flow line >> shakers >> pits."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "C. The BOP stack"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Annular preventer:",
+       "b": 1
+      },
+      {
+       "t": " a rubber element that seals around any pipe size, or on an open hole in an emergency."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Pipe rams:",
+       "b": 1
+      },
+      {
+       "t": " close around a specific pipe size."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Blind rams / shear rams:",
+       "b": 1
+      },
+      {
+       "t": " close an empty hole, or cut the pipe and seal."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "The accumulator stores hydraulic pressure so the BOP can close even if the rig loses power."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "D. Rig types"
+    }
+   ]
+  },
+  {
+   "t": "table",
+   "header": [
+    [
+     {
+      "t": "Type"
+     }
+    ],
+    [
+     {
+      "t": "Used for"
+     }
+    ],
+    [
+     {
+      "t": "Key point"
+     }
+    ]
+   ],
+   "rows": [
+    [
+     [
+      {
+       "t": "Land rig"
+      }
+     ],
+     [
+      {
+       "t": "Onshore wells"
+      }
+     ],
+     [
+      {
+       "t": "Moved by trucks, built up on location"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Jackup"
+      }
+     ],
+     [
+      {
+       "t": "Shallow water (up to about 120 m or 400 ft)"
+      }
+     ],
+     [
+      {
+       "t": "Legs rest on the seabed, hull is above water"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Semisubmersible"
+      }
+     ],
+     [
+      {
+       "t": "Deeper water"
+      }
+     ],
+     [
+      {
+       "t": "Floating, held in place by anchors or thrusters"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Drillship"
+      }
+     ],
+     [
+      {
+       "t": "Deepwater and ultra-deepwater"
+      }
+     ],
+     [
+      {
+       "t": "Ship hull, dynamic positioning"
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "E. What the driller watches"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Hookload and weight on bit (WOB)",
+       "b": 1
+      },
+      {
+       "t": ", from the weight indicator."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Rotary speed (RPM) and torque.",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Standpipe pressure (SPP) and pump strokes.",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Pit volume and flow-out",
+       "b": 1
+      },
+      {
+       "t": ", the first signs of a kick or losses."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Rate of penetration (ROP)",
+       "b": 1
+      },
+      {
+       "t": ", and gas and cuttings from the mud logger."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "divider"
+  },
+  {
+   "t": "quiz",
+   "title": "Check your Knowledge",
+   "questions": [
+    {
+     "q": "Which system lifts and lowers the drillstring?",
+     "o": [
+      "Well control system",
+      "Hoisting system",
+      "Power system",
+      "Circulating system"
+     ],
+     "a": 1,
+     "why": "The drawworks, blocks and drilling line make up the hoisting system.",
+     "inferred": false
+    },
+    {
+     "q": "What does the top drive replace?",
+     "o": [
+      "The drawworks",
+      "The mud pump",
+      "The rotary table and kelly",
+      "The BOP"
+     ],
+     "a": 2,
+     "why": "It turns the string from above and lets the crew drill with stands.",
+     "inferred": false
+    },
+    {
+     "q": "In the mud loop, what comes immediately after the bit nozzles?",
+     "o": [
+      "The kelly hose",
+      "The standpipe",
+      "The mud pump",
+      "The annulus"
+     ],
+     "a": 3,
+     "why": "Mud goes down the string, out of the bit and up the annulus.",
+     "inferred": false
+    },
+    {
+     "q": "Which BOP element can seal around any pipe size?",
+     "o": [
+      "The accumulator",
+      "The annular preventer",
+      "Blind rams",
+      "Pipe rams"
+     ],
+     "a": 1,
+     "why": "Pipe rams are made for one size, blind rams close an empty hole.",
+     "inferred": false
+    },
+    {
+     "q": "What is the job of the accumulator?",
+     "o": [
+      "Store hydraulic pressure to close the BOP even with no rig power",
+      "Pump the mud",
+      "Hold the pipe",
+      "Measure mud weight"
+     ],
+     "a": 0,
+     "why": "It gives stored energy for fast BOP closing.",
+     "inferred": false
+    },
+    {
+     "q": "Which rig type rests its legs on the seabed in shallow water?",
+     "o": [
+      "Semisubmersible",
+      "Jackup",
+      "Land rig",
+      "Drillship"
+     ],
+     "a": 1,
+     "why": "Its hull is jacked above the water on the legs.",
+     "inferred": false
+    },
+    {
+     "q": "A pit volume increase with no mud added most likely indicates what?",
+     "o": [
+      "Bit wear",
+      "A washout",
+      "Normal drilling",
+      "A kick (influx)"
+     ],
+     "a": 3,
+     "why": "Extra fluid is entering the well.",
+     "inferred": false
+    },
+    {
+     "q": "Which instrument shows weight on bit and hookload?",
+     "o": [
+      "The pH meter",
+      "The weight indicator",
+      "The viscometer",
+      "The caliper"
+     ],
+     "a": 1,
+     "why": "WOB is found by comparing hookload off bottom and on bottom.",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "t": "sources",
+   "items": [
+    {
+     "t": "PetroWiki: MODU types",
+     "u": "https://petrowiki.spe.org/MODU_types"
+    },
+    {
+     "t": "PetroWiki: Surface data sensors during drilling",
+     "u": "https://petrowiki.spe.org/Surface_data_sensors_during_drilling"
+    },
+    {
+     "t": "Bourgoyne, Millheim, Chenevert and Young, Applied Drilling Engineering (SPE Textbook Series, Vol. 2), standard textbook, no web link",
+     "u": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,409 @@
+{
+ "id": "lecture8",
+ "title": "Lecture 8 || Well Control Basics",
+ "blocks": [
+  {
+   "t": "h1",
+   "text": [
+    {
+     "t": "Lecture Overview:"
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "Three lines of defence"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Primary control:",
+       "b": 1
+      },
+      {
+       "t": " the hydrostatic pressure of the mud column is higher than the pore pressure."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Secondary control:",
+       "b": 1
+      },
+      {
+       "t": " the BOP and other surface equipment close the well if the primary barrier fails."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Tertiary control:",
+       "b": 1
+      },
+      {
+       "t": " regain control by other means, such as a relief well."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "A. What causes a kick"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Mud weight too low, or an unexpected high-pressure zone."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Swabbing",
+       "b": 1
+      },
+      {
+       "t": " while pulling pipe, and failure to keep the hole full on a trip."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Lost circulation",
+       "b": 1
+      },
+      {
+       "t": " that drops the mud level."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Gas-cut mud."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "B. Kick indicators"
+    }
+   ]
+  },
+  {
+   "t": "table",
+   "header": [
+    [
+     {
+      "t": "Type"
+     }
+    ],
+    [
+     {
+      "t": "Indicator"
+     }
+    ]
+   ],
+   "rows": [
+    [
+     [
+      {
+       "t": "Primary (positive)"
+      }
+     ],
+     [
+      {
+       "t": "Flow-out greater than flow-in, pit gain, well flowing with the pumps off, wrong hole fill on trips"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Secondary (warning)"
+      }
+     ],
+     [
+      {
+       "t": "Drilling break, drop in SPP or increase in pump strokes, increase in gas, change in torque or drag, cuttings change"
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "C. First response"
+    }
+   ]
+  },
+  {
+   "t": "numbers",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Flow check:",
+       "b": 1
+      },
+      {
+       "t": " stop the pumps, pick up off bottom and watch the well."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "If it flows, "
+      },
+      {
+       "t": "close the BOP",
+       "b": 1
+      },
+      {
+       "t": " (shut-in) and open the choke line."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Record the "
+      },
+      {
+       "t": "SIDPP",
+       "b": 1
+      },
+      {
+       "t": ", "
+      },
+      {
+       "t": "SICP",
+       "b": 1
+      },
+      {
+       "t": " and the pit gain."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "D. Kill mud weight"
+    }
+   ]
+  },
+  {
+   "t": "eq",
+   "latex": "KMW = MW_{old} + \\frac{SIDPP}{0.052 \\times TVD}"
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Example: MW 10.0 ppg, SIDPP 520 psi, TVD 10,000 ft. KMW = 10.0 + 520 / 520 = "
+    },
+    {
+     "t": "11.0 ppg",
+     "b": 1
+    },
+    {
+     "t": "."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "E. Kill methods"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Driller's method:",
+       "b": 1
+      },
+      {
+       "t": " circulate the influx out with the old mud first, then circulate kill mud (two circulations)."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Wait and weight (engineer's) method:",
+       "b": 1
+      },
+      {
+       "t": " mix kill mud first and circulate it once, with a step-down pressure schedule."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "callout",
+   "text": [
+    {
+     "t": "Keep the bottomhole pressure constant and just above the pore pressure by adjusting the choke. Never open the choke fully or shut it in completely."
+    }
+   ]
+  },
+  {
+   "t": "divider"
+  },
+  {
+   "t": "quiz",
+   "title": "Check your Knowledge",
+   "questions": [
+    {
+     "q": "What is primary well control?",
+     "o": [
+      "The BOP",
+      "The choke",
+      "Hydrostatic pressure of the mud above pore pressure",
+      "A relief well"
+     ],
+     "a": 2,
+     "why": "The mud column is the first barrier.",
+     "inferred": false
+    },
+    {
+     "q": "Which is a positive kick indicator?",
+     "o": [
+      "Lower ROP",
+      "Lower pH",
+      "Higher torque",
+      "Flow-out greater than flow-in"
+     ],
+     "a": 3,
+     "why": "Positive indicators confirm influx, other signs are warnings.",
+     "inferred": false
+    },
+    {
+     "q": "What is the first thing to do when a kick is suspected?",
+     "o": [
+      "Start a cement job",
+      "Pull faster",
+      "Do a flow check",
+      "Increase the pump rate"
+     ],
+     "a": 2,
+     "why": "Stop pumps, pick up and watch the well.",
+     "inferred": false
+    },
+    {
+     "q": "What does SIDPP mean?",
+     "o": [
+      "Standard in-hole pump pressure",
+      "Shut-in drillpipe pressure",
+      "Slow induced pump pressure",
+      "Surface inner drill pipe pressure"
+     ],
+     "a": 1,
+     "why": "It reads the pressure that the mud lacks to balance the formation.",
+     "inferred": false
+    },
+    {
+     "q": "MW 12 ppg, SIDPP 624 psi, TVD 10,000 ft. What is the kill mud weight?",
+     "o": [
+      "12.6 ppg",
+      "18.2 ppg",
+      "12.0 ppg",
+      "13.2 ppg"
+     ],
+     "a": 3,
+     "why": "624 / (0.052 x 10,000) = 1.2 ppg, so KMW = 13.2 ppg.",
+     "inferred": false
+    },
+    {
+     "q": "What is the difference between the driller's method and wait and weight?",
+     "o": [
+      "Driller's does not use the choke",
+      "Driller's uses two circulations, wait and weight uses one",
+      "They are the same",
+      "Driller's uses one circulation, wait and weight uses two"
+     ],
+     "a": 1,
+     "why": "Wait and weight needs kill mud ready before circulating.",
+     "inferred": false
+    },
+    {
+     "q": "What can cause a kick during a trip?",
+     "o": [
+      "Fast circulation",
+      "A new bit",
+      "Swabbing and not keeping the hole full",
+      "A cleaner mud"
+     ],
+     "a": 2,
+     "why": "Pulling pipe lowers the pressure at the bottom.",
+     "inferred": false
+    },
+    {
+     "q": "What should the choke do during a kill?",
+     "o": [
+      "Stay fully open",
+      "Be removed",
+      "Keep bottomhole pressure constant and slightly above pore pressure",
+      "Stay fully closed"
+     ],
+     "a": 2,
+     "why": "That prevents more influx and avoids fracturing the formation.",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "t": "sources",
+   "items": [
+    {
+     "t": "PetroWiki: Kicks",
+     "u": "https://petrowiki.spe.org/Kicks"
+    },
+    {
+     "t": "PetroWiki: Glossary, Well control",
+     "u": "https://petrowiki.spe.org/Glossary:Well_control"
+    },
+    {
+     "t": "Bourgoyne, Millheim, Chenevert and Young, Applied Drilling Engineering (SPE Textbook Series, Vol. 2), standard textbook, no web link",
+     "u": ""
+    }
+   ]
+  }
+ ]
+}

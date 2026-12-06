@@ -1,0 +1,426 @@
+{
+ "id": "lecture7",
+ "title": "Lecture 7 || Casing and Cementing",
+ "blocks": [
+  {
+   "t": "h1",
+   "text": [
+    {
+     "t": "Lecture Overview:"
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "Why we run casing"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Casing is steel pipe that lines the hole. It isolates zones, protects fresh-water aquifers, holds the hole open and carries the BOP and wellhead. "
+    },
+    {
+     "t": "Cement",
+     "b": 1
+    },
+    {
+     "t": " fills the gap between casing and rock."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "A. Casing strings (from surface down)"
+    }
+   ]
+  },
+  {
+   "t": "table",
+   "header": [
+    [
+     {
+      "t": "String"
+     }
+    ],
+    [
+     {
+      "t": "Main job"
+     }
+    ]
+   ],
+   "rows": [
+    [
+     [
+      {
+       "t": "Conductor"
+      }
+     ],
+     [
+      {
+       "t": "Stops the top soil collapsing and starts the mud return path"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Surface casing"
+      }
+     ],
+     [
+      {
+       "t": "Protects fresh-water aquifers, supports the BOP, covers weak shallow formations"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Intermediate casing"
+      }
+     ],
+     [
+      {
+       "t": "Isolates problem zones (loss zones, high pressure, unstable shale) so the mud weight can change"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Production casing / liner"
+      }
+     ],
+     [
+      {
+       "t": "Isolates the reservoir and carries the production tubing"
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "B. Setting depths"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Casing shoes are set where the "
+    },
+    {
+     "t": "mud weight window",
+     "b": 1
+    },
+    {
+     "t": " closes (the mud weight needed to hold pore pressure would exceed the fracture pressure of the weaker zone above). The shoe should sit in competent formation, such as strong shale."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "C. Primary cementing"
+    }
+   ]
+  },
+  {
+   "t": "numbers",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Circulate the hole clean and condition the mud."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Pump a "
+      },
+      {
+       "t": "spacer",
+       "b": 1
+      },
+      {
+       "t": " (separates mud and cement, helps remove the cake)."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Pump the "
+      },
+      {
+       "t": "cement slurry",
+       "b": 1
+      },
+      {
+       "t": " behind a bottom plug."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Drop the top plug and displace with mud until the plug lands on the float collar."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Wait on cement (WOC)",
+       "b": 1
+      },
+      {
+       "t": " until it reaches strength, then pressure test and drill out."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "D. Cement design points"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Slurry density and yield",
+       "b": 1
+      },
+      {
+       "t": " must match the pore and fracture pressure."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Thickening time",
+       "b": 1
+      },
+      {
+       "t": " must exceed the pumping time with a safety margin."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "API cement classes (G and H are common as basic well cements)."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Centralizers",
+       "b": 1
+      },
+      {
+       "t": " keep the pipe in the middle so the cement fills all around."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Mud cake removal and good displacement give a good bond."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "E. Checking the job"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Pressure test",
+       "b": 1
+      },
+      {
+       "t": " and "
+      },
+      {
+       "t": "leak-off test",
+       "b": 1
+      },
+      {
+       "t": " after drilling out the shoe."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Cement bond log (CBL/VDL)",
+       "b": 1
+      },
+      {
+       "t": " or ultrasonic log to see the bond."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Monitor sustained casing pressure over time."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "divider"
+  },
+  {
+   "t": "quiz",
+   "title": "Check your Knowledge",
+   "questions": [
+    {
+     "q": "Which casing string protects fresh-water aquifers and carries the BOP?",
+     "o": [
+      "Tubing",
+      "Conductor only",
+      "Surface casing",
+      "Production liner"
+     ],
+     "a": 2,
+     "why": "It also covers weak shallow formations.",
+     "inferred": false
+    },
+    {
+     "q": "Why is intermediate casing run?",
+     "o": [
+      "To cut the mud cost only",
+      "To raise the rig floor",
+      "To isolate problem zones so the mud weight can change",
+      "To lower pump rate"
+     ],
+     "a": 2,
+     "why": "It allows a different mud weight below the shoe.",
+     "inferred": false
+    },
+    {
+     "q": "What is the job of the spacer?",
+     "o": [
+      "Increase the hole size",
+      "Hold the pipe",
+      "Separate mud from cement and help clean the hole wall",
+      "Make the cement set faster"
+     ],
+     "a": 2,
+     "why": "Mud and cement are often not compatible.",
+     "inferred": false
+    },
+    {
+     "q": "What is WOC?",
+     "o": [
+      "Water over cement",
+      "Wait on casing",
+      "Waiting on cement to gain strength",
+      "Work on crown"
+     ],
+     "a": 2,
+     "why": "The well is held until the cement reaches strength.",
+     "inferred": false
+    },
+    {
+     "q": "Why use centralizers?",
+     "o": [
+      "To stop the pump",
+      "To keep the casing in the middle so cement fills the annulus evenly",
+      "To measure depth",
+      "To heat the cement"
+     ],
+     "a": 1,
+     "why": "A poorly centralized pipe gives an eccentric annulus.",
+     "inferred": false
+    },
+    {
+     "q": "What must the thickening time be longer than?",
+     "o": [
+      "The drilling time",
+      "The trip time of the bit",
+      "The time needed to pump the job",
+      "The WOC"
+     ],
+     "a": 2,
+     "why": "Otherwise the cement sets before it is in place.",
+     "inferred": false
+    },
+    {
+     "q": "Which log checks the cement bond?",
+     "o": [
+      "Gamma ray only",
+      "Funnel log",
+      "Cement bond log (CBL)",
+      "Caliper only"
+     ],
+     "a": 2,
+     "why": "It shows how well the cement is bonded to the pipe.",
+     "inferred": false
+    },
+    {
+     "q": "Where is a casing shoe set?",
+     "o": [
+      "Where the mud window closes, in competent formation",
+      "At random depth",
+      "On top of a loss zone",
+      "Always at 1,000 ft"
+     ],
+     "a": 0,
+     "why": "A competent shoe holds later pressure.",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "t": "sources",
+   "items": [
+    {
+     "t": "PetroWiki: Hole geometry",
+     "u": "https://petrowiki.spe.org/Hole_geometry"
+    },
+    {
+     "t": "Bourgoyne, Millheim, Chenevert and Young, Applied Drilling Engineering (SPE Textbook Series, Vol. 2), standard textbook, no web link",
+     "u": ""
+    }
+   ]
+  }
+ ]
+}

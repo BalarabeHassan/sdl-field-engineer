@@ -1,0 +1,413 @@
+{
+ "id": "lecture5",
+ "title": "Lecture 5 || Drill Bits",
+ "blocks": [
+  {
+   "t": "h1",
+   "text": [
+    {
+     "t": "Lecture Overview:"
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "The tool that cuts the rock"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "The bit is the only part of the string that cuts rock. It is chosen from the "
+    },
+    {
+     "t": "rock type",
+     "b": 1
+    },
+    {
+     "t": ", its "
+    },
+    {
+     "t": "strength and abrasiveness",
+     "b": 1
+    },
+    {
+     "t": ", and the "
+    },
+    {
+     "t": "cost per foot",
+     "b": 1
+    },
+    {
+     "t": "."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "A. Types of bit"
+    }
+   ]
+  },
+  {
+   "t": "table",
+   "header": [
+    [
+     {
+      "t": "Type"
+     }
+    ],
+    [
+     {
+      "t": "How it cuts"
+     }
+    ],
+    [
+     {
+      "t": "Best in"
+     }
+    ]
+   ],
+   "rows": [
+    [
+     [
+      {
+       "t": "Roller cone, milled tooth"
+      }
+     ],
+     [
+      {
+       "t": "Gouging and scraping with steel teeth"
+      }
+     ],
+     [
+      {
+       "t": "Soft formations"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Roller cone, tungsten carbide insert (TCI)"
+      }
+     ],
+     [
+      {
+       "t": "Crushing and chipping"
+      }
+     ],
+     [
+      {
+       "t": "Medium to hard formations"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "PDC (polycrystalline diamond compact)"
+      }
+     ],
+     [
+      {
+       "t": "Shearing, like a plough"
+      }
+     ],
+     [
+      {
+       "t": "Soft to medium-hard, non-abrasive formations"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Natural / impregnated diamond"
+      }
+     ],
+     [
+      {
+       "t": "Grinding"
+      }
+     ],
+     [
+      {
+       "t": "Very hard and abrasive formations"
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "B. Parts of a bit"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Cutting structure:",
+       "b": 1
+      },
+      {
+       "t": " cones and teeth, or blades and cutters."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Gauge:",
+       "b": 1
+      },
+      {
+       "t": " the outer edge that keeps the hole to size."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Nozzles (jets):",
+       "b": 1
+      },
+      {
+       "t": " direct the mud to clean the bit and the hole bottom."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Bearings and seals",
+       "b": 1
+      },
+      {
+       "t": " (roller cone bits)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "C. Cost per foot"
+    }
+   ]
+  },
+  {
+   "t": "eq",
+   "latex": "CPF = \\frac{C_b + C_r\\,(t_d + t_t)}{F}"
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "where C_b is the bit cost, C_r the rig cost per hour, t_d drilling time, t_t trip time and F the footage drilled. The best bit is the one with the lowest cost per foot, not the lowest price."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "D. Bit dull grading (IADC)"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "After each run the bit is graded for "
+    },
+    {
+     "t": "inner and outer cutting structure wear, dull characteristic, location, bearing/seal condition, gauge, other characteristics and reason pulled",
+     "b": 1
+    },
+    {
+     "t": ". The grade helps pick the next bit."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "E. Bit-related drilling problems"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Bit balling:",
+       "b": 1
+      },
+      {
+       "t": " sticky cuttings cover the bit, ROP falls and standpipe pressure rises."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Bit bounce and whirl:",
+       "b": 1
+      },
+      {
+       "t": " vibration damages the cutting structure."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Under-gauge bit",
+       "b": 1
+      },
+      {
+       "t": " leads to a tight hole."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "divider"
+  },
+  {
+   "t": "quiz",
+   "title": "Check your Knowledge",
+   "questions": [
+    {
+     "q": "How does a PDC bit cut rock?",
+     "o": [
+      "By gouging",
+      "By shearing",
+      "By melting",
+      "By crushing"
+     ],
+     "a": 1,
+     "why": "PDC cutters shear the rock like a plough.",
+     "inferred": false
+    },
+    {
+     "q": "A roller cone TCI bit mainly cuts by what?",
+     "o": [
+      "Shearing only",
+      "Crushing and chipping",
+      "Cutting with water",
+      "Grinding only"
+     ],
+     "a": 1,
+     "why": "The carbide inserts crush the rock.",
+     "inferred": false
+    },
+    {
+     "q": "Which bit is chosen for very hard and abrasive rock?",
+     "o": [
+      "Impregnated or natural diamond",
+      "Milled tooth",
+      "Soft-formation PDC",
+      "Core bit"
+     ],
+     "a": 0,
+     "why": "Diamond resists abrasion.",
+     "inferred": false
+    },
+    {
+     "q": "What is the job of the bit nozzles?",
+     "o": [
+      "Hold the bearings",
+      "Hold the gauge",
+      "Direct mud to clean the bit and the hole bottom",
+      "Measure torque"
+     ],
+     "a": 2,
+     "why": "Clean cutters drill faster.",
+     "inferred": false
+    },
+    {
+     "q": "Which bit has the best cost per foot?",
+     "o": [
+      "The cheapest bit",
+      "The heaviest bit",
+      "The one with the lowest cost per foot, not the lowest price",
+      "The most expensive bit"
+     ],
+     "a": 2,
+     "why": "Cost per foot includes rig and trip time.",
+     "inferred": false
+    },
+    {
+     "q": "Using CPF = (Cb + Cr x (td + tt)) / F: bit $20,000, rig $2,000/h, 40 h drilling, 10 h trip, 2,000 ft. CPF = ?",
+     "o": [
+      "$60 per ft",
+      "$10 per ft",
+      "$20 per ft",
+      "$120 per ft"
+     ],
+     "a": 0,
+     "why": "(20,000 + 2,000 x 50) / 2,000 = $60 per foot.",
+     "inferred": false
+    },
+    {
+     "q": "What is bit balling?",
+     "o": [
+      "A lost nozzle",
+      "Sticky cuttings covering the bit",
+      "A broken cone",
+      "A worn gauge"
+     ],
+     "a": 1,
+     "why": "ROP falls and SPP rises.",
+     "inferred": false
+    },
+    {
+     "q": "When is dull grading done?",
+     "o": [
+      "Before the bit is bought",
+      "Only on new bits",
+      "Never",
+      "After each run, when the bit is pulled"
+     ],
+     "a": 3,
+     "why": "It records wear to help choose the next bit.",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "t": "sources",
+   "items": [
+    {
+     "t": "PetroWiki: PDC bit classification",
+     "u": "https://petrowiki.spe.org/PDC_bit_classification"
+    },
+    {
+     "t": "Bourgoyne, Millheim, Chenevert and Young, Applied Drilling Engineering (SPE Textbook Series, Vol. 2), standard textbook, no web link",
+     "u": ""
+    }
+   ]
+  }
+ ]
+}

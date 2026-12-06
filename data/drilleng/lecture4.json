@@ -1,0 +1,436 @@
+{
+ "id": "lecture4",
+ "title": "Lecture 4 || Drillstring and Bottomhole Assembly (BHA)",
+ "blocks": [
+  {
+   "t": "h1",
+   "text": [
+    {
+     "t": "Lecture Overview:"
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "From the rig floor to the bit"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "The "
+    },
+    {
+     "t": "drillstring",
+     "b": 1
+    },
+    {
+     "t": " carries torque and mud from surface to the bit. The lower part is the "
+    },
+    {
+     "t": "BHA",
+     "b": 1
+    },
+    {
+     "t": " (bottomhole assembly)."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "A. Main components"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Drill pipe:",
+       "b": 1
+      },
+      {
+       "t": " most of the string length. It stays in tension and carries torque and mud."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Heavy-weight drill pipe (HWDP):",
+       "b": 1
+      },
+      {
+       "t": " thicker walls, a transition between the pipe and the collars. It reduces fatigue."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Drill collars:",
+       "b": 1
+      },
+      {
+       "t": " thick, heavy tubes that give weight on bit and stiffness."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Stabilizers:",
+       "b": 1
+      },
+      {
+       "t": " keep the BHA centred and control hole angle."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Jars:",
+       "b": 1
+      },
+      {
+       "t": " deliver an impact to free stuck pipe."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Reamers, subs and crossovers.",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "MWD / LWD tools",
+       "b": 1
+      },
+      {
+       "t": " send directional data and formation logs, and "
+      },
+      {
+       "t": "mud motors",
+       "b": 1
+      },
+      {
+       "t": " or rotary steerable systems steer the bit."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "B. The neutral point"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "The "
+    },
+    {
+     "t": "neutral point",
+     "b": 1
+    },
+    {
+     "t": " is where the string changes from compression to tension. Weight on the bit is taken from the drill collars, and the neutral point should stay "
+    },
+    {
+     "t": "inside the collars",
+     "b": 1
+    },
+    {
+     "t": " so that the drill pipe is always in tension and is not buckled."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "C. Buoyancy"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Steel is lighter in mud than in air. The buoyancy factor depends on the mud weight and the steel density (about 65.5 ppg):"
+    }
+   ]
+  },
+  {
+   "t": "eq",
+   "latex": "BF = 1 - \\frac{MW}{65.5}"
+  },
+  {
+   "t": "p",
+   "text": [
+    {
+     "t": "Example: 10 ppg mud gives BF = 1 - 10/65.5 = "
+    },
+    {
+     "t": "0.847",
+     "b": 1
+    },
+    {
+     "t": ". Heavier mud gives a lower BF and a lower buoyed weight."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "D. Stabilizing the BHA"
+    }
+   ]
+  },
+  {
+   "t": "table",
+   "header": [
+    [
+     {
+      "t": "BHA type"
+     }
+    ],
+    [
+     {
+      "t": "Effect on angle"
+     }
+    ],
+    [
+     {
+      "t": "Typical use"
+     }
+    ]
+   ],
+   "rows": [
+    [
+     [
+      {
+       "t": "Packed (full-gauge stabilizers close together)"
+      }
+     ],
+     [
+      {
+       "t": "Holds angle and direction"
+      }
+     ],
+     [
+      {
+       "t": "Straight hole"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Pendulum (stabilizer placed up the collars)"
+      }
+     ],
+     [
+      {
+       "t": "Drops angle"
+      }
+     ],
+     [
+      {
+       "t": "Reduce deviation"
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Fulcrum (near-bit stabilizer, then a long free length)"
+      }
+     ],
+     [
+      {
+       "t": "Builds angle"
+      }
+     ],
+     [
+      {
+       "t": "Kick-off and build sections"
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "text": [
+    {
+     "t": "E. Problems seen in the string"
+    }
+   ]
+  },
+  {
+   "t": "bullets",
+   "items": [
+    {
+     "text": [
+      {
+       "t": "Fatigue and washouts in drill pipe."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Twist-off from stick-slip and high torque."
+      }
+     ]
+    },
+    {
+     "text": [
+      {
+       "t": "Vibration (axial, torsional, lateral) in the BHA."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "divider"
+  },
+  {
+   "t": "quiz",
+   "title": "Check your Knowledge",
+   "questions": [
+    {
+     "q": "Where should the neutral point be?",
+     "o": [
+      "In the drill collars",
+      "At the bit only",
+      "At the surface",
+      "In the drill pipe"
+     ],
+     "a": 0,
+     "why": "That keeps the drill pipe in tension.",
+     "inferred": false
+    },
+    {
+     "q": "What is the role of drill collars?",
+     "o": [
+      "Seal the annulus",
+      "Measure pressure",
+      "Carry mud only",
+      "Give weight on bit and stiffness"
+     ],
+     "a": 3,
+     "why": "They are thick and heavy.",
+     "inferred": false
+    },
+    {
+     "q": "What does a jar do?",
+     "o": [
+      "Gives an impact to help free stuck pipe",
+      "Measures torque",
+      "Cleans the bit",
+      "Stabilizes the BHA"
+     ],
+     "a": 0,
+     "why": "Jars store energy and release it as a hit.",
+     "inferred": false
+    },
+    {
+     "q": "What is the buoyancy factor for 13.1 ppg mud, with steel at 65.5 ppg?",
+     "o": [
+      "1.20",
+      "0.80",
+      "0.13",
+      "0.50"
+     ],
+     "a": 1,
+     "why": "BF = 1 - 13.1/65.5 = 0.80.",
+     "inferred": false
+    },
+    {
+     "q": "Which BHA tends to drop angle?",
+     "o": [
+      "Packed",
+      "Any BHA with no stabilizer",
+      "Pendulum",
+      "Fulcrum"
+     ],
+     "a": 2,
+     "why": "The collar between stabilizers swings to the low side.",
+     "inferred": false
+    },
+    {
+     "q": "What do MWD tools provide?",
+     "o": [
+      "Pump rate",
+      "Mud weight",
+      "Directional survey data in real time",
+      "Cement bond"
+     ],
+     "a": 2,
+     "why": "Data is sent to surface by mud pulses.",
+     "inferred": false
+    },
+    {
+     "q": "What does HWDP help do?",
+     "o": [
+      "Increase mud weight",
+      "Act as a transition and reduce fatigue between drill pipe and collars",
+      "Close the BOP",
+      "Clean the mud"
+     ],
+     "a": 1,
+     "why": "It limits sudden stiffness change.",
+     "inferred": false
+    },
+    {
+     "q": "What causes twist-off?",
+     "o": [
+      "Low torque",
+      "Torque overload, fatigue and stick-slip",
+      "A new string",
+      "A clean hole"
+     ],
+     "a": 1,
+     "why": "The pipe separates in torsion.",
+     "inferred": false
+    }
+   ]
+  },
+  {
+   "t": "sources",
+   "items": [
+    {
+     "t": "Well Control School: Stuck Pipe Prevention manual (BHA and string behaviour)",
+     "u": "https://learnwellcontrol.com/WCS/resources/manuals/WCS-MAN-013-Stuck%20Pipe.pdf"
+    },
+    {
+     "t": "Bourgoyne, Millheim, Chenevert and Young, Applied Drilling Engineering (SPE Textbook Series, Vol. 2), standard textbook, no web link",
+     "u": ""
+    }
+   ]
+  }
+ ]
+}
