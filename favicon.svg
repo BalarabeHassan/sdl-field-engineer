@@ -1,20 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
-    <linearGradient id="tileA" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="tileB" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#101a2b"/><stop offset="1" stop-color="#070b12"/>
     </linearGradient>
-    <linearGradient id="mastA" gradientUnits="userSpaceOnUse" x1="150" y1="90" x2="370" y2="420">
-      <stop offset="0" stop-color="#d6ecff"/><stop offset="0.5" stop-color="#7cc4ff"/><stop offset="1" stop-color="#3f92ea"/>
-    </linearGradient>
   </defs>
-  <rect width="512" height="512" rx="112" fill="url(#tileA)"/>
-  <rect x="152" y="402" width="208" height="34" rx="12" fill="#2a3a56"/>
-  <g fill="none" stroke="url(#mastA)" stroke-linecap="round">
-    <path d="M180 398 L230 146" stroke-width="46"/>
-    <path d="M332 398 L282 146" stroke-width="46"/>
-    <path d="M193 322 L319 322" stroke-width="30"/>
-    <path d="M203 258 L309 258" stroke-width="30"/>
-    <path d="M212 196 L300 196" stroke-width="30"/>
-  </g>
-  <rect x="194" y="96" width="124" height="40" rx="10" fill="#00e5ff"/>
+  <rect width="512" height="512" rx="112" fill="url(#tileB)"/>
+  <circle cx="148" cy="256" r="86" fill="none" stroke="#f2f6ff" stroke-width="42"/>
+  <path d="M 424.8 195.2 A 86 86 0 1 0 450.0 256.0" fill="none" stroke="#4da3ff" stroke-width="42"/>
+  <rect x="361" y="235" width="107" height="42" fill="#4da3ff"/>
 </svg>
