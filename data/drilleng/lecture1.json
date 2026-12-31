@@ -34,35 +34,30 @@
    ]
   },
   {
-   "t": "h3",
-   "text": [
+   "t": "section",
+   "num": "1",
+   "title": "Power system",
+   "blocks": [
     {
-     "t": "A. The five systems"
+     "t": "p",
+     "text": [
+      {
+       "t": "Diesel engines and generators (diesel-electric on most modern rigs). They feed the other four systems."
+      }
+     ]
     }
    ]
   },
   {
-   "t": "numbers",
-   "items": [
+   "t": "section",
+   "num": "2",
+   "title": "Hoisting system",
+   "blocks": [
     {
+     "t": "p",
      "text": [
       {
-       "t": "Power system:",
-       "b": 1
-      },
-      {
-       "t": " diesel engines and generators (diesel-electric on most modern rigs). They feed the other four systems."
-      }
-     ]
-    },
-    {
-     "text": [
-      {
-       "t": "Hoisting system:",
-       "b": 1
-      },
-      {
-       "t": " derrick or mast, crown block, traveling block, drilling line and the "
+       "t": "Derrick or mast, crown block, traveling block, drilling line and the "
       },
       {
        "t": "drawworks",
@@ -72,15 +67,19 @@
        "t": ". It raises and lowers the drillstring and casing and controls the weight on the bit."
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "num": "3",
+   "title": "Rotating system",
+   "blocks": [
     {
+     "t": "p",
      "text": [
       {
-       "t": "Rotating system:",
-       "b": 1
-      },
-      {
-       "t": " the "
+       "t": "The "
       },
       {
        "t": "top drive",
@@ -90,255 +89,262 @@
        "t": " (or the rotary table with kelly) and swivel. It turns the string and the bit."
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "num": "4",
+   "title": "Circulating system",
+   "blocks": [
     {
+     "t": "p",
      "text": [
       {
-       "t": "Circulating system:",
-       "b": 1
-      },
-      {
-       "t": " mud pumps, standpipe, kelly hose, drillstring, bit nozzles, annulus, shale shakers and mud pits. It moves the drilling fluid in a loop."
+       "t": "Mud pumps, standpipe, kelly hose, drillstring, bit nozzles, annulus, shale shakers and mud pits. It moves the drilling fluid in a loop."
       }
      ]
     },
     {
+     "t": "h4",
      "text": [
       {
-       "t": "Well control system:",
-       "b": 1
+       "t": "The mud loop in one line"
+      }
+     ]
+    },
+    {
+     "t": "callout",
+     "text": [
+      {
+       "t": "Pits >> mud pump >> standpipe >> top drive >> drillstring >> bit nozzles >> annulus >> flow line >> shakers >> pits."
+      }
+     ]
+    },
+    {
+     "t": "circuit"
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "num": "5",
+   "title": "Well control system",
+   "blocks": [
+    {
+     "t": "p",
+     "text": [
+      {
+       "t": "The blowout preventer (BOP) stack, choke and kill lines, choke manifold and the accumulator unit that closes the BOP."
+      }
+     ]
+    },
+    {
+     "t": "h4",
+     "text": [
+      {
+       "t": "The BOP stack"
+      }
+     ]
+    },
+    {
+     "t": "bullets",
+     "items": [
+      {
+       "text": [
+        {
+         "t": "Annular preventer:",
+         "b": 1
+        },
+        {
+         "t": " a rubber element that seals around any pipe size, or on an open hole in an emergency."
+        }
+       ]
       },
       {
-       "t": " the blowout preventer (BOP) stack, choke and kill lines, choke manifold and the accumulator unit that closes the BOP."
+       "text": [
+        {
+         "t": "Pipe rams:",
+         "b": 1
+        },
+        {
+         "t": " close around a specific pipe size."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "Blind rams / shear rams:",
+         "b": 1
+        },
+        {
+         "t": " close an empty hole, or cut the pipe and seal."
+        }
+       ]
+      },
+      {
+       "text": [
+        {
+         "t": "The accumulator stores hydraulic pressure so the BOP can close even if the rig loses power."
+        }
+       ]
       }
      ]
     }
    ]
   },
   {
-   "t": "h3",
-   "text": [
+   "t": "section",
+   "title": "Rig types",
+   "blocks": [
     {
-     "t": "B. The mud loop in one line"
+     "t": "table",
+     "header": [
+      [
+       {
+        "t": "Type"
+       }
+      ],
+      [
+       {
+        "t": "Used for"
+       }
+      ],
+      [
+       {
+        "t": "Key point"
+       }
+      ]
+     ],
+     "rows": [
+      [
+       [
+        {
+         "t": "Land rig"
+        }
+       ],
+       [
+        {
+         "t": "Onshore wells"
+        }
+       ],
+       [
+        {
+         "t": "Moved by trucks, built up on location"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "t": "Jackup"
+        }
+       ],
+       [
+        {
+         "t": "Shallow water (up to about 120 m or 400 ft)"
+        }
+       ],
+       [
+        {
+         "t": "Legs rest on the seabed, hull is above water"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "t": "Semisubmersible"
+        }
+       ],
+       [
+        {
+         "t": "Deeper water"
+        }
+       ],
+       [
+        {
+         "t": "Floating, held in place by anchors or thrusters"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "t": "Drillship"
+        }
+       ],
+       [
+        {
+         "t": "Deepwater and ultra-deepwater"
+        }
+       ],
+       [
+        {
+         "t": "Ship hull, dynamic positioning"
+        }
+       ]
+      ]
+     ]
     }
    ]
   },
   {
-   "t": "callout",
-   "text": [
+   "t": "section",
+   "title": "What the driller watches",
+   "blocks": [
     {
-     "t": "Pits >> mud pump >> standpipe >> top drive >> drillstring >> bit nozzles >> annulus >> flow line >> shakers >> pits."
-    }
-   ]
-  },
-  {
-   "t": "h3",
-   "text": [
-    {
-     "t": "C. The BOP stack"
-    }
-   ]
-  },
-  {
-   "t": "bullets",
-   "items": [
-    {
-     "text": [
+     "t": "bullets",
+     "items": [
       {
-       "t": "Annular preventer:",
-       "b": 1
+       "text": [
+        {
+         "t": "Hookload and weight on bit (WOB)",
+         "b": 1
+        },
+        {
+         "t": ", from the weight indicator."
+        }
+       ]
       },
       {
-       "t": " a rubber element that seals around any pipe size, or on an open hole in an emergency."
-      }
-     ]
-    },
-    {
-     "text": [
-      {
-       "t": "Pipe rams:",
-       "b": 1
+       "text": [
+        {
+         "t": "Rotary speed (RPM) and torque.",
+         "b": 1
+        }
+       ]
       },
       {
-       "t": " close around a specific pipe size."
-      }
-     ]
-    },
-    {
-     "text": [
-      {
-       "t": "Blind rams / shear rams:",
-       "b": 1
+       "text": [
+        {
+         "t": "Standpipe pressure (SPP) and pump strokes.",
+         "b": 1
+        }
+       ]
       },
       {
-       "t": " close an empty hole, or cut the pipe and seal."
-      }
-     ]
-    },
-    {
-     "text": [
-      {
-       "t": "The accumulator stores hydraulic pressure so the BOP can close even if the rig loses power."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "t": "h3",
-   "text": [
-    {
-     "t": "D. Rig types"
-    }
-   ]
-  },
-  {
-   "t": "table",
-   "header": [
-    [
-     {
-      "t": "Type"
-     }
-    ],
-    [
-     {
-      "t": "Used for"
-     }
-    ],
-    [
-     {
-      "t": "Key point"
-     }
-    ]
-   ],
-   "rows": [
-    [
-     [
-      {
-       "t": "Land rig"
-      }
-     ],
-     [
-      {
-       "t": "Onshore wells"
-      }
-     ],
-     [
-      {
-       "t": "Moved by trucks, built up on location"
-      }
-     ]
-    ],
-    [
-     [
-      {
-       "t": "Jackup"
-      }
-     ],
-     [
-      {
-       "t": "Shallow water (up to about 120 m or 400 ft)"
-      }
-     ],
-     [
-      {
-       "t": "Legs rest on the seabed, hull is above water"
-      }
-     ]
-    ],
-    [
-     [
-      {
-       "t": "Semisubmersible"
-      }
-     ],
-     [
-      {
-       "t": "Deeper water"
-      }
-     ],
-     [
-      {
-       "t": "Floating, held in place by anchors or thrusters"
-      }
-     ]
-    ],
-    [
-     [
-      {
-       "t": "Drillship"
-      }
-     ],
-     [
-      {
-       "t": "Deepwater and ultra-deepwater"
-      }
-     ],
-     [
-      {
-       "t": "Ship hull, dynamic positioning"
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "t": "h3",
-   "text": [
-    {
-     "t": "E. What the driller watches"
-    }
-   ]
-  },
-  {
-   "t": "bullets",
-   "items": [
-    {
-     "text": [
-      {
-       "t": "Hookload and weight on bit (WOB)",
-       "b": 1
+       "text": [
+        {
+         "t": "Pit volume and flow-out",
+         "b": 1
+        },
+        {
+         "t": ", the first signs of a kick or losses."
+        }
+       ]
       },
       {
-       "t": ", from the weight indicator."
-      }
-     ]
-    },
-    {
-     "text": [
-      {
-       "t": "Rotary speed (RPM) and torque.",
-       "b": 1
-      }
-     ]
-    },
-    {
-     "text": [
-      {
-       "t": "Standpipe pressure (SPP) and pump strokes.",
-       "b": 1
-      }
-     ]
-    },
-    {
-     "text": [
-      {
-       "t": "Pit volume and flow-out",
-       "b": 1
-      },
-      {
-       "t": ", the first signs of a kick or losses."
-      }
-     ]
-    },
-    {
-     "text": [
-      {
-       "t": "Rate of penetration (ROP)",
-       "b": 1
-      },
-      {
-       "t": ", and gas and cuttings from the mud logger."
+       "text": [
+        {
+         "t": "Rate of penetration (ROP)",
+         "b": 1
+        },
+        {
+         "t": ", and gas and cuttings from the mud logger."
+        }
+       ]
       }
      ]
     }
